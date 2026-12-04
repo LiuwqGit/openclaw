@@ -5,7 +5,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { resolveRuntimeScriptEnv } from "../../cli-invocation.mjs";
-import { resolveNpmCommand } from "./npm-command.js";
+import { npmBesideNode, npmBesideNodeOrPath, resolveNpmCommand } from "./npm-command.js";
 
 const cliPath = path.join(
   path.dirname(createRequire(import.meta.url).resolve("npm/package.json")),
@@ -66,6 +66,20 @@ describe("npm invocation", () => {
     expect(resolveNpmCommand(args)).toEqual([...command, ...args]);
     if (!bun) {
       expect(stat).not.toHaveBeenCalled();
+    }
+  });
+
+  it("falls back to PATH npm when no sibling npm exists beside the Node runtime", () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), "npm-beside-node-"));
+    try {
+      const node = path.join(root, "bin", "node");
+      fs.mkdirSync(path.dirname(node), { recursive: true });
+      fs.writeFileSync(node, "", { mode: 0o755 });
+      expect(npmBesideNodeOrPath(node)).toBe("npm");
+      fs.writeFileSync(npmBesideNode(node), "", { mode: 0o755 });
+      expect(npmBesideNodeOrPath(node)).toBe(npmBesideNode(node));
+    } finally {
+      fs.rmSync(root, { recursive: true, force: true });
     }
   });
 

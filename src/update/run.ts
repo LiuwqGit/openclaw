@@ -16,7 +16,7 @@ import { isBunRuntime } from "../daemon/runtime-binary.js";
 import { ignoreMissingPath } from "../infra/errno.js";
 import { formatErrorMessage, formatUncaughtError } from "../infra/errors.js";
 import { gitCommandArgv } from "../infra/git-exec.js";
-import { npmBesideNode, resolveNpmCommand } from "../infra/npm-command.js";
+import { npmBesideNodeOrPath, resolveNpmCommand } from "../infra/npm-command.js";
 import { compareSemverStrings } from "../infra/npm-registry-spec.js";
 import type { UpdateChannel } from "../infra/update-channels.js";
 import { readBuiltGatewayBuildId } from "../infra/update-git-runtime.js";
@@ -340,7 +340,7 @@ export async function prepareUpdate(params: {
               npm:
                 isBunRuntime(node) || (node === process.execPath && process.versions.bun)
                   ? resolveNpmCommand([])
-                  : [npmBesideNode(node)],
+                  : [npmBesideNodeOrPath(node)],
               node,
               timeoutMs: remainingMs(),
               env,

@@ -6,7 +6,7 @@ import path from "node:path";
 import { PACKAGE_BUNDLED_CONTENT_INVENTORY_RELATIVE_PATH } from "../../scripts/lib/package-dist-inventory-contract.mts";
 import { extractArchive } from "../infra/archive.js";
 import { isMissingPathError } from "../infra/errno.js";
-import { npmBesideNode, resolveNpmCommand } from "../infra/npm-command.js";
+import { npmBesideNodeOrPath, resolveNpmCommand } from "../infra/npm-command.js";
 import { runCommandWithTimeout } from "../process/exec.js";
 
 type BundledFile = { path: string; sha256: string };
@@ -64,7 +64,7 @@ export async function restoreBundledFiles(params: {
   try {
     const packed = await runCommandWithTimeout(
       [
-        ...(process.versions.bun ? resolveNpmCommand([]) : [npmBesideNode(process.execPath)]),
+        ...(process.versions.bun ? resolveNpmCommand([]) : [npmBesideNodeOrPath(process.execPath)]),
         "pack",
         spec,
         "--prefer-offline",

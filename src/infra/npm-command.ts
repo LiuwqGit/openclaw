@@ -37,3 +37,17 @@ export function resolveNpmCommand(args: readonly string[]): [string, ...string[]
 export function npmBesideNode(node: string): string {
   return path.join(path.dirname(node), process.platform === "win32" ? "npm.cmd" : "npm");
 }
+
+/**
+ * The npm an update runs beside this Node: the sibling npm when that file exists, otherwise
+ * the PATH npm the update preflight verified. A runtime layout can ship Node without a
+ * sibling npm (NixOS nodejs-slim); the sibling path is only used when it is a real file.
+ */
+export function npmBesideNodeOrPath(node: string): string {
+  const sibling = npmBesideNode(node);
+  try {
+    return fs.statSync(sibling).isFile() ? sibling : "npm";
+  } catch {
+    return "npm";
+  }
+}

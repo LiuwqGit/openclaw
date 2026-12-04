@@ -669,9 +669,19 @@ describe("package release conversion", () => {
     // An explicit artifact rebuilt at the installed version is still a new release.
     { releaseAware: true, runtime: "node", build: "rebuilt" },
     { releaseAware: true, runtime: "node", build: "installed" },
+    // A split Node/npm runtime layout (NixOS nodejs-slim): no npm beside Node, npm on PATH.
+    { releaseAware: true, runtime: "node", splitNpm: true },
   ])(
     "prepares a $runtime package with release support $releaseAware (npm adoption=$adopt, readOnly=$readOnly, build=$build, deferred node-only=$nodeOnly)",
-    async ({ releaseAware, runtime, adopt = false, readOnly = false, build, nodeOnly }) => {
+    async ({
+      releaseAware,
+      runtime,
+      adopt = false,
+      readOnly = false,
+      build,
+      nodeOnly,
+      splitNpm = false,
+    }) => {
       vi.stubEnv("OPENCLAW_STATE_DIR", path.join(root, "state"));
       const runningVersion = adopt ? "2026.11.20" : "2026.11.21";
       const runningRoot = adopt
@@ -758,7 +768,15 @@ console.log(JSON.stringify(command === 'check-release'
       }
       const archive = path.join(root, "candidate.tgz");
       await exec("tar", ["-czf", archive, "-C", path.dirname(packedRoot), "package"]);
-      await fs.symlink(requireNodeTool("npm"), path.join(bin, "npm"));
+      if (splitNpm) {
+        // The runtime's sibling npm does not exist; a working npm stays on PATH elsewhere.
+        const npmOnPath = path.join(root, "npm-on-path");
+        await fs.mkdir(npmOnPath);
+        await fs.symlink(requireNodeTool("npm"), path.join(npmOnPath, "npm"));
+        vi.stubEnv("PATH", [npmOnPath, process.env.PATH].join(path.delimiter));
+      } else {
+        await fs.symlink(requireNodeTool("npm"), path.join(bin, "npm"));
+      }
       const runner =
         runtime === "bun"
           ? await executable(
