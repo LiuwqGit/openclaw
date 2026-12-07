@@ -40,6 +40,7 @@ import {
   withPluginCache,
 } from "./plugin-cache.js";
 import type { PluginMetadataSnapshot } from "./plugin-metadata-snapshot.js";
+import type { PluginOrigin } from "./plugin-origin.types.js";
 import { resolveManifestProviderAuthChoices } from "./provider-auth-choices.js";
 import { listRecommendedToolInstalls } from "./recommended-tool-installs.js";
 
@@ -69,7 +70,13 @@ export function resolveManagedSetupCatalogIconUrl(params: {
 
 export type ManagedPluginCatalogEntry = PluginCatalogEntry;
 
-export type ManagedPluginIconSource = { kind: "file"; path: string; rootPath: string };
+export type ManagedPluginIconSource = {
+  kind: "file";
+  path: string;
+  rootPath: string;
+  /** Installed origin; drives the plugin hardlink policy at the HTTP icon loader. */
+  origin?: PluginOrigin;
+};
 export type ManagedPluginClawHubIconSource = {
   kind: "clawhub";
   baseUrl: string;
@@ -104,7 +111,12 @@ export function resolvePluginIconSource(params: {
   const manifest = params.metadata.byPluginId.get(normalizedPluginId);
   const localIconPath = normalizeOptionalString(manifest?.iconPath);
   if (localIconPath && manifest) {
-    return { kind: "file", path: localIconPath, rootPath: manifest.rootDir };
+    return {
+      kind: "file",
+      path: localIconPath,
+      rootPath: manifest.rootDir,
+      origin: manifest.origin,
+    };
   }
   return undefined;
 }
@@ -162,7 +174,9 @@ export function resolvePluginActivityIconSource(params: {
       ? overrides[params.toolName]
       : undefined;
   const iconPath = override ?? manifest.activityIconPath;
-  return iconPath ? { kind: "file", path: iconPath, rootPath: manifest.rootDir } : undefined;
+  return iconPath
+    ? { kind: "file", path: iconPath, rootPath: manifest.rootDir, origin: manifest.origin }
+    : undefined;
 }
 function getManagedPluginCache(metadata?: PluginMetadataSnapshot) {
   if (metadata) {

@@ -19,11 +19,13 @@ import { readRemoteMediaBuffer } from "../media/fetch.js";
 import { readImageMetadataFromHeader } from "../media/image-header-metadata.js";
 import { createImageProcessor, MAX_IMAGE_INPUT_PIXELS } from "../media/image-ops.js";
 import { resolveClawHubCatalogIconUrl } from "../plugins/catalog-icon-registry.js";
+import { shouldRejectHardlinkedPluginFiles } from "../plugins/hardlink-policy.js";
 import {
   resolveManagedPluginIconSources,
   resolveManagedPluginActivityIconSource,
   resolveManagedSetupCatalogIconUrl,
 } from "../plugins/management-service.js";
+import type { PluginOrigin } from "../plugins/plugin-origin.types.js";
 import {
   isPluginActivityToolName,
   PLUGIN_ACTIVITY_ICON_MAX_BYTES,
@@ -156,6 +158,7 @@ async function normalizeIconPayload(params: {
 async function loadPackageIcon(params: {
   iconPath: string;
   rootPath: string;
+  origin?: PluginOrigin;
   activity?: boolean;
 }): Promise<HttpImageRepresentation | null> {
   const maxBytes = params.activity ? PLUGIN_ACTIVITY_ICON_MAX_BYTES : PLUGIN_ICON_MAX_BYTES;
@@ -164,7 +167,14 @@ async function loadPackageIcon(params: {
     rootPath: params.rootPath,
     boundaryLabel: "plugin package directory",
     maxBytes,
-    rejectHardlinks: true,
+    // Bundled and immutable Nix-store plugin packages legitimately use hard
+    // links; other roots keep the strict boundary rejection.
+    rejectHardlinks: params.origin
+      ? shouldRejectHardlinkedPluginFiles({
+          origin: params.origin,
+          rootDir: params.rootPath,
+        })
+      : true,
   });
   if (!opened.ok) {
     return null;
@@ -287,6 +297,7 @@ async function loadPluginIcon(
       const icon = await loadPackageIcon({
         iconPath: source.path,
         rootPath: source.rootPath,
+        origin: source.origin,
       });
       if (icon) {
         return icon;
@@ -438,6 +449,7 @@ export async function handlePluginIconHttpRequest(
         ? loadPackageIcon({
             iconPath: pluginIcon.path,
             rootPath: pluginIcon.rootPath,
+            origin: pluginIcon.origin,
             activity: activityRequest.matched,
           })
         : faviconHostname

@@ -424,7 +424,9 @@ describe("managed plugin catalog", () => {
       hasIcon: true,
       channelIds: ["workboard-chat"],
     });
-    expect(resolved).toEqual([{ kind: "file", path: iconPath, rootPath: "/tmp/workboard" }]);
+    expect(resolved).toEqual([
+      { kind: "file", path: iconPath, rootPath: "/tmp/workboard", origin: "bundled" },
+    ]);
     expect(catalog.plugins[0]).not.toHaveProperty("hasActivityIcon");
     expect(catalog.plugins[0]).not.toHaveProperty("activityIconTools");
     expect(await activityIcon("workboard")).toBeUndefined();
@@ -552,7 +554,7 @@ describe("managed plugin catalog", () => {
       for (const [toolName, expectedPath] of probes) {
         expect(await activityIcon("workboard", toolName)).toEqual(
           expectedPath
-            ? { kind: "file", path: expectedPath, rootPath: "/tmp/workboard" }
+            ? { kind: "file", path: expectedPath, rootPath: "/tmp/workboard", origin: "bundled" }
             : undefined,
         );
       }

@@ -1,7 +1,7 @@
 // Gateway plugin icon HTTP tests cover authenticated identity lookup, bounded
 // package loading, SVG normalization, caching, and failure fallback behavior.
 import { execFileSync } from "node:child_process";
-import fs, { mkdirSync, renameSync, symlinkSync, writeFileSync } from "node:fs";
+import fs, { linkSync, mkdirSync, renameSync, symlinkSync, writeFileSync } from "node:fs";
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import type { AddressInfo } from "node:net";
 import path from "node:path";
@@ -635,6 +635,56 @@ describe("Control UI plugin and catalog icon routes", () => {
     });
   });
 
+  it.skipIf(process.platform === "win32")("serves a hard-linked bundled package icon", async () => {
+    const fixtureRoot = tempDirs.make("openclaw-plugin-icon-hardlink-");
+    const packageRoot = path.join(fixtureRoot, "package");
+    const assetsPath = path.join(packageRoot, "assets");
+    const iconPath = path.join(assetsPath, "icon.png");
+    mkdirSync(assetsPath, { recursive: true });
+    writeFileSync(iconPath, PNG_BYTES);
+    // A second hard link mirrors Nix store optimisation and bundled layouts.
+    linkSync(iconPath, path.join(assetsPath, "icon.linked.png"));
+    mocks.resolveIconSource.mockResolvedValueOnce([
+      {
+        kind: "file",
+        path: iconPath,
+        rootPath: packageRoot,
+        origin: "bundled",
+      },
+    ]);
+
+    const response = await request("/__openclaw__/plugin-icon/hardlinked-bundled");
+
+    expect(response.status).toBe(200);
+    expect(Buffer.from(await response.arrayBuffer())).toEqual(NORMALIZED_PNG_BYTES);
+  });
+
+  it.skipIf(process.platform === "win32")(
+    "still rejects a hard-linked package icon from a non-bundled plugin root",
+    async () => {
+      const fixtureRoot = tempDirs.make("openclaw-plugin-icon-hardlink-");
+      const packageRoot = path.join(fixtureRoot, "package");
+      const assetsPath = path.join(packageRoot, "assets");
+      const iconPath = path.join(assetsPath, "icon.png");
+      mkdirSync(assetsPath, { recursive: true });
+      writeFileSync(iconPath, PNG_BYTES);
+      linkSync(iconPath, path.join(assetsPath, "icon.linked.png"));
+      mocks.resolveIconSource.mockResolvedValueOnce([
+        {
+          kind: "file",
+          path: iconPath,
+          rootPath: packageRoot,
+          origin: "global",
+        },
+      ]);
+
+      const response = await request("/__openclaw__/plugin-icon/hardlinked-global");
+
+      expect(response.status).toBe(404);
+      expect(mocks.encodeImage).not.toHaveBeenCalled();
+    },
+  );
+
   it("closes the descriptor when rejecting an empty package icon", async () => {
     writeFileSync(localIconPath, "");
     let tracked: { fd: number; closed: boolean } | undefined;
@@ -967,6 +1017,30 @@ describe("compact plugin activity icons", () => {
     });
     expect(cached.status).toBe(304);
   });
+
+  it.skipIf(process.platform === "win32")(
+    "serves a hard-linked bundled activity icon",
+    async () => {
+      const fixtureRoot = tempDirs.make("openclaw-plugin-activity-icon-hardlink-");
+      const packageRoot = path.join(fixtureRoot, "package");
+      const assetsPath = path.join(packageRoot, "assets");
+      const iconPath = path.join(assetsPath, "activity.svg");
+      mkdirSync(assetsPath, { recursive: true });
+      writeFileSync(iconPath, ACTIVITY_SVG);
+      linkSync(iconPath, path.join(assetsPath, "activity.linked.svg"));
+      mocks.resolveActivityIconSource.mockResolvedValueOnce({
+        kind: "file",
+        path: iconPath,
+        rootPath: packageRoot,
+        origin: "bundled",
+      });
+
+      const response = await request(ACTIVITY_ROUTE.pathname);
+
+      expect(response.status).toBe(200);
+      expect(await response.text()).toBe(ACTIVITY_SVG);
+    },
+  );
 
   it("does not fall back to branding or remote icons when the activity asset is absent", async () => {
     mocks.resolveActivityIconSource.mockResolvedValue(undefined);
