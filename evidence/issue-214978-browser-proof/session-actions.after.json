@@ -1,0 +1,96 @@
+{
+  "dropdown": "research",
+  "all": [
+    {
+      "pluginId": "knowledge",
+      "actionId": "status",
+      "payload": {}
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "stores_snapshot",
+      "payload": {
+        "includeRecordCounts": false
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "agent_query",
+      "payload": {
+        "agent": "research",
+        "operation": "status",
+        "input": {}
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "agent_query",
+      "payload": {
+        "agent": "research",
+        "operation": "ontology",
+        "input": {
+          "view": "catalog",
+          "kind": "page",
+          "limit": 50
+        }
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "agent_query",
+      "payload": {
+        "agent": "research",
+        "operation": "recent",
+        "input": {
+          "limit": 20,
+          "groupBySource": true,
+          "includeEndpoints": true
+        }
+      }
+    }
+  ],
+  "plainStatus": [
+    {
+      "pluginId": "knowledge",
+      "actionId": "status",
+      "payload": {}
+    }
+  ],
+  "proxied": [
+    {
+      "pluginId": "knowledge",
+      "actionId": "agent_query",
+      "payload": {
+        "agent": "research",
+        "operation": "status",
+        "input": {}
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "agent_query",
+      "payload": {
+        "agent": "research",
+        "operation": "ontology",
+        "input": {
+          "view": "catalog",
+          "kind": "page",
+          "limit": 50
+        }
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "agent_query",
+      "payload": {
+        "agent": "research",
+        "operation": "recent",
+        "input": {
+          "limit": 20,
+          "groupBySource": true,
+          "includeEndpoints": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "dropdown": "main",
+  "all": [
+    {
+      "pluginId": "knowledge",
+      "actionId": "status",
+      "payload": {}
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "stores_snapshot",
+      "payload": {
+        "includeRecordCounts": false
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "ontology",
+      "payload": {
+        "view": "catalog",
+        "kind": "page",
+        "limit": 50
+      }
+    },
+    {
+      "pluginId": "knowledge",
+      "actionId": "recent",
+      "payload": {
+        "limit": 20,
+        "groupBySource": true,
+        "includeEndpoints": true
+      }
+    }
+  ],
+  "plainStatus": [
+    {
+      "pluginId": "knowledge",
+      "actionId": "status",
+      "payload": {}
+    }
+  ],
+  "proxied": []
+}
