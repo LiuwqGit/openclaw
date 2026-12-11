@@ -1,0 +1,27 @@
+{
+  "label": "before",
+  "head": "ea8ff81d07bc",
+  "states": {
+    "runningAfterFailed": {
+      "noticeTitle": "Last run failed",
+      "noticeRole": "alert",
+      "noticeClass": "cron-failure-details",
+      "runningFacts": ""
+    },
+    "runningAfterNeedsAttention": {
+      "noticeTitle": "Needs attention",
+      "noticeRole": "alert",
+      "runningFacts": ""
+    },
+    "clockAdvancing": {
+      "at": "(empty)",
+      "afterTwoSeconds": "(empty)",
+      "advanced": false
+    },
+    "settledFailure": {
+      "noticeTitle": "Last run failed",
+      "noticeRole": "alert",
+      "runningRows": 0
+    }
+  }
+}

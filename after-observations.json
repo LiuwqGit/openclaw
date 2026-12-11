@@ -1,0 +1,27 @@
+{
+  "label": "after",
+  "head": "ea8ff81d07bc",
+  "states": {
+    "runningAfterFailed": {
+      "noticeTitle": "Previous run failed",
+      "noticeRole": "status",
+      "noticeClass": "cron-failure-details cron-failure-details--previous",
+      "runningFacts": "5m 6s · openai/gpt-5.5"
+    },
+    "runningAfterNeedsAttention": {
+      "noticeTitle": "Previous run: Needs attention",
+      "noticeRole": "status",
+      "runningFacts": "4m 3s · openai/gpt-5.5"
+    },
+    "clockAdvancing": {
+      "at": "15s · openai/gpt-5.5",
+      "afterTwoSeconds": "17s · openai/gpt-5.5",
+      "advanced": true
+    },
+    "settledFailure": {
+      "noticeTitle": "Last run failed",
+      "noticeRole": "alert",
+      "runningRows": 0
+    }
+  }
+}
