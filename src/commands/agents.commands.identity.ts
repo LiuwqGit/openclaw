@@ -93,7 +93,11 @@ export async function agentsSetIdentityCommand(opts: {
   }
 
   if (!agentId) {
-    const resolvedWorkspace = expectDefined(workspaceDir, "agent workspace");
+    // Resolve the target agent from the explicit --workspace when supplied so an
+    // --identity-file from another agent's workspace cannot retarget the write.
+    const resolvedWorkspace = workspaceRaw
+      ? normalizeWorkspacePath(workspaceRaw)
+      : expectDefined(workspaceDir, "agent workspace");
     const list = listAgentEntries(cfg);
     const ids =
       list.length > 0

@@ -157,6 +157,57 @@ describe("agents set-identity command", () => {
     },
   );
 
+  it("targets the --workspace agent when --identity-file points at another agent's workspace", async () => {
+    const { root } = await createIdentityWorkspace();
+    const writerWorkspace = path.join(root, "writer");
+    const supportWorkspace = path.join(root, "support");
+    await fs.mkdir(writerWorkspace, { recursive: true });
+    await fs.mkdir(supportWorkspace, { recursive: true });
+    const identityPath = await writeIdentityFile(writerWorkspace, [
+      "- Name: Editor",
+      "- Theme: Customer help",
+    ]);
+    setAgents({
+      entries: {
+        writer: { workspace: writerWorkspace, identity: { name: "Writer" } },
+        support: { workspace: supportWorkspace, identity: { name: "Support" } },
+      },
+    });
+
+    expect(
+      await jsonIdentity({
+        workspace: supportWorkspace,
+        identityFile: identityPath,
+        name: "Support Desk",
+      }),
+    ).toMatchObject({ agentId: "support", identityFile: identityPath });
+
+    expect(writtenAgent("writer")).toMatchObject({ identity: { name: "Writer" } });
+    expect(writtenAgent("support")).toMatchObject({
+      identity: { name: "Support Desk", theme: "Customer help" },
+    });
+  });
+
+  it("rejects an unmatched --workspace target even when --identity-file resolves elsewhere", async () => {
+    const { root } = await createIdentityWorkspace();
+    const writerWorkspace = path.join(root, "writer");
+    const unmatchedWorkspace = path.join(root, "unmatched");
+    await fs.mkdir(writerWorkspace, { recursive: true });
+    await fs.mkdir(unmatchedWorkspace, { recursive: true });
+    const identityPath = await writeIdentityFile(writerWorkspace, ["- Name: Editor"]);
+    setAgents({
+      entries: {
+        writer: { workspace: writerWorkspace, identity: { name: "Writer" } },
+      },
+    });
+
+    await expectIdentityCommandFailure(
+      { workspace: unmatchedWorkspace, identityFile: identityPath, json: true },
+      `No agent workspace matches ${unmatchedWorkspace}. Pass --agent to target a specific agent.`,
+    );
+    expect(writtenAgent("writer")).toBeUndefined();
+  });
+
   it("sanitizes identity echoes while preserving stored and JSON values", async () => {
     const name = "Operator\u001B]0;identity-injection\u0007🦞\r\nforged-row\tbadge";
 
