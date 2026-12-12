@@ -8,7 +8,10 @@ import { MATERIALIZED_SANDBOX_SKILLS_WORKSPACE_PARTS } from "../../shared/sandbo
 import { splitSandboxBindSpec } from "./bind-spec.js";
 import { SANDBOX_AGENT_WORKSPACE_MOUNT } from "./constants.js";
 import type { ReadOnlyWorkspaceSkillMount } from "./fs-bridge.types.js";
-import { resolveSandboxHostPathViaExistingAncestor } from "./host-paths.js";
+import {
+  normalizeSandboxHostPath,
+  resolveSandboxHostPathViaExistingAncestor,
+} from "./host-paths.js";
 import { normalizeContainerPathCore } from "./path-utils.js";
 import type { SandboxWorkspaceAccess } from "./types.js";
 
@@ -97,6 +100,30 @@ function resolveReadOnlyWorkspaceSkillMountCandidates(params: WorkspaceSkillMoun
   return mounts;
 }
 
+/**
+ * Collects the directories between a prepared source and its existing ancestor.
+ *
+ * The ancestor is compared in the normalized sandbox host-path form: fs-safe
+ * reports it through a native path resolution, which on Windows uses backslash
+ * separators while the sandbox host-path normalizer produces forward-slash
+ * drive paths, and the raw comparison would never terminate. A filesystem-root
+ * stop guards the walk against ancestors that can no longer be reached.
+ */
+export function resolveCreatedMountSourceDirectories(source: string, ancestor: string): string[] {
+  const normalizedAncestor = normalizeSandboxHostPath(ancestor);
+  const created: string[] = [];
+  let directory = source;
+  while (directory !== normalizedAncestor) {
+    const parent = path.dirname(directory);
+    if (parent === directory) {
+      break;
+    }
+    created.push(directory);
+    directory = parent;
+  }
+  return created;
+}
+
 /** Materialize protected sources and return the directories created by this producer. */
 export async function ensureReadOnlyWorkspaceSkillMountSources(
   params: WorkspaceSkillMountParams,
@@ -144,13 +171,7 @@ export async function ensureReadOnlyWorkspaceSkillMountSources(
     });
     await directory.mkdir(path.relative(ancestor, canonicalSource));
     assertCurrent?.();
-    for (
-      let createdDirectory = canonicalSource;
-      createdDirectory !== ancestor;
-      createdDirectory = path.dirname(createdDirectory)
-    ) {
-      created.push(createdDirectory);
-    }
+    created.push(...resolveCreatedMountSourceDirectories(canonicalSource, ancestor));
   }
   return created;
 }
