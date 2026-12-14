@@ -27,6 +27,7 @@ import {
 } from "../cron-creator-authority-context.js";
 import { CRON_TOOL_DISPLAY_SUMMARY } from "../tool-description-presets.js";
 import { setToolTerminalPresentation } from "../tool-terminal-presentation.js";
+import { bindAutomationsInRunCapability } from "./automations-in-run-capability.js";
 import { AUTOMATIONS_TOOL_NAME, isPersonalAutomationAction } from "./automations-tool-name.js";
 import {
   type AnyAgentTool,
@@ -131,6 +132,22 @@ function assertCronSelfRemoveScope(
     }
   }
   throw new Error(CRON_SELF_REMOVE_SCOPE_ERROR);
+}
+
+/**
+ * Whether a failed call's input targets the job this tool is bound to, using
+ * the same selector and self-scope rule `assertCronSelfRemoveScope` applies to
+ * in-run actions: reads `jobId` then its `id` alias, and treats an omitted
+ * selector as targeting the current job. Recovery calls this through the
+ * capability instead of parsing the selectors itself.
+ */
+function isCronSelfRemoveJobSelectorCurrent(input: unknown, selfRemoveOnlyJobId: string): boolean {
+  if (input === null || typeof input !== "object" || Array.isArray(input)) {
+    return true;
+  }
+  const params = input as Record<string, unknown>;
+  const id = readToolStringParam(params, "jobId") ?? readToolStringParam(params, "id");
+  return id === selfRemoveOnlyJobId || !id;
 }
 
 export function createCronTool(opts?: CronToolOptions): AnyAgentTool {
@@ -722,5 +739,19 @@ export function createCronTool(opts?: CronToolOptions): AnyAgentTool {
       return await executePlannedCronMutation(executeAction, slot?.release);
     },
   };
-  return setToolTerminalPresentation(tool, formatCronTerminalPresentation);
+  const presented = setToolTerminalPresentation(tool, formatCronTerminalPresentation);
+  const selfRemoveOnlyJobId = readCronSelfRemoveOnlyJobId(opts);
+  // Declare this tool's own in-run action availability (the same fact the
+  // executor guards check) so unknown-id recovery never infers it from schema
+  // visibility. Only a tool bound to a running job declares the capability.
+  // `isCurrentJobCall` reuses the same selector rule (`assertCronSelfRemoveScope`
+  // reads for in-run actions) so recovery delegates scope to the bound tool
+  // instead of parsing selectors itself.
+  return selfRemoveOnlyJobId
+    ? bindAutomationsInRunCapability(presented, {
+        jobId: selfRemoveOnlyJobId,
+        readAvailableActions: automation.readAvailableInRunActions,
+        isCurrentJobCall: (input) => isCronSelfRemoveJobSelectorCurrent(input, selfRemoveOnlyJobId),
+      })
+    : presented;
 }
