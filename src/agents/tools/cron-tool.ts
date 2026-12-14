@@ -27,6 +27,7 @@ import {
 } from "../cron-creator-authority-context.js";
 import { CRON_TOOL_DISPLAY_SUMMARY } from "../tool-description-presets.js";
 import { setToolTerminalPresentation } from "../tool-terminal-presentation.js";
+import { bindAutomationsInRunCapability } from "./automations-in-run-capability.js";
 import { AUTOMATIONS_TOOL_NAME, isPersonalAutomationAction } from "./automations-tool-name.js";
 import {
   type AnyAgentTool,
@@ -125,12 +126,30 @@ function assertCronSelfRemoveScope(
     action,
   );
   if (invocationAction || ["get", "remove", "runs"].includes(action)) {
-    const id = readToolStringParam(params, "jobId") ?? readToolStringParam(params, "id");
-    if (id === selfRemoveOnlyJobId || (invocationAction && !id)) {
+    if (isCronSelfRemoveCallTargetingCurrentJob(params, selfRemoveOnlyJobId, invocationAction)) {
       return;
     }
   }
   throw new Error(CRON_SELF_REMOVE_SCOPE_ERROR);
+}
+
+/**
+ * The single job-selector and self-scope predicate both the executor
+ * (`assertCronSelfRemoveScope`) and the bound tool's recovery capability
+ * (`isCurrentJobCall`) use. Reads `jobId` then its `id` alias — the same two
+ * keys the executor's scope check reads — and returns whether the call targets
+ * the bound job: an explicit selector must name this job, and an omitted
+ * selector targets the current job for in-run actions. Management actions
+ * (`get`, `remove`, `runs`) require an explicit match (no omitted-selector
+ * shortcut).
+ */
+function isCronSelfRemoveCallTargetingCurrentJob(
+  params: Record<string, unknown>,
+  selfRemoveOnlyJobId: string,
+  allowOmittedSelector: boolean,
+): boolean {
+  const id = readToolStringParam(params, "jobId") ?? readToolStringParam(params, "id");
+  return id === selfRemoveOnlyJobId || (allowOmittedSelector && !id);
 }
 
 export function createCronTool(opts?: CronToolOptions): AnyAgentTool {
@@ -722,5 +741,27 @@ export function createCronTool(opts?: CronToolOptions): AnyAgentTool {
       return await executePlannedCronMutation(executeAction, slot?.release);
     },
   };
-  return setToolTerminalPresentation(tool, formatCronTerminalPresentation);
+  const presented = setToolTerminalPresentation(tool, formatCronTerminalPresentation);
+  const selfRemoveOnlyJobId = readCronSelfRemoveOnlyJobId(opts);
+  // Declare this tool's own in-run action availability (the same fact the
+  // executor guards check) so unknown-id recovery never infers it from schema
+  // visibility. Only a tool bound to a running job declares the capability.
+  // `isCurrentJobCall` calls the same selector predicate
+  // (`isCronSelfRemoveCallTargetingCurrentJob`) that `assertCronSelfRemoveScope`
+  // uses for in-run actions, so recovery and execution share one targeting
+  // decision instead of duplicating the rule.
+  return selfRemoveOnlyJobId
+    ? bindAutomationsInRunCapability(presented, {
+        jobId: selfRemoveOnlyJobId,
+        readAvailableActions: automation.readAvailableInRunActions,
+        isCurrentJobCall: (input) =>
+          input !== null && typeof input === "object" && !Array.isArray(input)
+            ? isCronSelfRemoveCallTargetingCurrentJob(
+                input as Record<string, unknown>,
+                selfRemoveOnlyJobId,
+                true,
+              )
+            : true,
+      })
+    : presented;
 }

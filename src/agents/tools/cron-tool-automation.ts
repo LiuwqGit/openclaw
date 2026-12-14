@@ -105,6 +105,12 @@ function scratchReadResult(
   }
 }
 
+const IN_RUN_ACTIONS: ReadonlySet<string> = new Set([
+  "scratch_get",
+  "scratch_set",
+  "record_result",
+]);
+
 export function createCronAutomationActions(opts?: CronToolOptions) {
   const budget = resolveToolResultBudget(opts?.modelContextWindowTokens) ?? {
     maxChars: DEFAULT_MAX_LIVE_TOOL_RESULT_CHARS,
@@ -125,21 +131,109 @@ export function createCronAutomationActions(opts?: CronToolOptions) {
     opts?.runId && selfJobId && activeRun
       ? createAutomationResultRecorder(opts.runId, selfJobId)
       : undefined;
+  /**
+   * The single action-eligibility decision both recovery and execution use.
+   * Returns the action-specific dependencies the executor needs to run the
+   * action (narrowed, non-optional values), or `undefined` when the action is
+   * not recognized as an in-run command (`status`, `list`, management
+   * actions, …). Returns `null` when the action is recognized but the run is
+   * not eligible right now (run closed, recorder absent, …).
+   *
+   * The executor's dispatch cases call this and consume the returned
+   * dependencies directly, so there is no second guard to keep in sync and
+   * TypeScript narrowing is preserved. Payload validation (e.g. scratch_set
+   * content) and effect authorization (e.g. `recordCronNextCheckProposal`'s
+   * pacing check) stay at their existing executor boundaries.
+   */
+  type InRunActionEligibility =
+    | { action: "scratch_get" | "scratch_set"; selfJobId: string }
+    | { action: "record_result"; recordResult: ReturnType<typeof createAutomationResultRecorder> }
+    | { action: "next_check"; runId: string; jobId: string }
+    | null;
+  const resolveInRunAction = (action: string): InRunActionEligibility | undefined => {
+    const runId = opts?.runId?.trim();
+    switch (action) {
+      case "scratch_get":
+      case "scratch_set":
+        if (!selfJobId || !activeRun || !assertCurrentRun) {
+          return null;
+        }
+        break;
+      case "record_result":
+        if (!recordResult) {
+          return null;
+        }
+        break;
+      case "next_check":
+        if (!selfJobId || !runId || !activeRun || !assertCurrentRun) {
+          return null;
+        }
+        break;
+      default:
+        return undefined;
+    }
+    try {
+      assertCurrentRun?.();
+    } catch {
+      return null;
+    }
+    switch (action) {
+      case "scratch_get":
+      case "scratch_set":
+        return { action, selfJobId: selfJobId! };
+      case "record_result":
+        return { action, recordResult: recordResult! };
+      case "next_check":
+        return { action, runId: runId!, jobId: selfJobId! };
+      default:
+        return undefined;
+    }
+  };
+  /**
+   * Live read of the in-run actions this bound tool's executor accepts right
+   * now, derived from `resolveInRunAction` — the same eligibility decision the
+   * executor's dispatch cases use. `next_check` adds the pacing decision
+   * (`nextCheckEnabled`, already computed above) so recovery does not
+   * recommend a retry the executor's effect authorization would refuse.
+   * `record_result` is withheld once a result has been accepted: the recorder
+   * refuses a conflicting outcome (see #211548), so recovery must not steer
+   * the model into a retry that could turn a quiet completed run into a
+   * failed one. The executor keeps its identical-repeat idempotency.
+   */
+  const readAvailableInRunActions = (): ReadonlySet<string> => {
+    const available = new Set<string>();
+    for (const action of IN_RUN_ACTIONS) {
+      if (action === "record_result" && automationRun?.result) {
+        continue;
+      }
+      if (resolveInRunAction(action)) {
+        available.add(action);
+      }
+    }
+    if (nextCheckEnabled && resolveInRunAction("next_check")) {
+      available.add("next_check");
+    }
+    return available;
+  };
   return {
     activeRun,
     nextCheckEnabled,
     assertCurrent: assertCurrentRun,
+    readAvailableInRunActions,
     execute: async (
       action: string,
       params: Record<string, unknown>,
       callGateway: typeof callGatewayTool,
       gatewayOpts: GatewayCallOptions,
     ) => {
-      assertCurrentRun?.();
       switch (action) {
         case "scratch_get":
         case "scratch_set": {
-          if (!selfJobId || !activeRun || !assertCurrentRun) {
+          const eligible = resolveInRunAction(action);
+          if (
+            !eligible ||
+            (eligible.action !== "scratch_get" && eligible.action !== "scratch_set")
+          ) {
             throw new Error(
               "scratch actions are only available inside the currently running automation; use the automation editor for other jobs",
             );
@@ -148,7 +242,7 @@ export function createCronAutomationActions(opts?: CronToolOptions) {
           if (action === "scratch_get") {
             return scratchReadResult(
               await callGateway<CronScratchGetResult>("cron.scratch.get", gatewayOpts, {
-                id: selfJobId,
+                id: eligible.selfJobId,
               }),
               params,
               budget,
@@ -163,7 +257,7 @@ export function createCronAutomationActions(opts?: CronToolOptions) {
             throw new Error("scratch_set requires expectedRevision from scratch_get");
           }
           const result = await callGateway<CronScratchSetResult>("cron.scratch.set", gatewayOpts, {
-            id: selfJobId,
+            id: eligible.selfJobId,
             content: params.content,
             expectedRevision,
           });
@@ -176,22 +270,22 @@ export function createCronAutomationActions(opts?: CronToolOptions) {
           );
         }
         case "record_result": {
-          if (!selfJobId || !recordResult) {
+          const eligible = resolveInRunAction(action);
+          if (!eligible || eligible.action !== "record_result") {
             throw new Error(
               "record_result is only available inside the currently running automation",
             );
           }
           const outcome = params.outcome;
-          const result = recordResult({
+          const result = eligible.recordResult({
             outcome,
             ...(params.summary !== undefined ? { summary: params.summary } : {}),
           });
           return jsonResult({ ok: true, ...result });
         }
         case "next_check": {
-          const jobId = selfJobId;
-          const runId = opts?.runId?.trim();
-          if (!jobId || !runId || !activeRun || !assertCurrentRun) {
+          const eligible = resolveInRunAction(action);
+          if (!eligible || eligible.action !== "next_check") {
             throw new Error("cron next_check is only available to the currently running job");
           }
           const rawDuration = readToolStringParam(params, "in");
@@ -209,7 +303,7 @@ export function createCronAutomationActions(opts?: CronToolOptions) {
           if (delayMs <= 0) {
             throw new Error(NEXT_CHECK_DURATION_ERROR);
           }
-          recordCronNextCheckProposal(runId, jobId, delayMs);
+          recordCronNextCheckProposal(eligible.runId, eligible.jobId, delayMs);
           return jsonResult({ ok: true, delayMs });
         }
         default:

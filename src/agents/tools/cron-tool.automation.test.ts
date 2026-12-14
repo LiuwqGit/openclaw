@@ -399,4 +399,55 @@ describe("automation invocation tools", () => {
     invocation.closed = true;
     expect(receiptAuthority).toThrow("Automation invocation is no longer active");
   });
+
+  it.each([
+    ["jobId", { jobId: "other-job" }],
+    ["id", { id: "other-job" }],
+    ["job_id", { job_id: "other-job" }],
+  ] as const)(
+    "withholds in-run recovery for a cross-job %s selector through the real dispatcher",
+    async (_label, selector) => {
+      const { tool } = createInvocation(false);
+      const catalogRef = createToolSearchCatalogRef();
+      registerHeadlessToolSearchCatalog({ catalogRef, tools: [tool] });
+      const dispatch = expectDefined(
+        createToolSearchTools({ catalogRef }).find((t) => t.name === TOOL_CALL_RAW_TOOL_NAME),
+        "dispatch",
+      );
+      await expect(
+        dispatch.execute("proof", {
+          id: "record_result",
+          args: { ...selector, outcome: "done", summary: "Check completed" },
+        }),
+      ).rejects.toThrow(/Unknown tool id: record_result/);
+      const err = await dispatch
+        .execute("proof", {
+          id: "record_result",
+          args: { ...selector, outcome: "done", summary: "Check completed" },
+        })
+        .catch((e) => e as Error);
+      expect(err.message).not.toContain("args.action");
+      expect(err.message).toContain("Use tool_search to find a tool");
+    },
+  );
+
+  it("gives in-run recovery through the real dispatcher when no selector is present", async () => {
+    const { tool } = createInvocation(false);
+    const catalogRef = createToolSearchCatalogRef();
+    registerHeadlessToolSearchCatalog({ catalogRef, tools: [tool] });
+    const dispatch = expectDefined(
+      createToolSearchTools({ catalogRef }).find((t) => t.name === TOOL_CALL_RAW_TOOL_NAME),
+      "dispatch",
+    );
+    const err = await dispatch
+      .execute("proof", {
+        id: "record_result",
+        args: { outcome: "done", summary: "Check completed" },
+      })
+      .catch((e) => e as Error);
+    expect(err.message).toContain("Unknown tool id: record_result");
+    expect(err.message).toContain("args.action");
+    expect(err.message).toContain("record_result");
+    expect(err.message).toContain("Keep your existing arguments");
+  });
 });
