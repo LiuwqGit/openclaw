@@ -1,0 +1,2203 @@
+{
+  "measurement": {
+    "totalRows": 137,
+    "measuredRows": 77,
+    "helpButtons": 48,
+    "clippedWithoutButton": 0,
+    "clippedWithButton": 6,
+    "rows": [
+      {
+        "title": "启用诊断",
+        "summary": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+        "summaryText": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "启用诊断 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "诊断标志",
+        "summary": "按标志启用特定的诊断日志（例如 [\"telegram.http\"]）。",
+        "summaryText": "按标志启用特定的诊断日志（例如 [\"telegram.http\"]）。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "诊断标志 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "缓存跟踪",
+        "summary": "缓存跟踪日志设置，用于观察嵌入式运行中的缓存决策和载荷上下文。",
+        "summaryText": "缓存跟踪日志设置，用于观察嵌入式运行中的缓存决策和载荷上下文。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "缓存跟踪 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "OpenTelemetry",
+        "summary": "Gateway 组件生成的追踪、指标和日志的 OpenTelemetry 导出设置。",
+        "summaryText": "Gateway 组件生成的追踪、指标和日志的 OpenTelemetry 导出设置。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "OpenTelemetry 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "功能统计同意时间戳",
+        "summary": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+        "summaryText": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "功能统计同意时间戳 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "匿名功能统计",
+        "summary": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+        "summaryText": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "匿名功能统计 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "云端工作节点桌面（实验室）",
+        "summary": "为支持桌面的云端工作节点环境启用实验性的 worker.desktop.observe 接口和网页版应用的桌面面板。",
+        "summaryText": "为支持桌面的云端工作节点环境启用实验性的 worker.desktop.observe 接口和网页版应用的桌面面板。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "云端工作节点桌面（实验室） 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "必需的工作节点配置",
+        "summary": "要求所有会话都在使用此配置的工作节点上执行。",
+        "summaryText": "要求所有会话都在使用此配置的工作节点上执行。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "必需的工作节点配置 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "云端工作节点配置档案",
+        "summary": "具名云端工作节点配置档案。",
+        "summaryText": "具名云端工作节点配置档案。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "云端工作节点配置档案 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "云工作进程项目配置档案",
+        "summary": "以规范化的小写仓库标识（host/owner/repo）为键的默认云工作进程配置档案名称。",
+        "summaryText": "以规范化的小写仓库标识（host/owner/repo）为键的默认云工作进程配置档案名称。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "云工作进程项目配置档案 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "云端工作实例预备池",
+        "summary": "为后续会话预先准备并保持就绪的云端工作实例的限额。",
+        "summaryText": "为后续会话预先准备并保持就绪的云端工作实例的限额。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "云端工作实例预备池 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "桌面共享",
+        "summary": "启用此计算机的桌面源。",
+        "summaryText": "启用此计算机的桌面源。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "桌面共享 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "托管的 Linux 主机桌面",
+        "summary": "在 Linux 上运行并监控仅监听回环地址的无头 TigerVNC/XFCE 桌面。",
+        "summaryText": "在 Linux 上运行并监控仅监听回环地址的无头 TigerVNC/XFCE 桌面。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "托管的 Linux 主机桌面 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "本地 VNC 密码文件",
+        "summary": "VNC 密码文件的绝对路径。",
+        "summaryText": "VNC 密码文件的绝对路径。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "本地 VNC 密码文件 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "本地 VNC 端口",
+        "summary": "此计算机上已运行的 VNC 服务器的回环 RFB 端口（默认：5900）。",
+        "summaryText": "此计算机上已运行的 VNC 服务器的回环 RFB 端口（默认：5900）。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "本地 VNC 端口 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 548,
+        "clientWidth": 548,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "数据库引擎",
+        "summary": "默认存储引擎（默认值：sqlite）。",
+        "summaryText": "默认存储引擎（默认值：sqlite）。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "数据库引擎 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "各存储类别的数据库引擎",
+        "summary": "可为 state、agent、workboard、logbook 和 team-reports 单独覆盖引擎设置。",
+        "summaryText": "可为 state、agent、workboard、logbook 和 team-reports 单独覆盖引擎设置。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "各存储类别的数据库引擎 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "PostgreSQL",
+        "summary": "PostgreSQL 连接和模式命名。",
+        "summaryText": "PostgreSQL 连接和模式命名。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "PostgreSQL 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "存储位置",
+        "summary": "具名存储目标。",
+        "summaryText": "具名存储目标。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "存储位置 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "附件保留 TTL（小时）",
+        "summary": "由通用 mtime 清理机制处理的持久化媒体的可选保留时长，单位为小时。",
+        "summaryText": "由通用 mtime 清理机制处理的持久化媒体的可选保留时长，单位为小时。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "附件保留 TTL（小时） 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 548,
+        "clientWidth": 548,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "身份验证配置",
+        "summary": "具名身份验证配置（提供商 + 模式 + 可选电子邮件地址）。",
+        "summaryText": "具名身份验证配置（提供商 + 模式 + 可选电子邮件地址）。",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "身份验证配置顺序",
+        "summary": "按提供商列出的有序身份验证配置 ID（用于自动故障转移）。",
+        "summaryText": "按提供商列出的有序身份验证配置 ID（用于自动故障转移）。",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "智能体组策略",
+        "summary": "参与者执行顺序：\"parallel\"（默认值）表示并发运行智能体，\"sequential\" 表示按配置顺序运行。",
+        "summaryText": "参与者执行顺序：\"parallel\"（默认值）表示并发运行智能体，\"sequential\" 表示按配置顺序运行。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "智能体组策略 的帮助",
+        "clipped": true,
+        "scrollHeight": 35,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "环境变量覆盖值",
+        "summary": "以显式键值对指定的环境变量覆盖项，会合并到 OpenClaw 的运行时进程环境中。",
+        "summaryText": "以显式键值对指定的环境变量覆盖项，会合并到 OpenClaw 的运行时进程环境中。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "环境变量覆盖值 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "启用 Shell 环境导入",
+        "summary": "允许在启动初始化期间从用户 Shell 配置文件加载环境变量。",
+        "summaryText": "允许在启动初始化期间从用户 Shell 配置文件加载环境变量。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "启用 Shell 环境导入 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Shell 环境导入超时（毫秒）",
+        "summary": "解析 Shell 环境所允许的最长时间（毫秒），超时后将采用回退行为。",
+        "summaryText": "解析 Shell 环境所允许的最长时间（毫秒），超时后将采用回退行为。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "Shell 环境导入超时（毫秒） 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 548,
+        "clientWidth": 548,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "上次写入配置的版本",
+        "summary": "最近一次写入此配置的 OpenClaw 版本。",
+        "summaryText": "最近一次写入此配置的 OpenClaw 版本。",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "配置迁移标记",
+        "summary": "用于已完成配置迁移的有界兼容性标记。",
+        "summaryText": "用于已完成配置迁移的有界兼容性标记。",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "启用托管代理",
+        "summary": "显式覆盖托管代理设置。",
+        "summaryText": "显式覆盖托管代理设置。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "启用托管代理 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "托管代理环回模式",
+        "summary": "控制托管代理模式启用时 Gateway 环回控制平面的路由方式",
+        "summaryText": "控制托管代理模式启用时 Gateway 环回控制平面的路由方式",
+        "hasHelpButton": true,
+        "helpButtonLabel": "托管代理环回模式 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "托管代理 URL",
+        "summary": "托管正向代理 URL。",
+        "summaryText": "托管正向代理 URL。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "托管代理 URL 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "托管代理 TLS CA 文件",
+        "summary": "自定义 CA 证书包的文件系统路径，用于验证 HTTPS 托管代理端点的证书。",
+        "summaryText": "自定义 CA 证书包的文件系统路径，用于验证 HTTPS 托管代理端点的证书。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "托管代理 TLS CA 文件 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "密钥出站代理",
+        "summary": "由 Gateway 管理的环回代理，仅在发送出站请求时替换共享存储中的密钥哨兵值。",
+        "summaryText": "由 Gateway 管理的环回代理，仅在发送出站请求时替换共享存储中的密钥哨兵值。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "密钥出站代理 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "模型提供商",
+        "summary": "以提供商 ID 为键的模型端点配置。",
+        "summaryText": "以提供商 ID 为键的模型端点配置。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "模型提供商 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "模型目录模式",
+        "summary": "控制提供商目录的行为：\"merge\" 保留内置提供商并叠加您的自定义提供商，而 \"replace\" 仅使用您配置的提供商。",
+        "summaryText": "控制提供商目录的行为：\"merge\" 保留内置提供商并叠加您的自定义提供商，而 \"replace\" 仅使用您配置的提供商。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "模型目录模式 的帮助",
+        "clipped": true,
+        "scrollHeight": 35,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "模型目录刷新",
+        "summary": "控制内置模型目录的后台更新。",
+        "summaryText": "控制内置模型目录的后台更新。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "模型目录刷新 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "提供商用量",
+        "summary": "提供商报告的套餐用量的缓存设置。",
+        "summaryText": "提供商报告的套餐用量的缓存设置。",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Twitch",
+        "summary": "Twitch chat integration",
+        "summaryText": "Twitch chat integration",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 694,
+        "clientWidth": 694,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "A2A",
+        "summary": "Connect external agents through the A2A v1.0 protocol.",
+        "summaryText": "Connect external agents through the A2A v1.0 protocol.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Buzz",
+        "summary": "Connect OpenClaw agents to Buzz team rooms.",
+        "summaryText": "Connect OpenClaw agents to Buzz team rooms.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "ClickClack",
+        "summary": "self-hosted chat via first-class ClickClack bot tokens.",
+        "summaryText": "self-hosted chat via first-class ClickClack bot tokens.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "渠道默认设置",
+        "summary": "未设置提供商专属配置时，应用于各提供商的默认渠道行为。",
+        "summaryText": "未设置提供商专属配置时，应用于各提供商的默认渠道行为。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "渠道默认设置 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "Discord",
+        "summary": "very well supported right now.",
+        "summaryText": "very well supported right now.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Feishu",
+        "summary": "飞书/Lark enterprise messaging with doc/wiki/drive tools.",
+        "summaryText": "飞书/Lark enterprise messaging with doc/wiki/drive tools.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Google chat",
+        "summary": "Google Workspace Chat app with HTTP webhook.",
+        "summaryText": "Google Workspace Chat app with HTTP webhook.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "iMessage",
+        "summary": "Local iMessage/SMS through the imsg bridge, including private API message actions when enabled.",
+        "summaryText": "Local iMessage/SMS through the imsg bridge, including private API message actions when enabled.",
+        "hasHelpButton": true,
+        "helpButtonLabel": "iMessage 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "IRC",
+        "summary": "classic IRC networks with DM/channel routing and pairing controls.",
+        "summaryText": "classic IRC networks with DM/channel routing and pairing controls.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "LINE",
+        "summary": "LINE Messaging API webhook bot.",
+        "summaryText": "LINE Messaging API webhook bot.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Matrix",
+        "summary": "open protocol; install the plugin to enable.",
+        "summaryText": "open protocol; install the plugin to enable.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Mattermost",
+        "summary": "self-hosted Slack-style chat",
+        "summaryText": "self-hosted Slack-style chat",
+        "hasHelpButton": true,
+        "helpButtonLabel": "Mattermost 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "Microsoft Teams",
+        "summary": "Teams SDK; enterprise support.",
+        "summaryText": "Teams SDK; enterprise support.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Nextcloud talk",
+        "summary": "Self-hosted chat via Nextcloud Talk webhook bots.",
+        "summaryText": "Self-hosted chat via Nextcloud Talk webhook bots.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Nostr",
+        "summary": "Decentralized protocol",
+        "summaryText": "Decentralized protocol",
+        "hasHelpButton": true,
+        "helpButtonLabel": "Nostr 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "QA channel",
+        "summary": "Synthetic Slack-class transport for automated OpenClaw QA scenarios.",
+        "summaryText": "Synthetic Slack-class transport for automated OpenClaw QA scenarios.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Raft",
+        "summary": "Raft CLI wake bridge for human and agent collaboration.",
+        "summaryText": "Raft CLI wake bridge for human and agent collaboration.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Reef",
+        "summary": "Guarded end-to-end encrypted claw messaging.",
+        "summaryText": "Guarded end-to-end encrypted claw messaging.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Signal",
+        "summary": "signal-cli linked device with additional setup for the local REST bridge.",
+        "summaryText": "signal-cli linked device with additional setup for the local REST bridge.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Slack",
+        "summary": "supported (Socket Mode).",
+        "summaryText": "supported (Socket Mode).",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "SMS",
+        "summary": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies.",
+        "summaryText": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Synology chat",
+        "summary": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities.",
+        "summaryText": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Telegram",
+        "summary": "simplest way to get started — register a bot with @BotFather and get going.",
+        "summaryText": "simplest way to get started — register a bot with @BotFather and get going.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Tlon",
+        "summary": "decentralized messaging on Urbit",
+        "summaryText": "decentralized messaging on Urbit",
+        "hasHelpButton": true,
+        "helpButtonLabel": "Tlon 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "WhatsApp",
+        "summary": "works with your own number",
+        "summaryText": "works with your own number",
+        "hasHelpButton": true,
+        "helpButtonLabel": "WhatsApp 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "X (Twitter)",
+        "summary": "Allowlisted mentions with thread context and public replies.",
+        "summaryText": "Allowlisted mentions with thread context and public replies.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Zalo",
+        "summary": "Vietnam-focused messaging platform with Bot API.",
+        "summaryText": "Vietnam-focused messaging platform with Bot API.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Zalo personal",
+        "summary": "Zalo personal account via QR code login.",
+        "summaryText": "Zalo personal account via QR code login.",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "频道模型覆盖",
+        "summary": "映射关系：提供商 -> 频道 ID / 私信对象 ID -> 模型覆盖（值为 provider/model 或别名）。",
+        "summaryText": "映射关系：提供商 -> 频道 ID / 私信对象 ID -> 模型覆盖（值为 provider/model 或别名）。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "频道模型覆盖 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "消息审计范围",
+        "summary": "控制不含内容的消息生命周期记录：\"off\"（默认值）、\"direct\"（仅限已知的直接对话）或 \"all\"（包括直接对话、群组、频道和未知对话类型）。",
+        "summaryText": "控制不含内容的消息生命周期记录：\"off\"（默认值）、\"direct\"（仅限已知的直接对话）或 \"all\"（包括直接对话、群组、频道和未知对话类型）。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "消息审计范围 的帮助",
+        "clipped": true,
+        "scrollHeight": 35,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "控制台日志级别",
+        "summary": "控制台专用日志阈值：\"silent\"、\"fatal\"、\"error\"、\"warn\"、\"info\"、\"debug\" 或 \"trace\"，用于控制终端输出。",
+        "summaryText": "控制台专用日志阈值：\"silent\"、\"fatal\"、\"error\"、\"warn\"、\"info\"、\"debug\" 或 \"trace\"，用于控制终端输出。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "控制台日志级别 的帮助",
+        "clipped": true,
+        "scrollHeight": 35,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "控制台日志样式",
+        "summary": "控制台输出格式样式：\"pretty\" 或 \"json\"。",
+        "summaryText": "控制台输出格式样式：\"pretty\" 或 \"json\"。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "控制台日志样式 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "日志文件路径",
+        "summary": "可选的持久化日志输出文件路径，可与控制台日志同时使用，也可替代控制台日志。",
+        "summaryText": "可选的持久化日志输出文件路径，可与控制台日志同时使用，也可替代控制台日志。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "日志文件路径 的帮助",
+        "clipped": true,
+        "scrollHeight": 35,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "日志级别",
+        "summary": "运行时日志记录器输出的主日志级别阈值",
+        "summaryText": "运行时日志记录器输出的主日志级别阈值",
+        "hasHelpButton": true,
+        "helpButtonLabel": "日志级别 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "自定义脱敏模式",
+        "summary": "自定义正则表达式字符串会替换日志和诊断信息的默认字符串列表。",
+        "summaryText": "自定义正则表达式字符串会替换日志和诊断信息的默认字符串列表。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "自定义脱敏模式 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 636,
+        "clientWidth": 636,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "审计台账",
+        "summary": "供操作人员查阅的审计历史记录，仅包含元数据且保留量有限。",
+        "summaryText": "供操作人员查阅的审计历史记录，仅包含元数据且保留量有限。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "审计台账 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "初始设置",
+        "summary": "初始设置的发现偏好和只读设置历史记录。",
+        "summaryText": "初始设置的发现偏好和只读设置历史记录。",
+        "hasHelpButton": false,
+        "helpButtonLabel": null,
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 667,
+        "clientWidth": 667,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "设置发现访问权限",
+        "summary": "引导式设置中的发现授权模式：\"full\" 静默扫描，\"guarded\" 则在检查本地应用前询问。",
+        "summaryText": "引导式设置中的发现授权模式：\"full\" 静默扫描，\"guarded\" 则在检查本地应用前询问。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "设置发现访问权限 的帮助",
+        "clipped": true,
+        "scrollHeight": 35,
+        "clientHeight": 17,
+        "scrollWidth": 402,
+        "clientWidth": 402,
+        "lineClamp": "1",
+        "overflow": "hidden"
+      },
+      {
+        "title": "设置应用推荐",
+        "summary": "控制引导式设置是否可以使用已安装应用的标签来推荐相关插件和技能。",
+        "summaryText": "控制引导式设置是否可以使用已安装应用的标签来推荐相关插件和技能。",
+        "hasHelpButton": true,
+        "helpButtonLabel": "设置应用推荐 的帮助",
+        "clipped": false,
+        "scrollHeight": 17,
+        "clientHeight": 17,
+        "scrollWidth": 650,
+        "clientWidth": 650,
+        "lineClamp": null,
+        "overflow": "visible"
+      }
+    ]
+  },
+  "cacheTrace": {
+    "title": "缓存跟踪",
+    "summary": "缓存跟踪日志设置，用于观察嵌入式运行中的缓存决策和载荷上下文。",
+    "summaryText": "缓存跟踪日志设置，用于观察嵌入式运行中的缓存决策和载荷上下文。",
+    "hasHelpButton": true,
+    "helpButtonLabel": "缓存跟踪 的帮助",
+    "clipped": false,
+    "scrollHeight": 17,
+    "clientHeight": 17,
+    "scrollWidth": 667,
+    "clientWidth": 667,
+    "lineClamp": "1",
+    "overflow": "hidden"
+  },
+  "helpPanelText": "缓存跟踪日志设置，用于观察嵌入式运行中的缓存决策和载荷上下文。请仅在调试时临时启用，并在调试结束后禁用，以减少日志中留存的敏感信息。",
+  "helpPanelVisible": true,
+  "english": {
+    "measuredRows": 77,
+    "helpButtons": 50,
+    "clippedWithoutButton": 0,
+    "rows": [
+      {
+        "title": "Cache trace enabled",
+        "summary": "Log cache trace snapshots for embedded agent runs.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Enabled",
+        "summary": "Master toggle for diagnostics instrumentation output in logs and telemetry wiring paths.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Flags",
+        "summary": "Enable targeted diagnostics logs by flag (e.g. [\"telegram.http\"]).",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "OpenTelemetry",
+        "summary": "OpenTelemetry export settings for traces, metrics, and logs emitted by gateway components.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Feature statistics consent timestamp",
+        "summary": "ISO timestamp recording when the operator accepted or declined anonymous feature statistics.",
+        "hasHelpButton": true,
+        "clipped": true
+      },
+      {
+        "title": "Anonymous feature statistics",
+        "summary": "Shares enabled channel and provider names, plugin count, and recent session count with the daily update check.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Desktop (labs)",
+        "summary": "Enables the experimental worker.desktop.observe surface and web app Desktop panel for desktop-capable cloud worker environments.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Ready reserve cap",
+        "summary": "Gateway-wide cap on unassigned prepared cloud workers across projects and profiles.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Required worker profile",
+        "summary": "Require every session to execute on this worker profile.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Cloud worker profiles",
+        "summary": "Named cloud worker profiles.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Cloud worker project profiles",
+        "summary": "Default cloud worker profile names keyed by normalized lowercase repository identity (host/owner/repo).",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Sharing",
+        "summary": "Enables this machine's desktop source.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Managed Linux host desktop",
+        "summary": "Runs and supervises a loopback-only headless TigerVNC/XFCE desktop on Linux.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Local VNC password file",
+        "summary": "Absolute path to the VNC password file.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Local VNC port",
+        "summary": "Loopback RFB port of an already-running VNC server on this machine.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Engine",
+        "summary": "Default store engine.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Family database engines",
+        "summary": "Optional engine overrides for state, agent, workboard, logbook, and team-reports.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "PostgreSQL",
+        "summary": "PostgreSQL connection and schema naming.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Storage locations",
+        "summary": "Named storage destinations.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Retention TTL (hours)",
+        "summary": "Optional retention window in hours for persisted media handled by the general mtime sweep.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Auth profiles",
+        "summary": "Named auth profiles (provider + mode + optional email).",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Auth profile order",
+        "summary": "Ordered auth profile IDs per provider (used for automatic failover).",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Agent group strategy",
+        "summary": "Participant execution order",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Environment variable overrides",
+        "summary": "Explicit key/value environment variable overrides merged into runtime process environment for OpenClaw.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Shell environment import enabled",
+        "summary": "Enables loading environment variables from the user shell profile during startup initialization.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Shell environment import timeout (ms)",
+        "summary": "Maximum time in milliseconds allowed for shell environment resolution before fallback behavior applies.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Config last touched version",
+        "summary": "OpenClaw version that most recently wrote this config.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Config migration markers",
+        "summary": "Bounded compatibility markers for completed config migrations.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Enabled",
+        "summary": "Explicit managed-proxy override.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Loopback mode",
+        "summary": "Controls Gateway loopback control-plane routing while managed proxy mode is active",
+        "hasHelpButton": true,
+        "clipped": true
+      },
+      {
+        "title": "URL",
+        "summary": "Managed forward proxy URL.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "TLS CA file",
+        "summary": "Filesystem path to a custom CA bundle used to verify an HTTPS managed proxy endpoint certificate.",
+        "hasHelpButton": true,
+        "clipped": true
+      },
+      {
+        "title": "Egress proxy",
+        "summary": "Gateway-owned loopback proxy that replaces shared-store secret sentinels only at outbound request time.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Model providers",
+        "summary": "Model endpoint configurations keyed by provider ID.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Catalog mode",
+        "summary": "Controls provider catalog behavior",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Provider usage cache TTL (ms)",
+        "summary": "Reuse provider usage snapshots for this many milliseconds.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Catalog refresh",
+        "summary": "Controls background updates to the bundled model catalog.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Twitch",
+        "summary": "Twitch chat integration",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "A2A",
+        "summary": "Connect external agents through the A2A v1.0 protocol.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Buzz",
+        "summary": "Connect OpenClaw agents to Buzz team rooms.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "ClickClack",
+        "summary": "self-hosted chat via first-class ClickClack bot tokens.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Defaults",
+        "summary": "Default channel behavior applied across providers when provider-specific settings are not set.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Discord",
+        "summary": "very well supported right now.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Feishu",
+        "summary": "飞书/Lark enterprise messaging with doc/wiki/drive tools.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Google chat",
+        "summary": "Google Workspace Chat app with HTTP webhook.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "iMessage",
+        "summary": "Local iMessage/SMS through the imsg bridge, including private API message actions when enabled.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "IRC",
+        "summary": "classic IRC networks with DM/channel routing and pairing controls.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "LINE",
+        "summary": "LINE Messaging API webhook bot.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Matrix",
+        "summary": "open protocol; install the plugin to enable.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Mattermost",
+        "summary": "self-hosted Slack-style chat",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Microsoft Teams",
+        "summary": "Teams SDK; enterprise support.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Nextcloud talk",
+        "summary": "Self-hosted chat via Nextcloud Talk webhook bots.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Nostr",
+        "summary": "Decentralized protocol",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "QA channel",
+        "summary": "Synthetic Slack-class transport for automated OpenClaw QA scenarios.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Raft",
+        "summary": "Raft CLI wake bridge for human and agent collaboration.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Reef",
+        "summary": "Guarded end-to-end encrypted claw messaging.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Signal",
+        "summary": "signal-cli linked device with additional setup for the local REST bridge.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Slack",
+        "summary": "supported (Socket Mode).",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "SMS",
+        "summary": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Synology chat",
+        "summary": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Telegram",
+        "summary": "simplest way to get started — register a bot with @BotFather and get going.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Tlon",
+        "summary": "decentralized messaging on Urbit",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "WhatsApp",
+        "summary": "works with your own number",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "X (Twitter)",
+        "summary": "Allowlisted mentions with thread context and public replies.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Zalo",
+        "summary": "Vietnam-focused messaging platform with Bot API.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Zalo personal",
+        "summary": "Zalo personal account via QR code login.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Channel model overrides",
+        "summary": "Map provider -> channel id / DM peer id -> model override (values are provider/model or aliases).",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Message audit scope",
+        "summary": "Controls content-free message lifecycle records",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Console log level",
+        "summary": "Console-specific log threshold",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Console log style",
+        "summary": "Console output format style",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Log file path",
+        "summary": "Optional file path for persisted log output in addition to or instead of console logging.",
+        "hasHelpButton": true,
+        "clipped": true
+      },
+      {
+        "title": "Log level",
+        "summary": "Primary log level threshold for runtime logger output",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Custom redaction patterns",
+        "summary": "Custom regex strings replace the default string list for logs and diagnostics.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Audit ledger",
+        "summary": "Bounded metadata-only audit history for operator review.",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Setup",
+        "summary": "Discovery preferences for setup and read-only setup history.",
+        "hasHelpButton": false,
+        "clipped": false
+      },
+      {
+        "title": "Setup discovery access",
+        "summary": "Discovery consent for guided setup",
+        "hasHelpButton": true,
+        "clipped": false
+      },
+      {
+        "title": "Setup app recommendations",
+        "summary": "Controls whether guided setup may use installed-application labels to recommend relevant plugins and skills.",
+        "hasHelpButton": true,
+        "clipped": false
+      }
+    ]
+  },
+  "englishCacheTrace": {
+    "title": "Cache trace enabled",
+    "summary": "Log cache trace snapshots for embedded agent runs.",
+    "hasHelpButton": true,
+    "clipped": false
+  },
+  "narrow": {
+    "measuredRows": 77,
+    "helpButtons": 48,
+    "clippedWithoutButton": 0,
+    "rows": [
+      {
+        "title": "启用诊断",
+        "summary": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "诊断标志",
+        "summary": "按标志启用特定的诊断日志（例如 [\"telegram.http\"]）。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "缓存跟踪",
+        "summary": "缓存跟踪日志设置，用于观察嵌入式运行中的缓存决策和载荷上下文。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "OpenTelemetry",
+        "summary": "Gateway 组件生成的追踪、指标和日志的 OpenTelemetry 导出设置。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "功能统计同意时间戳",
+        "summary": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "匿名功能统计",
+        "summary": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "云端工作节点桌面（实验室）",
+        "summary": "为支持桌面的云端工作节点环境启用实验性的 worker.desktop.observe 接口和网页版应用的桌面面板。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "必需的工作节点配置",
+        "summary": "要求所有会话都在使用此配置的工作节点上执行。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "云端工作节点配置档案",
+        "summary": "具名云端工作节点配置档案。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "云工作进程项目配置档案",
+        "summary": "以规范化的小写仓库标识（host/owner/repo）为键的默认云工作进程配置档案名称。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "云端工作实例预备池",
+        "summary": "为后续会话预先准备并保持就绪的云端工作实例的限额。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "桌面共享",
+        "summary": "启用此计算机的桌面源。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "托管的 Linux 主机桌面",
+        "summary": "在 Linux 上运行并监控仅监听回环地址的无头 TigerVNC/XFCE 桌面。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "本地 VNC 密码文件",
+        "summary": "VNC 密码文件的绝对路径。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "本地 VNC 端口",
+        "summary": "此计算机上已运行的 VNC 服务器的回环 RFB 端口（默认：5900）。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "数据库引擎",
+        "summary": "默认存储引擎（默认值：sqlite）。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "各存储类别的数据库引擎",
+        "summary": "可为 state、agent、workboard、logbook 和 team-reports 单独覆盖引擎设置。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "PostgreSQL",
+        "summary": "PostgreSQL 连接和模式命名。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "存储位置",
+        "summary": "具名存储目标。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "附件保留 TTL（小时）",
+        "summary": "由通用 mtime 清理机制处理的持久化媒体的可选保留时长，单位为小时。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "身份验证配置",
+        "summary": "具名身份验证配置（提供商 + 模式 + 可选电子邮件地址）。",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "身份验证配置顺序",
+        "summary": "按提供商列出的有序身份验证配置 ID（用于自动故障转移）。",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "智能体组策略",
+        "summary": "参与者执行顺序：\"parallel\"（默认值）表示并发运行智能体，\"sequential\" 表示按配置顺序运行。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "环境变量覆盖值",
+        "summary": "以显式键值对指定的环境变量覆盖项，会合并到 OpenClaw 的运行时进程环境中。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "启用 Shell 环境导入",
+        "summary": "允许在启动初始化期间从用户 Shell 配置文件加载环境变量。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Shell 环境导入超时（毫秒）",
+        "summary": "解析 Shell 环境所允许的最长时间（毫秒），超时后将采用回退行为。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "上次写入配置的版本",
+        "summary": "最近一次写入此配置的 OpenClaw 版本。",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "配置迁移标记",
+        "summary": "用于已完成配置迁移的有界兼容性标记。",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "启用托管代理",
+        "summary": "显式覆盖托管代理设置。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "托管代理环回模式",
+        "summary": "控制托管代理模式启用时 Gateway 环回控制平面的路由方式",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "托管代理 URL",
+        "summary": "托管正向代理 URL。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "托管代理 TLS CA 文件",
+        "summary": "自定义 CA 证书包的文件系统路径，用于验证 HTTPS 托管代理端点的证书。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "密钥出站代理",
+        "summary": "由 Gateway 管理的环回代理，仅在发送出站请求时替换共享存储中的密钥哨兵值。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "模型提供商",
+        "summary": "以提供商 ID 为键的模型端点配置。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "模型目录模式",
+        "summary": "控制提供商目录的行为：\"merge\" 保留内置提供商并叠加您的自定义提供商，而 \"replace\" 仅使用您配置的提供商。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "模型目录刷新",
+        "summary": "控制内置模型目录的后台更新。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "提供商用量",
+        "summary": "提供商报告的套餐用量的缓存设置。",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Twitch",
+        "summary": "Twitch chat integration",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "A2A",
+        "summary": "Connect external agents through the A2A v1.0 protocol.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Buzz",
+        "summary": "Connect OpenClaw agents to Buzz team rooms.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "ClickClack",
+        "summary": "self-hosted chat via first-class ClickClack bot tokens.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "渠道默认设置",
+        "summary": "未设置提供商专属配置时，应用于各提供商的默认渠道行为。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "Discord",
+        "summary": "very well supported right now.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Feishu",
+        "summary": "飞书/Lark enterprise messaging with doc/wiki/drive tools.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Google chat",
+        "summary": "Google Workspace Chat app with HTTP webhook.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "iMessage",
+        "summary": "Local iMessage/SMS through the imsg bridge, including private API message actions when enabled.",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "IRC",
+        "summary": "classic IRC networks with DM/channel routing and pairing controls.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "LINE",
+        "summary": "LINE Messaging API webhook bot.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Matrix",
+        "summary": "open protocol; install the plugin to enable.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Mattermost",
+        "summary": "self-hosted Slack-style chat",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "Microsoft Teams",
+        "summary": "Teams SDK; enterprise support.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Nextcloud talk",
+        "summary": "Self-hosted chat via Nextcloud Talk webhook bots.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Nostr",
+        "summary": "Decentralized protocol",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "QA channel",
+        "summary": "Synthetic Slack-class transport for automated OpenClaw QA scenarios.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Raft",
+        "summary": "Raft CLI wake bridge for human and agent collaboration.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Reef",
+        "summary": "Guarded end-to-end encrypted claw messaging.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Signal",
+        "summary": "signal-cli linked device with additional setup for the local REST bridge.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Slack",
+        "summary": "supported (Socket Mode).",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "SMS",
+        "summary": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Synology chat",
+        "summary": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Telegram",
+        "summary": "simplest way to get started — register a bot with @BotFather and get going.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Tlon",
+        "summary": "decentralized messaging on Urbit",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "WhatsApp",
+        "summary": "works with your own number",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "X (Twitter)",
+        "summary": "Allowlisted mentions with thread context and public replies.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Zalo",
+        "summary": "Vietnam-focused messaging platform with Bot API.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "Zalo personal",
+        "summary": "Zalo personal account via QR code login.",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "频道模型覆盖",
+        "summary": "映射关系：提供商 -> 频道 ID / 私信对象 ID -> 模型覆盖（值为 provider/model 或别名）。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "消息审计范围",
+        "summary": "控制不含内容的消息生命周期记录：\"off\"（默认值）、\"direct\"（仅限已知的直接对话）或 \"all\"（包括直接对话、群组、频道和未知对话类型）。",
+        "hasHelpButton": true,
+        "clipped": true,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "控制台日志级别",
+        "summary": "控制台专用日志阈值：\"silent\"、\"fatal\"、\"error\"、\"warn\"、\"info\"、\"debug\" 或 \"trace\"，用于控制终端输出。",
+        "hasHelpButton": true,
+        "clipped": true,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "控制台日志样式",
+        "summary": "控制台输出格式样式：\"pretty\" 或 \"json\"。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "日志文件路径",
+        "summary": "可选的持久化日志输出文件路径，可与控制台日志同时使用，也可替代控制台日志。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "日志级别",
+        "summary": "运行时日志记录器输出的主日志级别阈值",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "自定义脱敏模式",
+        "summary": "自定义正则表达式字符串会替换日志和诊断信息的默认字符串列表。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "审计台账",
+        "summary": "供操作人员查阅的审计历史记录，仅包含元数据且保留量有限。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "初始设置",
+        "summary": "初始设置的发现偏好和只读设置历史记录。",
+        "hasHelpButton": false,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      },
+      {
+        "title": "设置发现访问权限",
+        "summary": "引导式设置中的发现授权模式：\"full\" 静默扫描，\"guarded\" 则在检查本地应用前询问。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": "2",
+        "overflow": "hidden"
+      },
+      {
+        "title": "设置应用推荐",
+        "summary": "控制引导式设置是否可以使用已安装应用的标签来推荐相关插件和技能。",
+        "hasHelpButton": true,
+        "clipped": false,
+        "lineClamp": null,
+        "overflow": "visible"
+      }
+    ]
+  }
+}
