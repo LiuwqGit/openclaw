@@ -1,0 +1,1580 @@
+{
+  "label": "headfix2",
+  "checkout": "/media/vdc/work/code/PR/.orca/worktrees/PR/clownfish",
+  "port": 19251,
+  "height": 1080,
+  "runs": [
+    {
+      "scenario": "A",
+      "label": "headfix2-400-A",
+      "origin": null,
+      "navClick": null,
+      "snapshot": {
+        "available": true,
+        "ready": true,
+        "gatewayPhase": "connected",
+        "routeReady": true,
+        "routeStatus": "success"
+      },
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0.073223,
+      "clsAll": 0.073223,
+      "clsDataArrival": null,
+      "marks": {
+        "loadStart": 842.1,
+        "formReady": 6214.6,
+        "settleEnd": 9220.2
+      },
+      "entries": [
+        {
+          "value": 0.07322282878943759,
+          "startTime": 3918.1,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 12,
+                "y": 181.390625,
+                "width": 376,
+                "height": 235.6875,
+                "top": 181.390625,
+                "right": 388,
+                "bottom": 417.078125,
+                "left": 12
+              },
+              "currentRect": {
+                "x": 12,
+                "y": 386.953125,
+                "width": 376,
+                "height": 235.6875,
+                "top": 386.953125,
+                "right": 388,
+                "bottom": 622.640625,
+                "left": 12
+              },
+              "node": {
+                "tag": "DIV",
+                "id": "config-section-panel",
+                "cls": "config-content",
+                "rowTitle": null,
+                "text": "正在加载…"
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/headfix2-400-A-A-400.png",
+      "wrapProbe": {
+        "candidates": [
+          {
+            "title": "Telegram",
+            "fullLen": 75,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78
+            },
+            "text": "simplest way to get started — register a bot with @BotFather and get going.",
+            "rectAfterScroll": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78,
+              "viewportH": 1080
+            }
+          },
+          {
+            "title": "Signal",
+            "fullLen": 73,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7917,
+              "w": 374,
+              "h": 78
+            },
+            "text": "signal-cli linked device with additional setup for the local REST bridge."
+          },
+          {
+            "title": "Synology chat",
+            "fullLen": 72,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8133,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+          },
+          {
+            "title": "QA channel",
+            "fullLen": 68,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7719,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+          },
+          {
+            "title": "IRC",
+            "fullLen": 66,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7277,
+              "w": 374,
+              "h": 78
+            },
+            "text": "classic IRC networks with DM/channel routing and pairing controls."
+          },
+          {
+            "title": "SMS",
+            "fullLen": 65,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8055,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies."
+          },
+          {
+            "title": "X (Twitter)",
+            "fullLen": 60,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8411,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Allowlisted mentions with thread context and public replies."
+          },
+          {
+            "title": "ClickClack",
+            "fullLen": 55,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 6879,
+              "w": 374,
+              "h": 60
+            },
+            "text": "self-hosted chat via first-class ClickClack bot tokens."
+          },
+          {
+            "title": "Feishu",
+            "fullLen": 55,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7078,
+              "w": 374,
+              "h": 60
+            },
+            "text": "飞书/Lark enterprise messaging with doc/wiki/drive tools."
+          },
+          {
+            "title": "A2A",
+            "fullLen": 54,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 6758,
+              "w": 374,
+              "h": 60
+            },
+            "text": "A2A peer authentication, discovery, and task delivery."
+          },
+          {
+            "title": "Nextcloud talk",
+            "fullLen": 49,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7597,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Self-hosted chat via Nextcloud Talk webhook bots."
+          },
+          {
+            "title": "Zalo",
+            "fullLen": 48,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8471,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Vietnam-focused messaging platform with Bot API."
+          }
+        ],
+        "wrappedNoHelp": [
+          {
+            "title": "Telegram",
+            "fullLen": 75,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78
+            },
+            "text": "simplest way to get started — register a bot with @BotFather and get going.",
+            "rectAfterScroll": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78,
+              "viewportH": 1080
+            }
+          },
+          {
+            "title": "Signal",
+            "fullLen": 73,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7917,
+              "w": 374,
+              "h": 78
+            },
+            "text": "signal-cli linked device with additional setup for the local REST bridge."
+          },
+          {
+            "title": "Synology chat",
+            "fullLen": 72,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8133,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+          },
+          {
+            "title": "QA channel",
+            "fullLen": 68,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7719,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+          },
+          {
+            "title": "IRC",
+            "fullLen": 66,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7277,
+              "w": 374,
+              "h": 78
+            },
+            "text": "classic IRC networks with DM/channel routing and pairing controls."
+          }
+        ]
+      },
+      "wrappedScreenshot": "/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/headfix2-400-A-400-wrapped-no-help.png",
+      "wrappedRow": {
+        "title": "Telegram",
+        "fullLen": 75,
+        "scrollH": 35,
+        "clientH": 35,
+        "lineHeight": 17.4,
+        "lines": 2,
+        "truncated": false,
+        "cls": "settings-row__desc",
+        "rect": {
+          "x": 13,
+          "y": 8210,
+          "w": 374,
+          "h": 78
+        },
+        "text": "simplest way to get started — register a bot with @BotFather and get going.",
+        "rectAfterScroll": {
+          "x": 13,
+          "y": 8210,
+          "w": 374,
+          "h": 78,
+          "viewportH": 1080
+        }
+      },
+      "width": 400
+    },
+    {
+      "scenario": "B",
+      "label": "headfix2-400-B",
+      "origin": {
+        "rows": 30,
+        "fields": 0,
+        "summaries": 22,
+        "helpButtons": 1,
+        "path": "/settings/appearance",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "navClick": null,
+      "click": "js-click",
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0.013864,
+      "clsAll": 0.013864,
+      "clsDataArrival": 0.013864,
+      "marks": {
+        "resetAt": 3159.6,
+        "navClick": 3160.9,
+        "formReady": 8329.5,
+        "settleEnd": 11337.3
+      },
+      "entries": [
+        {
+          "value": 0.013864192708333332,
+          "startTime": 6389.5,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 4,
+                "y": 128.78125,
+                "width": 384,
+                "height": 951.21875,
+                "top": 128.78125,
+                "right": 388,
+                "bottom": 1080,
+                "left": 4
+              },
+              "currentRect": {
+                "x": 12,
+                "y": 111.390625,
+                "width": 376,
+                "height": 511.25,
+                "top": 111.390625,
+                "right": 388,
+                "bottom": 622.640625,
+                "left": 12
+              },
+              "node": {
+                "tag": "SECTION",
+                "id": null,
+                "cls": "settings-workspace",
+                "rowTitle": null,
+                "text": "表单原始配置核心环境身份验证元数据日志诊断机密设置智能体默认设置模型通信频道广播其他TelemetryAccessGroupsWorktreeRootRepos"
+              }
+            }
+          ]
+        }
+      ],
+      "wrapProbe": {
+        "candidates": [
+          {
+            "title": "Telegram",
+            "fullLen": 75,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78
+            },
+            "text": "simplest way to get started — register a bot with @BotFather and get going."
+          },
+          {
+            "title": "Signal",
+            "fullLen": 73,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7917,
+              "w": 374,
+              "h": 78
+            },
+            "text": "signal-cli linked device with additional setup for the local REST bridge."
+          },
+          {
+            "title": "Synology chat",
+            "fullLen": 72,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8133,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+          },
+          {
+            "title": "QA channel",
+            "fullLen": 68,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7719,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+          },
+          {
+            "title": "IRC",
+            "fullLen": 66,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7277,
+              "w": 374,
+              "h": 78
+            },
+            "text": "classic IRC networks with DM/channel routing and pairing controls."
+          },
+          {
+            "title": "SMS",
+            "fullLen": 65,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8055,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies."
+          },
+          {
+            "title": "X (Twitter)",
+            "fullLen": 60,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8411,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Allowlisted mentions with thread context and public replies."
+          },
+          {
+            "title": "ClickClack",
+            "fullLen": 55,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 6879,
+              "w": 374,
+              "h": 60
+            },
+            "text": "self-hosted chat via first-class ClickClack bot tokens."
+          },
+          {
+            "title": "Feishu",
+            "fullLen": 55,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7078,
+              "w": 374,
+              "h": 60
+            },
+            "text": "飞书/Lark enterprise messaging with doc/wiki/drive tools."
+          },
+          {
+            "title": "A2A",
+            "fullLen": 54,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 6758,
+              "w": 374,
+              "h": 60
+            },
+            "text": "A2A peer authentication, discovery, and task delivery."
+          },
+          {
+            "title": "Nextcloud talk",
+            "fullLen": 49,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7597,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Self-hosted chat via Nextcloud Talk webhook bots."
+          },
+          {
+            "title": "Zalo",
+            "fullLen": 48,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8471,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Vietnam-focused messaging platform with Bot API."
+          }
+        ],
+        "wrappedNoHelp": [
+          {
+            "title": "Telegram",
+            "fullLen": 75,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78
+            },
+            "text": "simplest way to get started — register a bot with @BotFather and get going."
+          },
+          {
+            "title": "Signal",
+            "fullLen": 73,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7917,
+              "w": 374,
+              "h": 78
+            },
+            "text": "signal-cli linked device with additional setup for the local REST bridge."
+          },
+          {
+            "title": "Synology chat",
+            "fullLen": 72,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8133,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+          },
+          {
+            "title": "QA channel",
+            "fullLen": 68,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7719,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+          },
+          {
+            "title": "IRC",
+            "fullLen": 66,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7277,
+              "w": 374,
+              "h": 78
+            },
+            "text": "classic IRC networks with DM/channel routing and pairing controls."
+          }
+        ]
+      },
+      "width": 400
+    },
+    {
+      "scenario": "C",
+      "label": "headfix2-400-C",
+      "origin": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "navClick": null,
+      "click": "js-click",
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0,
+      "clsAll": 0,
+      "clsDataArrival": 0,
+      "marks": {
+        "resetAt": 63362,
+        "navClick": 63363.9,
+        "formReady": 67911.8,
+        "settleEnd": 70918.1
+      },
+      "entries": [],
+      "wrapProbe": {
+        "candidates": [
+          {
+            "title": "Telegram",
+            "fullLen": 75,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78
+            },
+            "text": "simplest way to get started — register a bot with @BotFather and get going."
+          },
+          {
+            "title": "Signal",
+            "fullLen": 73,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7917,
+              "w": 374,
+              "h": 78
+            },
+            "text": "signal-cli linked device with additional setup for the local REST bridge."
+          },
+          {
+            "title": "Synology chat",
+            "fullLen": 72,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8133,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+          },
+          {
+            "title": "QA channel",
+            "fullLen": 68,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7719,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+          },
+          {
+            "title": "IRC",
+            "fullLen": 66,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7277,
+              "w": 374,
+              "h": 78
+            },
+            "text": "classic IRC networks with DM/channel routing and pairing controls."
+          },
+          {
+            "title": "SMS",
+            "fullLen": 65,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8055,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies."
+          },
+          {
+            "title": "X (Twitter)",
+            "fullLen": 60,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8411,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Allowlisted mentions with thread context and public replies."
+          },
+          {
+            "title": "ClickClack",
+            "fullLen": 55,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 6879,
+              "w": 374,
+              "h": 60
+            },
+            "text": "self-hosted chat via first-class ClickClack bot tokens."
+          },
+          {
+            "title": "Feishu",
+            "fullLen": 55,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7078,
+              "w": 374,
+              "h": 60
+            },
+            "text": "飞书/Lark enterprise messaging with doc/wiki/drive tools."
+          },
+          {
+            "title": "A2A",
+            "fullLen": 54,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 6758,
+              "w": 374,
+              "h": 60
+            },
+            "text": "A2A peer authentication, discovery, and task delivery."
+          },
+          {
+            "title": "Nextcloud talk",
+            "fullLen": 49,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7597,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Self-hosted chat via Nextcloud Talk webhook bots."
+          },
+          {
+            "title": "Zalo",
+            "fullLen": 48,
+            "scrollH": 17,
+            "clientH": 17,
+            "lineHeight": 17.4,
+            "lines": 1,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8471,
+              "w": 374,
+              "h": 60
+            },
+            "text": "Vietnam-focused messaging platform with Bot API."
+          }
+        ],
+        "wrappedNoHelp": [
+          {
+            "title": "Telegram",
+            "fullLen": 75,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8210,
+              "w": 374,
+              "h": 78
+            },
+            "text": "simplest way to get started — register a bot with @BotFather and get going."
+          },
+          {
+            "title": "Signal",
+            "fullLen": 73,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7917,
+              "w": 374,
+              "h": 78
+            },
+            "text": "signal-cli linked device with additional setup for the local REST bridge."
+          },
+          {
+            "title": "Synology chat",
+            "fullLen": 72,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 8133,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+          },
+          {
+            "title": "QA channel",
+            "fullLen": 68,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7719,
+              "w": 374,
+              "h": 78
+            },
+            "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+          },
+          {
+            "title": "IRC",
+            "fullLen": 66,
+            "scrollH": 35,
+            "clientH": 35,
+            "lineHeight": 17.4,
+            "lines": 2,
+            "truncated": false,
+            "cls": "settings-row__desc",
+            "rect": {
+              "x": 13,
+              "y": 7277,
+              "w": 374,
+              "h": 78
+            },
+            "text": "classic IRC networks with DM/channel routing and pairing controls."
+          }
+        ]
+      },
+      "width": 400
+    },
+    {
+      "scenario": "A",
+      "label": "headfix2-820-A",
+      "origin": null,
+      "navClick": null,
+      "snapshot": {
+        "available": true,
+        "ready": true,
+        "gatewayPhase": "connected",
+        "routeReady": true,
+        "routeStatus": "success"
+      },
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0.084094,
+      "clsAll": 0.084094,
+      "clsDataArrival": null,
+      "marks": {
+        "loadStart": 153.5,
+        "formReady": 3690.7,
+        "settleEnd": 6694.5
+      },
+      "entries": [
+        {
+          "value": 0.08409405634179798,
+          "startTime": 1540.3,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 24,
+                "y": 224.578125,
+                "width": 772,
+                "height": 235.6875,
+                "top": 224.578125,
+                "right": 796,
+                "bottom": 460.265625,
+                "left": 24
+              },
+              "currentRect": {
+                "x": 24,
+                "y": 450.578125,
+                "width": 772,
+                "height": 235.6875,
+                "top": 450.578125,
+                "right": 796,
+                "bottom": 686.265625,
+                "left": 24
+              },
+              "node": {
+                "tag": "DIV",
+                "id": "config-section-panel",
+                "cls": "config-content",
+                "rowTitle": null,
+                "text": "诊断插桩、OpenTelemetry 和缓存跟踪设置了解更多高级设置启用诊断控制日志和遥测接入路径中诊断插桩输出的总开关。启用诊断诊断标志按标志启用特定的诊断日"
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/headfix2-820-A-A-820.png",
+      "width": 820
+    },
+    {
+      "scenario": "B",
+      "label": "headfix2-820-B",
+      "origin": {
+        "rows": 30,
+        "fields": 0,
+        "summaries": 22,
+        "helpButtons": 1,
+        "path": "/settings/appearance",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "navClick": null,
+      "click": "js-click",
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0,
+      "clsAll": 0,
+      "clsDataArrival": 0,
+      "marks": {
+        "resetAt": 2948.5,
+        "navClick": 2949.6,
+        "formReady": 7988.2,
+        "settleEnd": 10992.1
+      },
+      "entries": [],
+      "width": 820
+    },
+    {
+      "scenario": "C",
+      "label": "headfix2-820-C",
+      "origin": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "navClick": null,
+      "click": "js-click",
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0,
+      "clsAll": 0,
+      "clsDataArrival": 0,
+      "marks": {
+        "resetAt": 63171.1,
+        "navClick": 63172,
+        "formReady": 67715.8,
+        "settleEnd": 70720.4
+      },
+      "entries": [],
+      "width": 820
+    },
+    {
+      "scenario": "A",
+      "label": "headfix2-1280-A",
+      "origin": null,
+      "navClick": null,
+      "snapshot": {
+        "available": true,
+        "ready": true,
+        "gatewayPhase": "connected",
+        "routeReady": true,
+        "routeStatus": "success"
+      },
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0.050775,
+      "clsAll": 0.050775,
+      "clsDataArrival": null,
+      "marks": {
+        "loadStart": 152.8,
+        "formReady": 3924.4,
+        "settleEnd": 6928.1
+      },
+      "entries": [
+        {
+          "value": 6.401909722222222e-06,
+          "startTime": 960.9,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 73,
+                "y": 1044,
+                "width": 236,
+                "height": 13.046875,
+                "top": 1044,
+                "right": 309,
+                "bottom": 1057.046875,
+                "left": 73
+              },
+              "currentRect": {
+                "x": 73,
+                "y": 1041,
+                "width": 236,
+                "height": 14,
+                "top": 1041,
+                "right": 309,
+                "bottom": 1055,
+                "left": 73
+              },
+              "node": {
+                "tag": "SPAN",
+                "id": null,
+                "cls": "sidebar-footer-build__text",
+                "rowTitle": null,
+                "text": "2026.12.10 · feat/issue-222…@aaf7e45"
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.049576716670283565,
+          "startTime": 1722.1,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 374,
+                "y": 186.578125,
+                "width": 842,
+                "height": 235.6875,
+                "top": 186.578125,
+                "right": 1216,
+                "bottom": 422.265625,
+                "left": 374
+              },
+              "currentRect": {
+                "x": 374,
+                "y": 412.578125,
+                "width": 842,
+                "height": 235.6875,
+                "top": 412.578125,
+                "right": 1216,
+                "bottom": 648.265625,
+                "left": 374
+              },
+              "node": {
+                "tag": "DIV",
+                "id": "config-section-panel",
+                "cls": "config-content",
+                "rowTitle": null,
+                "text": "诊断插桩、OpenTelemetry 和缓存跟踪设置了解更多高级设置启用诊断控制日志和遥测接入路径中诊断插桩输出的总开关。启用诊断诊断标志按标志启用特定的诊断日"
+              }
+            }
+          ]
+        },
+        {
+          "value": 0.001151076705367477,
+          "startTime": 2060.1,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 374,
+                "y": 44,
+                "width": 842,
+                "height": 58.578125,
+                "top": 44,
+                "right": 1216,
+                "bottom": 102.578125,
+                "left": 374
+              },
+              "currentRect": {
+                "x": 415,
+                "y": 44,
+                "width": 760,
+                "height": 58.578125,
+                "top": 44,
+                "right": 1175,
+                "bottom": 102.578125,
+                "left": 415
+              },
+              "node": {
+                "tag": "SECTION",
+                "id": null,
+                "cls": "content-header content-header--settings content-header--intro",
+                "rowTitle": null,
+                "text": "高级管理所有设置，包括原始配置。"
+              }
+            }
+          ]
+        },
+        {
+          "value": 4.090711805555556e-05,
+          "startTime": 2228.8,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "previousRect": {
+                "x": 423,
+                "y": 47,
+                "width": 166.046875,
+                "height": 51.578125,
+                "top": 47,
+                "right": 589.046875,
+                "bottom": 98.578125,
+                "left": 423
+              },
+              "currentRect": {
+                "x": 431,
+                "y": 47,
+                "width": 166.046875,
+                "height": 51.578125,
+                "top": 47,
+                "right": 597.046875,
+                "bottom": 98.578125,
+                "left": 431
+              },
+              "node": {
+                "tag": "DIV",
+                "id": null,
+                "cls": "",
+                "rowTitle": null,
+                "text": "高级管理所有设置，包括原始配置。"
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/headfix2-1280-A-A-1280.png",
+      "width": 1280
+    },
+    {
+      "scenario": "B",
+      "label": "headfix2-1280-B",
+      "origin": {
+        "rows": 30,
+        "fields": 0,
+        "summaries": 22,
+        "helpButtons": 1,
+        "path": "/settings/appearance",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "navClick": null,
+      "click": "click",
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0,
+      "clsAll": 0,
+      "clsDataArrival": 0,
+      "marks": {
+        "resetAt": 3375.5,
+        "navClick": 3377.2,
+        "formReady": 5493.7,
+        "settleEnd": 8496.7
+      },
+      "entries": [],
+      "width": 1280
+    },
+    {
+      "scenario": "C",
+      "label": "headfix2-1280-C",
+      "origin": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "navClick": null,
+      "click": "click",
+      "rows": {
+        "rows": 137,
+        "fields": 0,
+        "summaries": 85,
+        "helpButtons": 68,
+        "path": "/settings/advanced",
+        "lang": "zh-CN",
+        "sidebarAdvanced": true
+      },
+      "finalCounts": {
+        "rows": 137,
+        "summaries": 85,
+        "helpButtons": 68,
+        "clamped": 48,
+        "path": "/settings/advanced",
+        "lang": "zh-CN"
+      },
+      "url": "http://127.0.0.1:19251/settings/advanced",
+      "cls": 0,
+      "clsAll": 0,
+      "clsDataArrival": 0,
+      "marks": {
+        "resetAt": 63758.3,
+        "navClick": 63760.5,
+        "formReady": 65376.9,
+        "settleEnd": 68382.9
+      },
+      "entries": [],
+      "width": 1280
+    }
+  ],
+  "health": "{\"ok\":true,\"status\":\"live\"}",
+  "gateway_log": "/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/gateway-headfix2.log"
+}

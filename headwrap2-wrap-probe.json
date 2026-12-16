@@ -1,0 +1,227 @@
+{
+  "target": {
+    "title": "Telegram",
+    "fullLen": 75,
+    "scrollH": 35,
+    "clientH": 35,
+    "lineHeight": 17.4,
+    "lines": 2,
+    "truncated": false,
+    "cls": "settings-row__desc",
+    "text": "simplest way to get started — register a bot with @BotFather and get going."
+  },
+  "verify": {
+    "title": "Telegram",
+    "rect": {
+      "x": 13,
+      "y": 550,
+      "w": 374,
+      "h": 78
+    },
+    "viewport": {
+      "w": 400,
+      "h": 1080
+    },
+    "visible": true,
+    "desc": {
+      "scrollH": 35,
+      "clientH": 35,
+      "truncated": false,
+      "lines": 2,
+      "hasHelpInRow": false
+    }
+  },
+  "candidates": [
+    {
+      "title": "Telegram",
+      "fullLen": 75,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "simplest way to get started — register a bot with @BotFather and get going."
+    },
+    {
+      "title": "Signal",
+      "fullLen": 73,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "signal-cli linked device with additional setup for the local REST bridge."
+    },
+    {
+      "title": "Synology chat",
+      "fullLen": 72,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+    },
+    {
+      "title": "QA channel",
+      "fullLen": 68,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+    },
+    {
+      "title": "IRC",
+      "fullLen": 66,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "classic IRC networks with DM/channel routing and pairing controls."
+    },
+    {
+      "title": "SMS",
+      "fullLen": 65,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Twilio-backed SMS/MMS with inbound webhooks and outbound replies."
+    },
+    {
+      "title": "X (Twitter)",
+      "fullLen": 60,
+      "scrollH": 17,
+      "clientH": 17,
+      "lineHeight": 17.4,
+      "lines": 1,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Allowlisted mentions with thread context and public replies."
+    },
+    {
+      "title": "ClickClack",
+      "fullLen": 55,
+      "scrollH": 17,
+      "clientH": 17,
+      "lineHeight": 17.4,
+      "lines": 1,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "self-hosted chat via first-class ClickClack bot tokens."
+    },
+    {
+      "title": "Feishu",
+      "fullLen": 55,
+      "scrollH": 17,
+      "clientH": 17,
+      "lineHeight": 17.4,
+      "lines": 1,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "飞书/Lark enterprise messaging with doc/wiki/drive tools."
+    },
+    {
+      "title": "A2A",
+      "fullLen": 54,
+      "scrollH": 17,
+      "clientH": 17,
+      "lineHeight": 17.4,
+      "lines": 1,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "A2A peer authentication, discovery, and task delivery."
+    },
+    {
+      "title": "Nextcloud talk",
+      "fullLen": 49,
+      "scrollH": 17,
+      "clientH": 17,
+      "lineHeight": 17.4,
+      "lines": 1,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Self-hosted chat via Nextcloud Talk webhook bots."
+    },
+    {
+      "title": "Zalo",
+      "fullLen": 48,
+      "scrollH": 17,
+      "clientH": 17,
+      "lineHeight": 17.4,
+      "lines": 1,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Vietnam-focused messaging platform with Bot API."
+    }
+  ],
+  "wrappedNoHelp": [
+    {
+      "title": "Telegram",
+      "fullLen": 75,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "simplest way to get started — register a bot with @BotFather and get going."
+    },
+    {
+      "title": "Signal",
+      "fullLen": 73,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "signal-cli linked device with additional setup for the local REST bridge."
+    },
+    {
+      "title": "Synology chat",
+      "fullLen": 72,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Connect your Synology NAS Chat to OpenClaw with full agent capabilities."
+    },
+    {
+      "title": "QA channel",
+      "fullLen": 68,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "Synthetic Slack-class transport for automated OpenClaw QA scenarios."
+    },
+    {
+      "title": "IRC",
+      "fullLen": 66,
+      "scrollH": 35,
+      "clientH": 35,
+      "lineHeight": 17.4,
+      "lines": 2,
+      "truncated": false,
+      "cls": "settings-row__desc",
+      "text": "classic IRC networks with DM/channel routing and pairing controls."
+    }
+  ],
+  "lang": "zh-CN",
+  "path": "/settings/advanced"
+}

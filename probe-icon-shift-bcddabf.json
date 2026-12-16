@@ -1,0 +1,5290 @@
+{
+ "samples": [
+  {
+   "t": 3020,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3086,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3151,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3215,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3280,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3343,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3408,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3472,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3538,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3602,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3666,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3731,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 3796,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 4183,
+   "lang": "zh-CN",
+   "rows": [],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 4864,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "Feature statistics consent timestamp",
+     "iconX": 293.97,
+     "hasIcon": true,
+     "desc": "ISO timestamp recording when the operato",
+     "rowY": 888.8
+    },
+    {
+     "title": "Anonymous feature statistics",
+     "iconX": 238.09,
+     "hasIcon": true,
+     "desc": "Shares enabled channel and provider name",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5082,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5156,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5222,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5288,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5354,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5421,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5489,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5557,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5623,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5700,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5771,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5848,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5917,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 5985,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6055,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6122,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6189,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6258,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6326,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6393,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6461,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6533,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6601,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6672,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6739,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6806,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6874,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 6946,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7017,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7089,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7159,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7225,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7292,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7358,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7426,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7510,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7597,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7673,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7746,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7817,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7892,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 7965,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8036,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8105,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8177,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8246,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8310,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8378,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8448,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8523,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8594,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8666,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8735,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8805,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8880,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 8947,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9013,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9081,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9150,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9220,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9288,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9355,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9422,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9488,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9554,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9626,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9693,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9764,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9832,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9910,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 9992,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10068,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10141,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10216,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10292,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10359,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10430,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10498,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10566,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10633,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10701,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10776,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10846,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 10921,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11008,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11085,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11157,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11227,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11300,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11370,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11436,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11502,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11569,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11637,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11705,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11775,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11856,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11925,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 11995,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12063,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12133,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12201,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12268,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12334,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12404,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12471,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12537,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12614,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12682,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12751,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12819,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12891,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 12962,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13030,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13098,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13166,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13231,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13297,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13370,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13435,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13500,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13567,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13634,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13704,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13774,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13845,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13910,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 13975,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14043,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14117,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14184,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14250,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14320,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14387,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14452,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14517,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14582,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14648,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14735,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14802,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14869,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14933,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 14999,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15072,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15140,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15204,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15269,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15334,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15400,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15470,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15541,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15608,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15676,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15741,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15806,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15872,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 15936,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16002,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16068,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16133,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16200,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16265,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16330,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16397,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16462,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16531,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16598,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16666,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16732,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16797,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16862,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16926,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 16994,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17059,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17131,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17205,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17276,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17344,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17415,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17483,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17553,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17621,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17690,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17758,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  },
+  {
+   "t": 17824,
+   "lang": "zh-CN",
+   "rows": [
+    {
+     "title": "启用诊断",
+     "iconX": 102.45,
+     "hasIcon": true,
+     "desc": "控制日志和遥测接入路径中诊断插桩输出的总开关。",
+     "rowY": 528.63
+    },
+    {
+     "title": "功能统计同意时间戳",
+     "iconX": 171.75,
+     "hasIcon": true,
+     "desc": "记录操作者同意或拒绝匿名功能统计的时间的 ISO 时间戳。",
+     "rowY": 888.8
+    },
+    {
+     "title": "匿名功能统计",
+     "iconX": 130.17,
+     "hasIcon": true,
+     "desc": "在每日更新检查中共享已启用的频道和提供商名称、插件数量及近期会话数量。",
+     "rowY": 949.08
+    }
+   ],
+   "path": "/settings/advanced"
+  }
+ ],
+ "shifts": []
+}

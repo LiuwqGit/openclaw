@@ -1,0 +1,14 @@
+[headfix2] checkout=/media/vdc/work/code/PR/.orca/worktrees/PR/clownfish port=19251 widths=[400, 820, 1280]
+[headfix2] /health -> {"ok":true,"status":"live"}
+[headfix2-400-A/A] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0.073223 clsAll=0.073223 dataArrival=None entries=1 click=None
+[headfix2-400-A/400] wrapped-no-help row [Telegram] lines=2 len=75 shot=/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/headfix2-400-A-400-wrapped-no-help.png
+[headfix2-400-B/B] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0.013864 clsAll=0.013864 dataArrival=0.013864 entries=1 click=js-click
+[headfix2-400-C/C] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0 clsAll=0 dataArrival=0 entries=0 click=js-click
+[headfix2-820-A/A] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0.084094 clsAll=0.084094 dataArrival=None entries=1 click=None
+[headfix2-820-B/B] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0 clsAll=0 dataArrival=0 entries=0 click=js-click
+[headfix2-820-C/C] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0 clsAll=0 dataArrival=0 entries=0 click=js-click
+[headfix2-1280-A/A] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0.050775 clsAll=0.050775 dataArrival=None entries=4 click=None
+[headfix2-1280-B/B] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0 clsAll=0 dataArrival=0 entries=0 click=click
+[headfix2-1280-C/C] url=http://127.0.0.1:19251/settings/advanced rows=137 lang=zh-CN finalRows=137 CLS=0 clsAll=0 dataArrival=0 entries=0 click=click
+[headfix2] gateway stopped; log=/media/vdc/work/code/PR/aispace/evidence/issue-222872-layout/gateway-headfix2.log
+RUN2_EXIT=0

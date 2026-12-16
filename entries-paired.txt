@@ -1,0 +1,105 @@
+===== 400 A (820x1080 or as noted) =====
+--- base ---
+value=0.073223 t=7596.9 hadRecentInput=False
+  DIV.config-content                           row=None           prev=[x12,y181.390625,w376,h235.6875] cur=[x12,y386.953125,w376,h235.6875] dx=+0.00 dy=+205.56
+value=0.031171 t=8844.6 hadRecentInput=False
+  SECTION.settings-section                     row=None           prev=[x12,y785.421875,w376,h294.578125] cur=[x12,y798.09375,w376,h281.90625] dx=+0.00 dy=+12.67
+  DIV.cfg-block cfg-array                      row=None           prev=[x13,y600.5625,w374,h78.671875] cur=[x13,y537.5625,w374,h77.671875] dx=+0.00 dy=-63.00
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x13,y521.890625,w374,h78.671875] cur=[x13,y459.890625,w374,h77.671875] dx=+0.00 dy=-62.00
+  DETAILS.cfg-object cfg-block                 row=None           prev=[x13,y679.234375,w374,h78.671875] cur=[x13,y692.90625,w374,h77.671875] dx=+0.00 dy=+13.67
+--- head ---
+value=0.000010 t=4287.1 hadRecentInput=False
+  SPAN.topbar-page-title                       row=None           prev=[x164.046875,y20.5,w71.890625,h20] cur=[x161.046875,y20.5,w77.890625,h20] dx=-3.00 dy=+0.00
+value=0.073223 t=8310.4 hadRecentInput=False
+  DIV.config-content                           row=None           prev=[x12,y181.390625,w376,h235.6875] cur=[x12,y386.953125,w376,h235.6875] dx=+0.00 dy=+205.56
+value=0.035704 t=9640.5 hadRecentInput=False
+  DIV.cfg-block cfg-array                      row=None           prev=[x13,y600.5625,w374,h78.671875] cur=[x13,y521.890625,w374,h78.671875] dx=+0.00 dy=-78.67
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x13,y521.890625,w374,h78.671875] cur=[x13,y459.890625,w374,h62] dx=+0.00 dy=-62.00
+  DIV.settings-row settings-row--toggle        row=匿名功能统计         prev=[x13,y1000.515625,w374,h61.28125] cur=[x13,y983.125,w374,h78.671875] dx=+0.00 dy=-17.39
+  DIV.settings-row__control                    row=功能统计同意时间戳      prev=[x29,y950.515625,w342,h38] cur=[x29,y933.125,w342,h38] dx=+0.00 dy=-17.39
+  SPAN.config-field-help                       row=功能统计同意时间戳      prev=[x281.96875,y871.84375,w44,h44] cur=[x159.75,y871.84375,w44,h44] dx=-122.22 dy=+0.00
+
+===== 400 B (820x1080 or as noted) =====
+--- base ---
+value=0.013864 t=6535.5 hadRecentInput=False
+  SECTION.settings-workspace                   row=None           prev=[x4,y128.78125,w384,h951.21875] cur=[x12,y111.390625,w376,h511.25] dx=+8.00 dy=-17.39
+value=0.031171 t=7273.3 hadRecentInput=False
+  SECTION.settings-section                     row=None           prev=[x12,y785.421875,w376,h294.578125] cur=[x12,y798.09375,w376,h281.90625] dx=+0.00 dy=+12.67
+  DIV.cfg-block cfg-array                      row=None           prev=[x13,y600.5625,w374,h78.671875] cur=[x13,y537.5625,w374,h77.671875] dx=+0.00 dy=-63.00
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x13,y521.890625,w374,h78.671875] cur=[x13,y459.890625,w374,h77.671875] dx=+0.00 dy=-62.00
+  DETAILS.cfg-object cfg-block                 row=None           prev=[x13,y679.234375,w374,h78.671875] cur=[x13,y692.90625,w374,h77.671875] dx=+0.00 dy=+13.67
+--- head ---
+value=0.013864 t=11718.7 hadRecentInput=False
+  SECTION.settings-workspace                   row=None           prev=[x4,y128.78125,w384,h951.21875] cur=[x12,y111.390625,w376,h511.25] dx=+8.00 dy=-17.39
+value=0.035704 t=12750.3 hadRecentInput=False
+  DIV.cfg-block cfg-array                      row=None           prev=[x13,y600.5625,w374,h78.671875] cur=[x13,y521.890625,w374,h78.671875] dx=+0.00 dy=-78.67
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x13,y521.890625,w374,h78.671875] cur=[x13,y459.890625,w374,h62] dx=+0.00 dy=-62.00
+  DIV.settings-row settings-row--toggle        row=匿名功能统计         prev=[x13,y1000.515625,w374,h61.28125] cur=[x13,y983.125,w374,h78.671875] dx=+0.00 dy=-17.39
+  DIV.settings-row__control                    row=功能统计同意时间戳      prev=[x29,y950.515625,w342,h38] cur=[x29,y933.125,w342,h38] dx=+0.00 dy=-17.39
+  SPAN.config-field-help                       row=功能统计同意时间戳      prev=[x281.96875,y871.84375,w44,h44] cur=[x159.75,y871.84375,w44,h44] dx=-122.22 dy=+0.00
+
+===== 820 A (820x1080 or as noted) =====
+--- base ---
+value=0.070778 t=2041.1 hadRecentInput=False
+  DIV.config-content                           row=None           prev=[x24,y224.578125,w772,h235.6875] cur=[x24,y450.578125,w772,h162.28125] dx=+0.00 dy=+226.00
+value=0.008735 t=2988.7 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x25,y588.90625,w770,h60.28125] cur=[x25,y528.625,w770,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x25,y649.1875,w770,h60.28125] cur=[x25,y588.90625,w770,h60.28125] dx=+0.00 dy=-60.28
+--- head ---
+value=0.070778 t=2627.6 hadRecentInput=False
+  DIV.config-content                           row=None           prev=[x24,y224.578125,w772,h235.6875] cur=[x24,y450.578125,w772,h162.28125] dx=+0.00 dy=+226.00
+value=0.017811 t=3576.2 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x25,y588.90625,w770,h60.28125] cur=[x25,y528.625,w770,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x25,y649.1875,w770,h60.28125] cur=[x25,y588.90625,w770,h60.28125] dx=+0.00 dy=-60.28
+  svg.                                         row=功能统计同意时间戳      prev=[x293.96875,y902.796875,w14,h14] cur=[x171.75,y902.796875,w14,h14] dx=-122.22 dy=+0.00
+  svg.                                         row=匿名功能统计         prev=[x238.09375,y963.078125,w14,h14] cur=[x130.171875,y963.078125,w14,h14] dx=-107.92 dy=+0.00
+
+===== 820 B (820x1080 or as noted) =====
+--- base ---
+value=0.008735 t=8583.2 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x25,y588.90625,w770,h60.28125] cur=[x25,y528.625,w770,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x25,y649.1875,w770,h60.28125] cur=[x25,y588.90625,w770,h60.28125] dx=+0.00 dy=-60.28
+--- head ---
+value=0.017811 t=7341.5 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x25,y588.90625,w770,h60.28125] cur=[x25,y528.625,w770,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x25,y649.1875,w770,h60.28125] cur=[x25,y588.90625,w770,h60.28125] dx=+0.00 dy=-60.28
+  svg.                                         row=功能统计同意时间戳      prev=[x293.96875,y902.796875,w14,h14] cur=[x171.75,y902.796875,w14,h14] dx=-122.22 dy=+0.00
+  svg.                                         row=匿名功能统计         prev=[x238.09375,y963.078125,w14,h14] cur=[x130.171875,y963.078125,w14,h14] dx=-107.92 dy=+0.00
+
+===== 1280 A (820x1080 or as noted) =====
+--- base ---
+value=0.000004 t=1396 hadRecentInput=False
+  SPAN.sidebar-footer-build__text              row=None           prev=[x128.984375,y1044,w159.015625,h13.046875] cur=[x128.984375,y1041,w159.015625,h14] dx=+0.00 dy=-3.00
+value=0.048071 t=2642.1 hadRecentInput=False
+  DIV.config-content                           row=None           prev=[x374,y186.578125,w842,h235.6875] cur=[x374,y412.578125,w842,h162.28125] dx=+0.00 dy=+226.00
+  SECTION.content-header content-header--setti row=None           prev=[x374,y44,w842,h58.578125] cur=[x415,y44,w760,h58.578125] dx=+41.00 dy=+0.00
+value=0.000041 t=3136.8 hadRecentInput=False
+  DIV.                                         row=None           prev=[x423,y47,w166.046875,h51.578125] cur=[x431,y47,w166.046875,h51.578125] dx=+8.00 dy=+0.00
+value=0.004452 t=3648.5 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x432,y550.90625,w726,h60.28125] cur=[x432,y490.625,w726,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x432,y611.1875,w726,h60.28125] cur=[x432,y550.90625,w726,h60.28125] dx=+0.00 dy=-60.28
+--- head ---
+value=0.000006 t=1794.6 hadRecentInput=False
+  SPAN.sidebar-footer-build__text              row=None           prev=[x73,y1044,w236,h13.046875] cur=[x73,y1041,w236,h14] dx=+0.00 dy=-3.00
+value=0.048071 t=3268.1 hadRecentInput=False
+  DIV.config-content                           row=None           prev=[x374,y186.578125,w842,h235.6875] cur=[x374,y412.578125,w842,h162.28125] dx=+0.00 dy=+226.00
+  SECTION.content-header content-header--setti row=None           prev=[x374,y44,w842,h58.578125] cur=[x415,y44,w760,h58.578125] dx=+41.00 dy=+0.00
+value=0.000041 t=3749.1 hadRecentInput=False
+  DIV.                                         row=None           prev=[x423,y47,w166.046875,h51.578125] cur=[x431,y47,w166.046875,h51.578125] dx=+8.00 dy=+0.00
+value=0.009080 t=4578.3 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x432,y550.90625,w726,h60.28125] cur=[x432,y490.625,w726,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x432,y611.1875,w726,h60.28125] cur=[x432,y550.90625,w726,h60.28125] dx=+0.00 dy=-60.28
+  svg.                                         row=功能统计同意时间戳      prev=[x700.96875,y864.796875,w14,h14] cur=[x578.75,y864.796875,w14,h14] dx=-122.22 dy=+0.00
+  svg.                                         row=匿名功能统计         prev=[x645.09375,y925.078125,w14,h14] cur=[x537.171875,y925.078125,w14,h14] dx=-107.92 dy=+0.00
+
+===== 1280 B (820x1080 or as noted) =====
+--- base ---
+value=0.004452 t=4992.4 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x432,y550.90625,w726,h60.28125] cur=[x432,y490.625,w726,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x432,y611.1875,w726,h60.28125] cur=[x432,y550.90625,w726,h60.28125] dx=+0.00 dy=-60.28
+--- head ---
+value=0.009080 t=6380.5 hadRecentInput=False
+  DIV.settings-row settings-row--toggle        row=启用诊断           prev=[x432,y550.90625,w726,h60.28125] cur=[x432,y490.625,w726,h60.28125] dx=+0.00 dy=-60.28
+  DIV.cfg-block cfg-array                      row=None           prev=[x432,y611.1875,w726,h60.28125] cur=[x432,y550.90625,w726,h60.28125] dx=+0.00 dy=-60.28
+  svg.                                         row=功能统计同意时间戳      prev=[x700.96875,y864.796875,w14,h14] cur=[x578.75,y864.796875,w14,h14] dx=-122.22 dy=+0.00
+  svg.                                         row=匿名功能统计         prev=[x645.09375,y925.078125,w14,h14] cur=[x537.171875,y925.078125,w14,h14] dx=-107.92 dy=+0.00

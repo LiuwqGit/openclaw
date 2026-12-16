@@ -1,0 +1,1125 @@
+{
+ "400 A": {
+  "base": [
+   {
+    "value": 0.073223,
+    "startTime": 7596.9,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.config-content",
+      "row": null,
+      "prev": [
+       12,
+       181.390625,
+       376,
+       235.6875
+      ],
+      "cur": [
+       12,
+       386.953125,
+       376,
+       235.6875
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.031171,
+    "startTime": 8844.6,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SECTION.settings-section",
+      "row": null,
+      "prev": [
+       12,
+       785.421875,
+       376,
+       294.578125
+      ],
+      "cur": [
+       12,
+       798.09375,
+       376,
+       281.90625
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       13,
+       600.5625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       537.5625,
+       374,
+       77.671875
+      ]
+     },
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       13,
+       521.890625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       459.890625,
+       374,
+       77.671875
+      ]
+     },
+     {
+      "node": "DETAILS.cfg-object cfg-block",
+      "row": null,
+      "prev": [
+       13,
+       679.234375,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       692.90625,
+       374,
+       77.671875
+      ]
+     }
+    ]
+   }
+  ],
+  "head": [
+   {
+    "value": 1e-05,
+    "startTime": 4287.1,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SPAN.topbar-page-title",
+      "row": null,
+      "prev": [
+       164.046875,
+       20.5,
+       71.890625,
+       20
+      ],
+      "cur": [
+       161.046875,
+       20.5,
+       77.890625,
+       20
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.073223,
+    "startTime": 8310.4,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.config-content",
+      "row": null,
+      "prev": [
+       12,
+       181.390625,
+       376,
+       235.6875
+      ],
+      "cur": [
+       12,
+       386.953125,
+       376,
+       235.6875
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.035704,
+    "startTime": 9640.5,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       13,
+       600.5625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       521.890625,
+       374,
+       78.671875
+      ]
+     },
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       13,
+       521.890625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       459.890625,
+       374,
+       62
+      ]
+     },
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "匿名功能统计",
+      "prev": [
+       13,
+       1000.515625,
+       374,
+       61.28125
+      ],
+      "cur": [
+       13,
+       983.125,
+       374,
+       78.671875
+      ]
+     },
+     {
+      "node": "DIV.settings-row__control",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       29,
+       950.515625,
+       342,
+       38
+      ],
+      "cur": [
+       29,
+       933.125,
+       342,
+       38
+      ]
+     },
+     {
+      "node": "SPAN.config-field-help",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       281.96875,
+       871.84375,
+       44,
+       44
+      ],
+      "cur": [
+       159.75,
+       871.84375,
+       44,
+       44
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "400 B": {
+  "base": [
+   {
+    "value": 0.013864,
+    "startTime": 6535.5,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SECTION.settings-workspace",
+      "row": null,
+      "prev": [
+       4,
+       128.78125,
+       384,
+       951.21875
+      ],
+      "cur": [
+       12,
+       111.390625,
+       376,
+       511.25
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.031171,
+    "startTime": 7273.3,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SECTION.settings-section",
+      "row": null,
+      "prev": [
+       12,
+       785.421875,
+       376,
+       294.578125
+      ],
+      "cur": [
+       12,
+       798.09375,
+       376,
+       281.90625
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       13,
+       600.5625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       537.5625,
+       374,
+       77.671875
+      ]
+     },
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       13,
+       521.890625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       459.890625,
+       374,
+       77.671875
+      ]
+     },
+     {
+      "node": "DETAILS.cfg-object cfg-block",
+      "row": null,
+      "prev": [
+       13,
+       679.234375,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       692.90625,
+       374,
+       77.671875
+      ]
+     }
+    ]
+   }
+  ],
+  "head": [
+   {
+    "value": 0.013864,
+    "startTime": 11718.7,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SECTION.settings-workspace",
+      "row": null,
+      "prev": [
+       4,
+       128.78125,
+       384,
+       951.21875
+      ],
+      "cur": [
+       12,
+       111.390625,
+       376,
+       511.25
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.035704,
+    "startTime": 12750.3,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       13,
+       600.5625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       521.890625,
+       374,
+       78.671875
+      ]
+     },
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       13,
+       521.890625,
+       374,
+       78.671875
+      ],
+      "cur": [
+       13,
+       459.890625,
+       374,
+       62
+      ]
+     },
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "匿名功能统计",
+      "prev": [
+       13,
+       1000.515625,
+       374,
+       61.28125
+      ],
+      "cur": [
+       13,
+       983.125,
+       374,
+       78.671875
+      ]
+     },
+     {
+      "node": "DIV.settings-row__control",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       29,
+       950.515625,
+       342,
+       38
+      ],
+      "cur": [
+       29,
+       933.125,
+       342,
+       38
+      ]
+     },
+     {
+      "node": "SPAN.config-field-help",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       281.96875,
+       871.84375,
+       44,
+       44
+      ],
+      "cur": [
+       159.75,
+       871.84375,
+       44,
+       44
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "820 A": {
+  "base": [
+   {
+    "value": 0.070778,
+    "startTime": 2041.1,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.config-content",
+      "row": null,
+      "prev": [
+       24,
+       224.578125,
+       772,
+       235.6875
+      ],
+      "cur": [
+       24,
+       450.578125,
+       772,
+       162.28125
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.008735,
+    "startTime": 2988.7,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       528.625,
+       770,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       25,
+       649.1875,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ]
+     }
+    ]
+   }
+  ],
+  "head": [
+   {
+    "value": 0.070778,
+    "startTime": 2627.6,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.config-content",
+      "row": null,
+      "prev": [
+       24,
+       224.578125,
+       772,
+       235.6875
+      ],
+      "cur": [
+       24,
+       450.578125,
+       772,
+       162.28125
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.017811,
+    "startTime": 3576.2,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       528.625,
+       770,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       25,
+       649.1875,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       293.96875,
+       902.796875,
+       14,
+       14
+      ],
+      "cur": [
+       171.75,
+       902.796875,
+       14,
+       14
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "匿名功能统计",
+      "prev": [
+       238.09375,
+       963.078125,
+       14,
+       14
+      ],
+      "cur": [
+       130.171875,
+       963.078125,
+       14,
+       14
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "820 B": {
+  "base": [
+   {
+    "value": 0.008735,
+    "startTime": 8583.2,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       528.625,
+       770,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       25,
+       649.1875,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ]
+     }
+    ]
+   }
+  ],
+  "head": [
+   {
+    "value": 0.017811,
+    "startTime": 7341.5,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       528.625,
+       770,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       25,
+       649.1875,
+       770,
+       60.28125
+      ],
+      "cur": [
+       25,
+       588.90625,
+       770,
+       60.28125
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       293.96875,
+       902.796875,
+       14,
+       14
+      ],
+      "cur": [
+       171.75,
+       902.796875,
+       14,
+       14
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "匿名功能统计",
+      "prev": [
+       238.09375,
+       963.078125,
+       14,
+       14
+      ],
+      "cur": [
+       130.171875,
+       963.078125,
+       14,
+       14
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "1280 A": {
+  "base": [
+   {
+    "value": 4e-06,
+    "startTime": 1396,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SPAN.sidebar-footer-build__text",
+      "row": null,
+      "prev": [
+       128.984375,
+       1044,
+       159.015625,
+       13.046875
+      ],
+      "cur": [
+       128.984375,
+       1041,
+       159.015625,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.048071,
+    "startTime": 2642.1,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.config-content",
+      "row": null,
+      "prev": [
+       374,
+       186.578125,
+       842,
+       235.6875
+      ],
+      "cur": [
+       374,
+       412.578125,
+       842,
+       162.28125
+      ]
+     },
+     {
+      "node": "SECTION.content-header content-header--settings ",
+      "row": null,
+      "prev": [
+       374,
+       44,
+       842,
+       58.578125
+      ],
+      "cur": [
+       415,
+       44,
+       760,
+       58.578125
+      ]
+     }
+    ]
+   },
+   {
+    "value": 4.1e-05,
+    "startTime": 3136.8,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.",
+      "row": null,
+      "prev": [
+       423,
+       47,
+       166.046875,
+       51.578125
+      ],
+      "cur": [
+       431,
+       47,
+       166.046875,
+       51.578125
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.004452,
+    "startTime": 3648.5,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       490.625,
+       726,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       432,
+       611.1875,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ]
+     }
+    ]
+   }
+  ],
+  "head": [
+   {
+    "value": 6e-06,
+    "startTime": 1794.6,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "SPAN.sidebar-footer-build__text",
+      "row": null,
+      "prev": [
+       73,
+       1044,
+       236,
+       13.046875
+      ],
+      "cur": [
+       73,
+       1041,
+       236,
+       14
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.048071,
+    "startTime": 3268.1,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.config-content",
+      "row": null,
+      "prev": [
+       374,
+       186.578125,
+       842,
+       235.6875
+      ],
+      "cur": [
+       374,
+       412.578125,
+       842,
+       162.28125
+      ]
+     },
+     {
+      "node": "SECTION.content-header content-header--settings ",
+      "row": null,
+      "prev": [
+       374,
+       44,
+       842,
+       58.578125
+      ],
+      "cur": [
+       415,
+       44,
+       760,
+       58.578125
+      ]
+     }
+    ]
+   },
+   {
+    "value": 4.1e-05,
+    "startTime": 3749.1,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.",
+      "row": null,
+      "prev": [
+       423,
+       47,
+       166.046875,
+       51.578125
+      ],
+      "cur": [
+       431,
+       47,
+       166.046875,
+       51.578125
+      ]
+     }
+    ]
+   },
+   {
+    "value": 0.00908,
+    "startTime": 4578.3,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       490.625,
+       726,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       432,
+       611.1875,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       700.96875,
+       864.796875,
+       14,
+       14
+      ],
+      "cur": [
+       578.75,
+       864.796875,
+       14,
+       14
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "匿名功能统计",
+      "prev": [
+       645.09375,
+       925.078125,
+       14,
+       14
+      ],
+      "cur": [
+       537.171875,
+       925.078125,
+       14,
+       14
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "1280 B": {
+  "base": [
+   {
+    "value": 0.004452,
+    "startTime": 4992.4,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       490.625,
+       726,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       432,
+       611.1875,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ]
+     }
+    ]
+   }
+  ],
+  "head": [
+   {
+    "value": 0.00908,
+    "startTime": 6380.5,
+    "hadRecentInput": false,
+    "sources": [
+     {
+      "node": "DIV.settings-row settings-row--toggle",
+      "row": "启用诊断",
+      "prev": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       490.625,
+       726,
+       60.28125
+      ]
+     },
+     {
+      "node": "DIV.cfg-block cfg-array",
+      "row": null,
+      "prev": [
+       432,
+       611.1875,
+       726,
+       60.28125
+      ],
+      "cur": [
+       432,
+       550.90625,
+       726,
+       60.28125
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "功能统计同意时间戳",
+      "prev": [
+       700.96875,
+       864.796875,
+       14,
+       14
+      ],
+      "cur": [
+       578.75,
+       864.796875,
+       14,
+       14
+      ]
+     },
+     {
+      "node": "svg.",
+      "row": "匿名功能统计",
+      "prev": [
+       645.09375,
+       925.078125,
+       14,
+       14
+      ],
+      "cur": [
+       537.171875,
+       925.078125,
+       14,
+       14
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
