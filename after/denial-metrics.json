@@ -3,28 +3,44 @@
     "width": 400,
     "loadShift": 0,
     "navigationShift": 0,
-    "loadReadyMs": 610,
-    "navigationReadyMs": 440
+    "loadReadyMs": 700,
+    "navigationReadyMs": 140,
+    "loadRendererReadyMs": 31.5,
+    "navigationRendererReadyMs": 11.800000011920929,
+    "loadLongestTaskMs": 0,
+    "navigationLongestTaskMs": 0
   },
   {
     "width": 820,
     "loadShift": 0,
     "navigationShift": 0,
-    "loadReadyMs": 446,
-    "navigationReadyMs": 305
+    "loadReadyMs": 491,
+    "navigationReadyMs": 433,
+    "loadRendererReadyMs": 10.100000008940697,
+    "navigationRendererReadyMs": 51.79999999701977,
+    "loadLongestTaskMs": 0,
+    "navigationLongestTaskMs": 0
   },
   {
     "width": 1280,
     "loadShift": 0,
     "navigationShift": 0,
-    "loadReadyMs": 696,
-    "navigationReadyMs": 244
+    "loadReadyMs": 704,
+    "navigationReadyMs": 295,
+    "loadRendererReadyMs": 79.79999999701977,
+    "navigationRendererReadyMs": 65.20000000298023,
+    "loadLongestTaskMs": 0,
+    "navigationLongestTaskMs": 0
   },
   {
     "width": -1,
     "loadShift": -1,
     "navigationShift": 0.11799019139607747,
     "loadReadyMs": null,
-    "navigationReadyMs": 464
+    "navigationReadyMs": 491,
+    "loadRendererReadyMs": null,
+    "navigationRendererReadyMs": null,
+    "loadLongestTaskMs": -1,
+    "navigationLongestTaskMs": -1
   }
 ]
