@@ -1,0 +1,30 @@
+[
+  {
+    "width": 400,
+    "loadShift": 0,
+    "navigationShift": 0,
+    "loadReadyMs": 610,
+    "navigationReadyMs": 440
+  },
+  {
+    "width": 820,
+    "loadShift": 0,
+    "navigationShift": 0,
+    "loadReadyMs": 446,
+    "navigationReadyMs": 305
+  },
+  {
+    "width": 1280,
+    "loadShift": 0,
+    "navigationShift": 0,
+    "loadReadyMs": 696,
+    "navigationReadyMs": 244
+  },
+  {
+    "width": -1,
+    "loadShift": -1,
+    "navigationShift": 0.11799019139607747,
+    "loadReadyMs": null,
+    "navigationReadyMs": 464
+  }
+]
