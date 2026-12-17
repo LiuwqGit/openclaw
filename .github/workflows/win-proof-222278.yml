@@ -1,0 +1,1291 @@
+name: win-proof-222278
+
+# Evidence harness for openclaw/openclaw PR #222278 (windowsHide on the runtime
+# viability probe). Lives only on this scratch branch of the fork and is never
+# part of the PR diff. On a real Windows runner it records:
+#   * every console-class window (hwnd, owning pid, visibility, title), and
+#   * every node.exe / conhost.exe process creation (pid, parent pid, command line)
+# so each observed window is attributed to a named process instead of being
+# classified only by how long it lived.
+
+on:
+  push:
+    branches: [chore/win-proof-222278]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "24.22.1"
+  PNPM_VERSION: "12.15.0"
+  PR_BRANCH: "feat/issue-222252-hide-probe-console"
+  PR_HEAD_SHA: "3f9e78b1d5cbe11ad89d050a8601a30f60236993"
+  PROBE_FILE: "src/infra/child-runtime-viability.ts"
+  FIX_BLOB: "7f085e1cce28"
+  MAIN_BLOB: "eac5ea7fbfbb"
+  STATUS_CALLS: "12"
+  GW_PORT: "18791"
+
+jobs:
+  mechanism:
+    name: Console allocation mechanism + attribution calibration
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Runner environment report
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Continue"
+          $identity = [Security.Principal.WindowsIdentity]::GetCurrent()
+          $os = Get-CimInstance Win32_OperatingSystem
+          Write-Host "os_caption=$($os.Caption)"
+          Write-Host "os_version=$($os.Version) build=$($os.BuildNumber)"
+          Write-Host "identity=$($identity.Name)"
+          Write-Host "session_id=$((Get-Process -Id $PID).SessionId)"
+          Write-Host "user_interactive=$([Environment]::UserInteractive)"
+          Write-Host "node=$(node -v)"
+          Write-Host "exec_path=$(node -p 'process.execPath')"
+          query user 2>&1 | Write-Host
+
+      - name: Materialize harness
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $h = Join-Path $env:RUNNER_TEMP "harness"
+          New-Item -ItemType Directory -Force -Path $h | Out-Null
+          Write-Host "harness_dir=$h"
+
+          Set-Content -Path (Join-Path $h "probe.cs") -Encoding utf8 -Value @'
+          using System;
+          using System.Collections.Generic;
+          using System.Runtime.InteropServices;
+          using System.Text;
+
+          public static class ConsoleWindowProbe
+          {
+              public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
+
+              [DllImport("user32.dll")]
+              public static extern bool EnumWindows(EnumWindowsProc cb, IntPtr lParam);
+
+              [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+              public static extern int GetClassNameW(IntPtr hWnd, StringBuilder sb, int max);
+
+              [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+              public static extern int GetWindowTextW(IntPtr hWnd, StringBuilder sb, int max);
+
+              [DllImport("user32.dll")]
+              public static extern bool IsWindowVisible(IntPtr hWnd);
+
+              [DllImport("user32.dll")]
+              public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint pid);
+
+              public static List<string> Snapshot()
+              {
+                  List<string> rows = new List<string>();
+                  EnumWindows(delegate(IntPtr h, IntPtr l)
+                  {
+                      StringBuilder cls = new StringBuilder(512);
+                      GetClassNameW(h, cls, 512);
+                      string c = cls.ToString();
+                      bool interesting = c.IndexOf("Console", StringComparison.OrdinalIgnoreCase) >= 0
+                          || c.IndexOf("Cascadia", StringComparison.OrdinalIgnoreCase) >= 0;
+                      if (interesting)
+                      {
+                          uint pid;
+                          GetWindowThreadProcessId(h, out pid);
+                          StringBuilder title = new StringBuilder(1024);
+                          GetWindowTextW(h, title, 1024);
+                          string t = title.ToString().Replace('|', ' ').Replace('\r', ' ').Replace('\n', ' ').Replace('\t', ' ');
+                          rows.Add(h.ToInt64().ToString() + "|" + pid.ToString() + "|" + c + "|" + (IsWindowVisible(h) ? "visible" : "hidden") + "|" + t);
+                      }
+                      return true;
+                  }, IntPtr.Zero);
+                  return rows;
+              }
+          }
+          '@
+
+          Set-Content -Path (Join-Path $h "watcher.ps1") -Encoding utf8 -Value @'
+          param(
+            [int]$DurationSec = 900,
+            [int]$PollMs = 120,
+            [string]$OutDir = $env:RUNNER_TEMP,
+            [string]$StopFile = ""
+          )
+          $ErrorActionPreference = "Continue"
+          New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
+          $winLog = Join-Path $OutDir "windows.tsv"
+          $procLog = Join-Path $OutDir "procs.tsv"
+          if ($StopFile -ne "" -and (Test-Path $StopFile)) { Remove-Item $StopFile -Force }
+          Add-Type -Path (Join-Path $PSScriptRoot "probe.cs")
+          $winWriter = [System.IO.StreamWriter]::new($winLog, $false)
+          $winWriter.AutoFlush = $true
+          $procWriter = [System.IO.StreamWriter]::new($procLog, $false)
+          $procWriter.AutoFlush = $true
+          $sub = $null
+          try {
+            $q = "SELECT * FROM __InstanceCreationEvent WITHIN 0.1 WHERE TargetInstance ISA 'Win32_Process' AND (TargetInstance.Name='node.exe' OR TargetInstance.Name='conhost.exe' OR TargetInstance.Name='OpenConsole.exe')"
+            $sub = Register-CimIndicationEvent -Namespace root/cimv2 -Query $q -SourceIdentifier "ocwProcWatch" -ErrorAction Stop
+            $procWriter.WriteLine("#mode`tprocess-creation-events")
+          } catch {
+            $sub = $null
+            $procWriter.WriteLine("#mode`tpolling-fallback:" + ("" + $_.Exception.Message -replace "[`r`n`t]", " "))
+          }
+          $seen = @{}
+          $deadline = [DateTime]::UtcNow.AddSeconds($DurationSec)
+          while ([DateTime]::UtcNow -lt $deadline) {
+            if ($StopFile -ne "" -and (Test-Path $StopFile)) { break }
+            $ts = [DateTimeOffset]::UtcNow.ToString("o")
+            try {
+              foreach ($row in [ConsoleWindowProbe]::Snapshot()) { $winWriter.WriteLine("$ts`t$row") }
+            } catch { $winWriter.WriteLine("$ts`tERROR`t" + ("" + $_.Exception.Message -replace "[`r`n`t|]", " ")) }
+            if ($null -ne $sub) {
+              foreach ($ev in @(Get-Event -SourceIdentifier "ocwProcWatch" -ErrorAction SilentlyContinue)) {
+                try {
+                  $ti = $ev.SourceEventArgs.NewEvent.TargetInstance
+                  $cl = "" + $ti.CommandLine -replace "[`r`n`t]", " "
+                  $creation = try { ([datetime]$ti.CreationDate).ToString("o") } catch { "" + $ti.CreationDate }
+                  $procWriter.WriteLine("$ts`t$($ti.ProcessId)`t$($ti.ParentProcessId)`t$($ti.Name)`t$creation`t$cl")
+                } catch {}
+                Remove-Event -EventIdentifier $ev.EventIdentifier -ErrorAction SilentlyContinue
+              }
+            } else {
+              foreach ($p in @(Get-CimInstance Win32_Process -Filter "Name='node.exe' OR Name='conhost.exe' OR Name='OpenConsole.exe'" -ErrorAction SilentlyContinue)) {
+                if (-not $seen.ContainsKey([int]$p.ProcessId)) {
+                  $seen[[int]$p.ProcessId] = $true
+                  $cl = "" + $p.CommandLine -replace "[`r`n`t]", " "
+                  $creation = try { ([datetime]$p.CreationDate).ToString("o") } catch { "" + $p.CreationDate }
+                  $procWriter.WriteLine("$ts`t$($p.ProcessId)`t$($p.ParentProcessId)`t$($p.Name)`t$creation`t$cl")
+                }
+              }
+            }
+            [System.Threading.Thread]::Sleep($PollMs)
+          }
+          if ($null -ne $sub) { Unregister-Event -SourceIdentifier "ocwProcWatch" -ErrorAction SilentlyContinue }
+          $winWriter.WriteLine("DONE`t" + [DateTimeOffset]::UtcNow.ToString("o"))
+          $winWriter.Close()
+          $procWriter.Close()
+          '@
+
+          Set-Content -Path (Join-Path $h "join.mjs") -Encoding utf8 -Value @'
+          import { readFileSync, writeFileSync } from "node:fs";
+
+          const argv = process.argv.slice(2);
+          const arg = (name) => {
+            const i = argv.indexOf(`--${name}`);
+            return i >= 0 ? argv[i + 1] : undefined;
+          };
+
+          const context = JSON.parse(readFileSync(arg("context"), "utf8"));
+          const arm = arg("arm") ? JSON.parse(readFileSync(arg("arm"), "utf8")) : null;
+          const redact = [...(context.redact ?? [])].filter((v) => typeof v === "string" && v.length >= 4);
+          const scrub = (value) => {
+            let out = String(value ?? "");
+            for (const secret of redact) out = out.split(secret).join("<redacted>");
+            return out.length > 300 ? `${out.slice(0, 300)}...` : out;
+          };
+
+          const procs = new Map();
+          let procMode = "unknown";
+          for (const line of readFileSync(arg("procs"), "utf8").split(/\r?\n/)) {
+            if (!line.trim()) continue;
+            const parts = line.split("\t");
+            if (parts[0] === "#mode") {
+              procMode = parts[1] ?? "unknown";
+              continue;
+            }
+            if (parts.length < 5) continue;
+            const pid = Number(parts[1]);
+            if (!Number.isFinite(pid) || procs.has(pid)) continue;
+            procs.set(pid, {
+              pid,
+              ppid: Number(parts[2]),
+              name: parts[3],
+              creation: parts[4],
+              cmdline: parts.slice(5).join("\t"),
+              firstSeen: parts[0],
+            });
+          }
+
+          const windows = new Map();
+          let windowEvents = 0;
+          for (const line of readFileSync(arg("windows"), "utf8").split(/\r?\n/)) {
+            if (!line.trim() || line.startsWith("DONE")) continue;
+            const tab = line.indexOf("\t");
+            if (tab < 0) continue;
+            const ts = line.slice(0, tab);
+            const fields = line.slice(tab + 1).split("|");
+            if (fields.length < 4) continue;
+            windowEvents += 1;
+            const hwnd = fields[0];
+            const rec = windows.get(hwnd) ?? {
+              hwnd,
+              pid: Number(fields[1]),
+              class: fields[2],
+              title: fields.slice(4).join("|"),
+              firstSeen: ts,
+              lastSeen: ts,
+              visibleEvents: 0,
+              hiddenEvents: 0,
+            };
+            if (fields[3] === "visible") rec.visibleEvents += 1;
+            else rec.hiddenEvents += 1;
+            rec.lastSeen = ts;
+            windows.set(hwnd, rec);
+          }
+
+          const labels = context.labels ?? {};
+          const gatewayPid = context.gatewayPid ? Number(context.gatewayPid) : null;
+          const lifetimeMs = (rec) => Date.parse(rec.lastSeen) - Date.parse(rec.firstSeen);
+
+          const ancestors = (pid) => {
+            const chain = [];
+            let cur = Number(pid);
+            for (let i = 0; i < 6 && Number.isFinite(cur) && procs.has(cur); i += 1) {
+              const p = procs.get(cur);
+              chain.push(p.pid);
+              cur = p.ppid;
+            }
+            return chain;
+          };
+
+          const isNode = (name) => String(name ?? "").toLowerCase() === "node.exe";
+          const nearProbeCreation = (firstSeen) => {
+            const t = Date.parse(firstSeen);
+            if (!Number.isFinite(t)) return null;
+            for (const p of procs.values()) {
+              const ct = Date.parse(p.creation) || Date.parse(p.firstSeen);
+              if (Number.isFinite(ct) && Math.abs(ct - t) <= 2500 && /--version/.test(p.cmdline)) return p;
+            }
+            return null;
+          };
+
+          const attributed = [];
+          for (const rec of windows.values()) {
+            const owner = procs.get(rec.pid);
+            const ownerName = String(owner?.name ?? "").toLowerCase();
+            const isConsoleHost = ownerName === "conhost.exe" || ownerName === "openconsole.exe";
+            let consoleOwnerPid = isConsoleHost ? Number(owner?.ppid ?? NaN) : rec.pid;
+            let consoleOwner = procs.get(consoleOwnerPid);
+            const title = String(rec.title ?? "");
+            const lowerTitle = title.toLowerCase();
+            let label = labels[String(consoleOwnerPid)] ?? null;
+            let method = label ? "explicit-pid-label" : null;
+
+            if (!label && lowerTitle.includes("--version")) {
+              label = "runtime-probe";
+              method = "window-title";
+              if (!isNode(consoleOwner?.name)) {
+                const match = nearProbeCreation(rec.firstSeen);
+                if (match) {
+                  consoleOwnerPid = match.pid;
+                  consoleOwner = match;
+                  method = "window-title+process-record";
+                }
+              }
+            } else if (!label && lowerTitle.includes("gateway") && lowerTitle.includes("call")) {
+              label = "gateway-cli-client";
+              method = "window-title";
+            } else if (!label && lowerTitle.includes("gateway") && lowerTitle.includes("run")) {
+              label = "gateway";
+              method = "window-title";
+            }
+
+            const cmdline = String(consoleOwner?.cmdline ?? "");
+            const lowerCmd = cmdline.toLowerCase();
+            if (!label && consoleOwner) {
+              method = "console-host-parent";
+              if (isNode(consoleOwner.name) && lowerCmd.includes("--version")) label = "runtime-probe";
+              else if (lowerCmd.includes("gateway") && lowerCmd.includes("call")) label = "gateway-cli-client";
+              else if (lowerCmd.includes("gateway") && lowerCmd.includes("run")) label = "gateway";
+              else label = "other";
+            }
+            if (!label) {
+              const match = nearProbeCreation(rec.firstSeen);
+              if (match) {
+                label = "runtime-probe";
+                method = "process-creation-timing";
+                consoleOwnerPid = match.pid;
+                consoleOwner = match;
+              }
+            }
+            if (!label) {
+              label = consoleOwner ? "other" : "unattributed";
+              method = consoleOwner ? "console-host-parent" : "no-process-record";
+            }
+
+            const chain = ancestors(consoleOwnerPid);
+            attributed.push({
+              hwnd: rec.hwnd,
+              class: rec.class,
+              title: scrub(title),
+              windowOwnerPid: rec.pid,
+              windowOwnerName: owner?.name ?? null,
+              windowOwnerIsConsoleHost: isConsoleHost,
+              consoleOwnerPid: Number.isFinite(consoleOwnerPid) ? consoleOwnerPid : null,
+              consoleOwnerName: consoleOwner?.name ?? null,
+              consoleOwnerCommandLine: scrub(cmdline),
+              consoleOwnerParentChain: chain,
+              ownedByGateway: gatewayPid != null && chain.slice(1).includes(gatewayPid),
+              attributionMethod: method,
+              label,
+              visible: rec.visibleEvents > 0,
+              visibleEvents: rec.visibleEvents,
+              hiddenEvents: rec.hiddenEvents,
+              firstSeen: rec.firstSeen,
+              lastSeen: rec.lastSeen,
+              observedLifetimeMs: lifetimeMs(rec),
+            });
+          }
+
+          const visible = attributed.filter((w) => w.visible);
+          const shortLived = visible.filter((w) => w.observedLifetimeMs >= 0 && w.observedLifetimeMs < 1500);
+          const count = (rows) =>
+            rows.reduce((acc, row) => ({ ...acc, [row.label]: (acc[row.label] ?? 0) + 1 }), {});
+
+          const evidence = {
+            generatedAtUtc: new Date().toISOString(),
+            arm: arm?.arm ?? context.arm ?? null,
+            armDetail: arm,
+            watcher: {
+              processCaptureMode: procMode,
+              capturedProcesses: procs.size,
+              windowEvents,
+              distinctWindows: windows.size,
+            },
+            visibleConsoleWindows: {
+              total: visible.length,
+              byLabel: count(visible),
+              shortLivedLt1500ms: shortLived.length,
+              shortLivedByLabel: count(shortLived),
+              probeOwned: visible.filter((w) => w.label === "runtime-probe").length,
+              probeOwnedByGatewayProcess: visible.filter(
+                (w) => w.label === "runtime-probe" && w.ownedByGateway,
+              ).length,
+              unattributed: visible.filter((w) => w.label === "unattributed").length,
+            },
+            hiddenConsoleWindows: attributed.filter((w) => !w.visible).length,
+            windows: attributed,
+          };
+
+          const json = JSON.stringify(evidence, null, 2);
+          if (arg("out")) writeFileSync(arg("out"), `${json}\n`);
+          process.stdout.write(`${json}\n`);
+          '@
+
+          Set-Content -Path (Join-Path $h "standin.mjs") -Encoding utf8 -Value @'
+          // Console-less stand-in for a background Gateway: runs the production viability
+          // probe call shape -- execFile(<node>, ["--version"], runtimeProbeOptions()) --
+          // with and without windowsHide, plus a long-lived control pair so the watcher is
+          // positively calibrated on this runner.
+          import { execFile } from "node:child_process";
+          import { writeFileSync } from "node:fs";
+          import path from "node:path";
+
+          const outPath = process.env.MECH_OUT;
+          const state = {
+            standInPid: process.pid,
+            execPath: process.execPath,
+            platform: process.platform,
+            startedAt: new Date().toISOString(),
+            variants: {},
+          };
+          const flush = () => writeFileSync(outPath, `${JSON.stringify(state, null, 2)}\n`);
+          const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+          // Field-for-field copy of runtimeProbeOptions() in
+          // src/infra/child-runtime-viability.ts (timeout raised only for the long-lived
+          // control variants, which are not the production probe shape).
+          function probeOptions(extra) {
+            return {
+              encoding: "utf8",
+              cwd: path.parse(process.execPath).root,
+              env: { ...process.env, NODE_OPTIONS: undefined },
+              timeout: 1_000,
+              maxBuffer: 8_192,
+              ...extra,
+            };
+          }
+
+          function run(label, args, options) {
+            return new Promise((resolve) => {
+              const startedAt = new Date().toISOString();
+              const child = execFile(process.execPath, args, options, (error, stdout) => {
+                state.variants[label] = {
+                  ...(state.variants[label] ?? {}),
+                  finishedAt: new Date().toISOString(),
+                  exitError: error ? String(error.message).slice(0, 200) : null,
+                  stdout: String(stdout ?? "").trim().slice(0, 80),
+                };
+                flush();
+                resolve();
+              });
+              state.variants[label] = {
+                args,
+                windowsHide: options.windowsHide === true,
+                startedAt,
+                pid: child.pid ?? null,
+              };
+              flush();
+            });
+          }
+
+          flush();
+          await sleep(1500);
+          await run("probe_version_no_hide", ["--version"], probeOptions());
+          await sleep(3000);
+          await run("probe_version_hide", ["--version"], probeOptions({ windowsHide: true }));
+          await sleep(3000);
+          await run(
+            "console_2500ms_no_hide",
+            ["-e", "setTimeout(() => {}, 2500)"],
+            probeOptions({ timeout: 20_000 }),
+          );
+          await sleep(4000);
+          await run(
+            "console_2500ms_hide",
+            ["-e", "setTimeout(() => {}, 2500)"],
+            probeOptions({ timeout: 20_000, windowsHide: true }),
+          );
+          await sleep(3000);
+          state.finishedAt = new Date().toISOString();
+          flush();
+          '@
+
+          Set-Content -Path (Join-Path $h "mech-driver.mjs") -Encoding utf8 -Value @'
+          // Spawns the console-less stand-in the way a background Gateway is started
+          // (detached + windowsHide), then waits for its variant report and writes the
+          // attribution context (ground-truth pid labels for every probe child).
+          import { spawn } from "node:child_process";
+          import { existsSync, readFileSync, writeFileSync } from "node:fs";
+          import path from "node:path";
+
+          const harness = process.env.HARNESS_DIR;
+          const outDir = process.env.MECH_DIR;
+          const mechOut = path.join(outDir, "mech.json");
+          const contextOut = path.join(outDir, "context.json");
+
+          const child = spawn(process.execPath, [path.join(harness, "standin.mjs")], {
+            detached: true,
+            windowsHide: true,
+            stdio: "ignore",
+            env: { ...process.env, MECH_OUT: mechOut },
+          });
+          child.unref();
+          const standInPid = child.pid ?? null;
+          const deadline = Date.now() + 240_000;
+          let state = null;
+          while (Date.now() < deadline) {
+            await new Promise((r) => setTimeout(r, 500));
+            if (!existsSync(mechOut)) continue;
+            try {
+              state = JSON.parse(readFileSync(mechOut, "utf8"));
+            } catch {
+              continue;
+            }
+            if (state.finishedAt) break;
+          }
+          if (!state) throw new Error("stand-in produced no report");
+          const labels = {};
+          for (const [name, variant] of Object.entries(state.variants)) {
+            if (variant?.pid) labels[String(variant.pid)] = name;
+          }
+          writeFileSync(
+            contextOut,
+            `${JSON.stringify(
+              {
+                arm: "mechanism",
+                driverPid: process.pid,
+                standInPid,
+                gatewayPid: null,
+                labels,
+                redact: [],
+              },
+              null,
+              2,
+            )}\n`,
+          );
+          process.stdout.write(`${JSON.stringify(state, null, 2)}\n`);
+          '@
+          Get-ChildItem $h | ForEach-Object { Write-Host "harness_file=$($_.Name) bytes=$($_.Length)" }
+
+      - name: Run mechanism observation
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Continue"
+          $h = Join-Path $env:RUNNER_TEMP "harness"
+          $dir = Join-Path $env:RUNNER_TEMP "mech"
+          New-Item -ItemType Directory -Force -Path $dir | Out-Null
+          $env:HARNESS_DIR = $h
+          $env:MECH_DIR = $dir
+          $stop = Join-Path $dir "STOP"
+          if (Test-Path $stop) { Remove-Item $stop -Force }
+          $watcher = Start-Process pwsh -NoNewWindow -PassThru `
+            -RedirectStandardOutput (Join-Path $dir "watcher.out") `
+            -RedirectStandardError (Join-Path $dir "watcher.err") `
+            -ArgumentList @('-NoProfile','-ExecutionPolicy','Bypass','-File',(Join-Path $h 'watcher.ps1'),'-DurationSec','300','-PollMs','120','-OutDir',$dir,'-StopFile',$stop)
+          Start-Sleep -Seconds 6
+          node (Join-Path $h "mech-driver.mjs")
+          Write-Host "driver_exit=$LASTEXITCODE"
+          Start-Sleep -Seconds 6
+          Set-Content -Path $stop -Value "stop"
+          $deadline = (Get-Date).AddSeconds(120)
+          while (-not $watcher.HasExited -and (Get-Date) -lt $deadline) { Start-Sleep -Seconds 2 }
+          if (-not $watcher.HasExited) { $watcher.Kill() }
+          Write-Host "watcher_exit=$($watcher.ExitCode)"
+          Write-Host "--- watcher.err (first 30) ---"
+          Get-Content (Join-Path $dir "watcher.err") -ErrorAction SilentlyContinue | Select-Object -First 30 | Write-Host
+          Write-Host "--- window log lines: $((Get-Content (Join-Path $dir 'windows.tsv') -ErrorAction SilentlyContinue | Measure-Object -Line).Lines) ---"
+          Write-Host "--- process log lines: $((Get-Content (Join-Path $dir 'procs.tsv') -ErrorAction SilentlyContinue | Measure-Object -Line).Lines) ---"
+          node (Join-Path $h "join.mjs") --windows (Join-Path $dir "windows.tsv") --procs (Join-Path $dir "procs.tsv") --context (Join-Path $dir "context.json") --arm (Join-Path $dir "mech.json") --out (Join-Path $dir "evidence.json")
+          Write-Host "join_exit=$LASTEXITCODE"
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Assert the positive control
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $dir = Join-Path $env:RUNNER_TEMP "mech"
+          $ev = Get-Content (Join-Path $dir "evidence.json") -Raw | ConvertFrom-Json
+          $by = $ev.visibleConsoleWindows.byLabel
+          Write-Host "visible_by_label=$($by | ConvertTo-Json -Compress -Depth 4)"
+          Write-Host "distinct_windows=$($ev.watcher.distinctWindows) captured_processes=$($ev.watcher.capturedProcesses) mode=$($ev.watcher.processCaptureMode)"
+          $control = [int]($by.'console_2500ms_no_hide' ?? 0)
+          $hidden = [int]($by.'console_2500ms_hide' ?? 0)
+          if ($control -lt 1) {
+            Write-Host "POSITIVE CONTROL FAILED: this runner never showed a visible console window for the no-hide control, so window observations here cannot prove anything."
+            exit 1
+          }
+          if ($hidden -gt 0) {
+            Write-Host "CONTROL CONTRADICTED: windowsHide:true still produced $hidden visible console window(s)."
+            exit 1
+          }
+          Write-Host "positive control OK: no-hide control produced $control visible console window(s); windowsHide control produced 0."
+
+      - name: Upload mechanism evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: win-proof-mechanism
+          path: |
+            ${{ runner.temp }}/mech/evidence.json
+            ${{ runner.temp }}/mech/mech.json
+            ${{ runner.temp }}/mech/context.json
+            ${{ runner.temp }}/mech/windows.tsv
+            ${{ runner.temp }}/mech/procs.tsv
+            ${{ runner.temp }}/mech/watcher.err
+          if-no-files-found: warn
+          retention-days: 30
+
+  gateway:
+    name: Real Gateway status RPCs, main vs head, with process attribution
+    needs: [mechanism]
+    if: ${{ needs.mechanism.result == 'success' }}
+    runs-on: windows-2025
+    timeout-minutes: 150
+    env:
+      NODE_OPTIONS: --max-old-space-size=8192
+    steps:
+      - name: Checkout PR head branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.PR_BRANCH }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Verify checked-out head
+        shell: bash
+        run: |
+          head_sha="$(git rev-parse HEAD)"
+          echo "head=$head_sha expected=$PR_HEAD_SHA"
+          test "$head_sha" = "$PR_HEAD_SHA"
+          git log --oneline -2
+
+      - name: Try to exclude workspace from Windows Defender (best-effort)
+        shell: pwsh
+        run: |
+          $cmd = Get-Command Add-MpPreference -ErrorAction SilentlyContinue
+          if (-not $cmd) { Write-Host "Add-MpPreference not available, skipping."; exit 0 }
+          try {
+            Add-MpPreference -ExclusionPath "$env:GITHUB_WORKSPACE" -ErrorAction Stop
+            Add-MpPreference -ExclusionProcess "node.exe" -ErrorAction Stop
+            Write-Host "Defender exclusions applied."
+          } catch { Write-Warning "Defender exclusions failed, continuing: $($_.Exception.Message)" }
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Setup pnpm
+        shell: bash
+        run: |
+          npm install -g "pnpm@${PNPM_VERSION}"
+          node -v
+          pnpm -v
+
+      - name: Install dependencies
+        shell: bash
+        env:
+          CI: "true"
+        run: |
+          pnpm install --frozen-lockfile --prefer-offline --config.ignore-scripts=false --config.engine-strict=false --config.enable-pre-post-scripts=true --config.side-effects-cache=true || \
+          pnpm install --frozen-lockfile --prefer-offline --config.ignore-scripts=false --config.engine-strict=false --config.enable-pre-post-scripts=true --config.side-effects-cache=true
+
+      - name: Build runtime dist (head)
+        shell: bash
+        run: |
+          set -e
+          if ! pnpm build qaRuntime; then
+            echo "qaRuntime build failed; trying the runtime profile"
+            pnpm build runtime
+          fi
+          test -f dist/entry.js
+          test -f openclaw.mjs
+          node openclaw.mjs --version
+
+      - name: Materialize harness
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $h = Join-Path $env:RUNNER_TEMP "harness"
+          New-Item -ItemType Directory -Force -Path $h | Out-Null
+          Write-Host "harness_dir=$h"
+
+          Set-Content -Path (Join-Path $h "probe.cs") -Encoding utf8 -Value @'
+          using System;
+          using System.Collections.Generic;
+          using System.Runtime.InteropServices;
+          using System.Text;
+
+          public static class ConsoleWindowProbe
+          {
+              public delegate bool EnumWindowsProc(IntPtr hWnd, IntPtr lParam);
+
+              [DllImport("user32.dll")]
+              public static extern bool EnumWindows(EnumWindowsProc cb, IntPtr lParam);
+
+              [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+              public static extern int GetClassNameW(IntPtr hWnd, StringBuilder sb, int max);
+
+              [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+              public static extern int GetWindowTextW(IntPtr hWnd, StringBuilder sb, int max);
+
+              [DllImport("user32.dll")]
+              public static extern bool IsWindowVisible(IntPtr hWnd);
+
+              [DllImport("user32.dll")]
+              public static extern uint GetWindowThreadProcessId(IntPtr hWnd, out uint pid);
+
+              public static List<string> Snapshot()
+              {
+                  List<string> rows = new List<string>();
+                  EnumWindows(delegate(IntPtr h, IntPtr l)
+                  {
+                      StringBuilder cls = new StringBuilder(512);
+                      GetClassNameW(h, cls, 512);
+                      string c = cls.ToString();
+                      bool interesting = c.IndexOf("Console", StringComparison.OrdinalIgnoreCase) >= 0
+                          || c.IndexOf("Cascadia", StringComparison.OrdinalIgnoreCase) >= 0;
+                      if (interesting)
+                      {
+                          uint pid;
+                          GetWindowThreadProcessId(h, out pid);
+                          StringBuilder title = new StringBuilder(1024);
+                          GetWindowTextW(h, title, 1024);
+                          string t = title.ToString().Replace('|', ' ').Replace('\r', ' ').Replace('\n', ' ').Replace('\t', ' ');
+                          rows.Add(h.ToInt64().ToString() + "|" + pid.ToString() + "|" + c + "|" + (IsWindowVisible(h) ? "visible" : "hidden") + "|" + t);
+                      }
+                      return true;
+                  }, IntPtr.Zero);
+                  return rows;
+              }
+          }
+          '@
+
+          Set-Content -Path (Join-Path $h "watcher.ps1") -Encoding utf8 -Value @'
+          param(
+            [int]$DurationSec = 900,
+            [int]$PollMs = 120,
+            [string]$OutDir = $env:RUNNER_TEMP,
+            [string]$StopFile = ""
+          )
+          $ErrorActionPreference = "Continue"
+          New-Item -ItemType Directory -Force -Path $OutDir | Out-Null
+          $winLog = Join-Path $OutDir "windows.tsv"
+          $procLog = Join-Path $OutDir "procs.tsv"
+          if ($StopFile -ne "" -and (Test-Path $StopFile)) { Remove-Item $StopFile -Force }
+          Add-Type -Path (Join-Path $PSScriptRoot "probe.cs")
+          $winWriter = [System.IO.StreamWriter]::new($winLog, $false)
+          $winWriter.AutoFlush = $true
+          $procWriter = [System.IO.StreamWriter]::new($procLog, $false)
+          $procWriter.AutoFlush = $true
+          $sub = $null
+          try {
+            $q = "SELECT * FROM __InstanceCreationEvent WITHIN 0.1 WHERE TargetInstance ISA 'Win32_Process' AND (TargetInstance.Name='node.exe' OR TargetInstance.Name='conhost.exe' OR TargetInstance.Name='OpenConsole.exe')"
+            $sub = Register-CimIndicationEvent -Namespace root/cimv2 -Query $q -SourceIdentifier "ocwProcWatch" -ErrorAction Stop
+            $procWriter.WriteLine("#mode`tprocess-creation-events")
+          } catch {
+            $sub = $null
+            $procWriter.WriteLine("#mode`tpolling-fallback:" + ("" + $_.Exception.Message -replace "[`r`n`t]", " "))
+          }
+          $seen = @{}
+          $deadline = [DateTime]::UtcNow.AddSeconds($DurationSec)
+          while ([DateTime]::UtcNow -lt $deadline) {
+            if ($StopFile -ne "" -and (Test-Path $StopFile)) { break }
+            $ts = [DateTimeOffset]::UtcNow.ToString("o")
+            try {
+              foreach ($row in [ConsoleWindowProbe]::Snapshot()) { $winWriter.WriteLine("$ts`t$row") }
+            } catch { $winWriter.WriteLine("$ts`tERROR`t" + ("" + $_.Exception.Message -replace "[`r`n`t|]", " ")) }
+            if ($null -ne $sub) {
+              foreach ($ev in @(Get-Event -SourceIdentifier "ocwProcWatch" -ErrorAction SilentlyContinue)) {
+                try {
+                  $ti = $ev.SourceEventArgs.NewEvent.TargetInstance
+                  $cl = "" + $ti.CommandLine -replace "[`r`n`t]", " "
+                  $creation = try { ([datetime]$ti.CreationDate).ToString("o") } catch { "" + $ti.CreationDate }
+                  $procWriter.WriteLine("$ts`t$($ti.ProcessId)`t$($ti.ParentProcessId)`t$($ti.Name)`t$creation`t$cl")
+                } catch {}
+                Remove-Event -EventIdentifier $ev.EventIdentifier -ErrorAction SilentlyContinue
+              }
+            } else {
+              foreach ($p in @(Get-CimInstance Win32_Process -Filter "Name='node.exe' OR Name='conhost.exe' OR Name='OpenConsole.exe'" -ErrorAction SilentlyContinue)) {
+                if (-not $seen.ContainsKey([int]$p.ProcessId)) {
+                  $seen[[int]$p.ProcessId] = $true
+                  $cl = "" + $p.CommandLine -replace "[`r`n`t]", " "
+                  $creation = try { ([datetime]$p.CreationDate).ToString("o") } catch { "" + $p.CreationDate }
+                  $procWriter.WriteLine("$ts`t$($p.ProcessId)`t$($p.ParentProcessId)`t$($p.Name)`t$creation`t$cl")
+                }
+              }
+            }
+            [System.Threading.Thread]::Sleep($PollMs)
+          }
+          if ($null -ne $sub) { Unregister-Event -SourceIdentifier "ocwProcWatch" -ErrorAction SilentlyContinue }
+          $winWriter.WriteLine("DONE`t" + [DateTimeOffset]::UtcNow.ToString("o"))
+          $winWriter.Close()
+          $procWriter.Close()
+          '@
+
+          Set-Content -Path (Join-Path $h "join.mjs") -Encoding utf8 -Value @'
+          import { readFileSync, writeFileSync } from "node:fs";
+
+          const argv = process.argv.slice(2);
+          const arg = (name) => {
+            const i = argv.indexOf(`--${name}`);
+            return i >= 0 ? argv[i + 1] : undefined;
+          };
+
+          const context = JSON.parse(readFileSync(arg("context"), "utf8"));
+          const arm = arg("arm") ? JSON.parse(readFileSync(arg("arm"), "utf8")) : null;
+          const redact = [...(context.redact ?? [])].filter((v) => typeof v === "string" && v.length >= 4);
+          const scrub = (value) => {
+            let out = String(value ?? "");
+            for (const secret of redact) out = out.split(secret).join("<redacted>");
+            return out.length > 300 ? `${out.slice(0, 300)}...` : out;
+          };
+
+          const procs = new Map();
+          let procMode = "unknown";
+          for (const line of readFileSync(arg("procs"), "utf8").split(/\r?\n/)) {
+            if (!line.trim()) continue;
+            const parts = line.split("\t");
+            if (parts[0] === "#mode") {
+              procMode = parts[1] ?? "unknown";
+              continue;
+            }
+            if (parts.length < 5) continue;
+            const pid = Number(parts[1]);
+            if (!Number.isFinite(pid) || procs.has(pid)) continue;
+            procs.set(pid, {
+              pid,
+              ppid: Number(parts[2]),
+              name: parts[3],
+              creation: parts[4],
+              cmdline: parts.slice(5).join("\t"),
+              firstSeen: parts[0],
+            });
+          }
+
+          const windows = new Map();
+          let windowEvents = 0;
+          for (const line of readFileSync(arg("windows"), "utf8").split(/\r?\n/)) {
+            if (!line.trim() || line.startsWith("DONE")) continue;
+            const tab = line.indexOf("\t");
+            if (tab < 0) continue;
+            const ts = line.slice(0, tab);
+            const fields = line.slice(tab + 1).split("|");
+            if (fields.length < 4) continue;
+            windowEvents += 1;
+            const hwnd = fields[0];
+            const rec = windows.get(hwnd) ?? {
+              hwnd,
+              pid: Number(fields[1]),
+              class: fields[2],
+              title: fields.slice(4).join("|"),
+              firstSeen: ts,
+              lastSeen: ts,
+              visibleEvents: 0,
+              hiddenEvents: 0,
+            };
+            if (fields[3] === "visible") rec.visibleEvents += 1;
+            else rec.hiddenEvents += 1;
+            rec.lastSeen = ts;
+            windows.set(hwnd, rec);
+          }
+
+          const labels = context.labels ?? {};
+          const gatewayPid = context.gatewayPid ? Number(context.gatewayPid) : null;
+          const lifetimeMs = (rec) => Date.parse(rec.lastSeen) - Date.parse(rec.firstSeen);
+
+          const ancestors = (pid) => {
+            const chain = [];
+            let cur = Number(pid);
+            for (let i = 0; i < 6 && Number.isFinite(cur) && procs.has(cur); i += 1) {
+              const p = procs.get(cur);
+              chain.push(p.pid);
+              cur = p.ppid;
+            }
+            return chain;
+          };
+
+          const isNode = (name) => String(name ?? "").toLowerCase() === "node.exe";
+          const nearProbeCreation = (firstSeen) => {
+            const t = Date.parse(firstSeen);
+            if (!Number.isFinite(t)) return null;
+            for (const p of procs.values()) {
+              const ct = Date.parse(p.creation) || Date.parse(p.firstSeen);
+              if (Number.isFinite(ct) && Math.abs(ct - t) <= 2500 && /--version/.test(p.cmdline)) return p;
+            }
+            return null;
+          };
+
+          const attributed = [];
+          for (const rec of windows.values()) {
+            const owner = procs.get(rec.pid);
+            const ownerName = String(owner?.name ?? "").toLowerCase();
+            const isConsoleHost = ownerName === "conhost.exe" || ownerName === "openconsole.exe";
+            let consoleOwnerPid = isConsoleHost ? Number(owner?.ppid ?? NaN) : rec.pid;
+            let consoleOwner = procs.get(consoleOwnerPid);
+            const title = String(rec.title ?? "");
+            const lowerTitle = title.toLowerCase();
+            let label = labels[String(consoleOwnerPid)] ?? null;
+            let method = label ? "explicit-pid-label" : null;
+
+            if (!label && lowerTitle.includes("--version")) {
+              label = "runtime-probe";
+              method = "window-title";
+              if (!isNode(consoleOwner?.name)) {
+                const match = nearProbeCreation(rec.firstSeen);
+                if (match) {
+                  consoleOwnerPid = match.pid;
+                  consoleOwner = match;
+                  method = "window-title+process-record";
+                }
+              }
+            } else if (!label && lowerTitle.includes("gateway") && lowerTitle.includes("call")) {
+              label = "gateway-cli-client";
+              method = "window-title";
+            } else if (!label && lowerTitle.includes("gateway") && lowerTitle.includes("run")) {
+              label = "gateway";
+              method = "window-title";
+            }
+
+            const cmdline = String(consoleOwner?.cmdline ?? "");
+            const lowerCmd = cmdline.toLowerCase();
+            if (!label && consoleOwner) {
+              method = "console-host-parent";
+              if (isNode(consoleOwner.name) && lowerCmd.includes("--version")) label = "runtime-probe";
+              else if (lowerCmd.includes("gateway") && lowerCmd.includes("call")) label = "gateway-cli-client";
+              else if (lowerCmd.includes("gateway") && lowerCmd.includes("run")) label = "gateway";
+              else label = "other";
+            }
+            if (!label) {
+              const match = nearProbeCreation(rec.firstSeen);
+              if (match) {
+                label = "runtime-probe";
+                method = "process-creation-timing";
+                consoleOwnerPid = match.pid;
+                consoleOwner = match;
+              }
+            }
+            if (!label) {
+              label = consoleOwner ? "other" : "unattributed";
+              method = consoleOwner ? "console-host-parent" : "no-process-record";
+            }
+
+            const chain = ancestors(consoleOwnerPid);
+            attributed.push({
+              hwnd: rec.hwnd,
+              class: rec.class,
+              title: scrub(title),
+              windowOwnerPid: rec.pid,
+              windowOwnerName: owner?.name ?? null,
+              windowOwnerIsConsoleHost: isConsoleHost,
+              consoleOwnerPid: Number.isFinite(consoleOwnerPid) ? consoleOwnerPid : null,
+              consoleOwnerName: consoleOwner?.name ?? null,
+              consoleOwnerCommandLine: scrub(cmdline),
+              consoleOwnerParentChain: chain,
+              ownedByGateway: gatewayPid != null && chain.slice(1).includes(gatewayPid),
+              attributionMethod: method,
+              label,
+              visible: rec.visibleEvents > 0,
+              visibleEvents: rec.visibleEvents,
+              hiddenEvents: rec.hiddenEvents,
+              firstSeen: rec.firstSeen,
+              lastSeen: rec.lastSeen,
+              observedLifetimeMs: lifetimeMs(rec),
+            });
+          }
+
+          const visible = attributed.filter((w) => w.visible);
+          const shortLived = visible.filter((w) => w.observedLifetimeMs >= 0 && w.observedLifetimeMs < 1500);
+          const count = (rows) =>
+            rows.reduce((acc, row) => ({ ...acc, [row.label]: (acc[row.label] ?? 0) + 1 }), {});
+
+          const evidence = {
+            generatedAtUtc: new Date().toISOString(),
+            arm: arm?.arm ?? context.arm ?? null,
+            armDetail: arm,
+            watcher: {
+              processCaptureMode: procMode,
+              capturedProcesses: procs.size,
+              windowEvents,
+              distinctWindows: windows.size,
+            },
+            visibleConsoleWindows: {
+              total: visible.length,
+              byLabel: count(visible),
+              shortLivedLt1500ms: shortLived.length,
+              shortLivedByLabel: count(shortLived),
+              probeOwned: visible.filter((w) => w.label === "runtime-probe").length,
+              probeOwnedByGatewayProcess: visible.filter(
+                (w) => w.label === "runtime-probe" && w.ownedByGateway,
+              ).length,
+              unattributed: visible.filter((w) => w.label === "unattributed").length,
+            },
+            hiddenConsoleWindows: attributed.filter((w) => !w.visible).length,
+            windows: attributed,
+          };
+
+          const json = JSON.stringify(evidence, null, 2);
+          if (arg("out")) writeFileSync(arg("out"), `${json}\n`);
+          process.stdout.write(`${json}\n`);
+          '@
+
+          Set-Content -Path (Join-Path $h "gw-driver.mjs") -Encoding utf8 -Value @'
+          // Starts the real Gateway the way a background service runs (detached +
+          // windowsHide, so the Gateway itself owns no console), waits until it answers
+          // `gateway call status`, then issues the measured status calls. Every observed
+          // console window is attributed later by join.mjs from the recorded process
+          // creation events.
+          import { spawn } from "node:child_process";
+          import { existsSync, openSync, readFileSync, writeFileSync } from "node:fs";
+          import path from "node:path";
+
+          const repoRoot = process.env.REPO_ROOT;
+          const arm = process.env.ARM;
+          const port = process.env.GW_PORT ?? "18791";
+          const token = process.env.GW_TOKEN ?? "evidence-token";
+          const stateDir = process.env.GW_STATE_DIR;
+          const calls = Number(process.env.STATUS_CALLS ?? "12");
+          const outDir = process.env.ARM_DIR;
+          const armOut = path.join(outDir, "arm.json");
+          const contextOut = path.join(outDir, "context.json");
+          const gwLog = path.join(outDir, "gateway.log");
+          const entry = path.join(repoRoot, "openclaw.mjs");
+
+          const summary = {
+            arm,
+            node: process.execPath,
+            port: Number(port),
+            stateDir,
+            startedAt: new Date().toISOString(),
+            probeFile: process.env.PROBE_FILE ?? null,
+            probeFileGitBlob: process.env.PROBE_BLOB ?? null,
+            probeOptionsHaveWindowsHide: process.env.PROBE_HAS_HIDE === "true",
+            readyAfterMs: null,
+            ready: false,
+            calls: { requested: calls, ok: 0, failed: 0, samples: [] },
+            childRuntime: null,
+          };
+          const flush = () => writeFileSync(armOut, `${JSON.stringify(summary, null, 2)}\n`);
+
+          function callStatus(label) {
+            return new Promise((resolve) => {
+              const startedAt = Date.now();
+              const child = spawn(
+                process.execPath,
+                [entry, "gateway", "call", "status", "--url", `ws://127.0.0.1:${port}`, "--token", token, "--json"],
+                {
+                  cwd: repoRoot,
+                  windowsHide: true,
+                  stdio: ["ignore", "pipe", "pipe"],
+                  env: { ...process.env, OPENCLAW_STATE_DIR: stateDir, NO_COLOR: "1" },
+                },
+              );
+              let stdout = "";
+              let stderr = "";
+              child.stdout.on("data", (d) => (stdout += d));
+              child.stderr.on("data", (d) => (stderr += d));
+              const killer = setTimeout(() => {
+                try {
+                  child.kill();
+                } catch {}
+              }, 180_000);
+              child.on("exit", (code) => {
+                clearTimeout(killer);
+                let parsed = null;
+                try {
+                  parsed = JSON.parse(stdout);
+                } catch {}
+                resolve({
+                  label,
+                  pid: child.pid ?? null,
+                  exitCode: code,
+                  ms: Date.now() - startedAt,
+                  childRuntime: parsed?.childRuntime ?? null,
+                  detail: parsed ? null : String(stderr || stdout).slice(0, 400),
+                });
+              });
+            });
+          }
+
+          flush();
+          const logFd = openSync(gwLog, "a");
+          const gateway = spawn(
+            process.execPath,
+            [
+              entry,
+              "gateway",
+              "run",
+              "--port",
+              String(port),
+              "--bind",
+              "loopback",
+              "--auth",
+              "token",
+              "--token",
+              token,
+              "--allow-unconfigured",
+              "--dev",
+            ],
+            {
+              cwd: repoRoot,
+              detached: true,
+              windowsHide: true,
+              stdio: ["ignore", logFd, logFd],
+              env: {
+                ...process.env,
+                OPENCLAW_STATE_DIR: stateDir,
+                OPENCLAW_SKIP_CHANNELS: "1",
+                NO_COLOR: "1",
+              },
+            },
+          );
+          gateway.unref();
+          summary.gatewayPid = gateway.pid ?? null;
+          flush();
+
+          const readyStart = Date.now();
+          const readyDeadline = readyStart + 480_000;
+          while (Date.now() < readyDeadline) {
+            const probe = await callStatus("readiness");
+            if (probe.exitCode === 0 && probe.childRuntime) {
+              summary.ready = true;
+              summary.readyAfterMs = Date.now() - readyStart;
+              summary.childRuntime = probe.childRuntime;
+              break;
+            }
+            summary.lastReadinessDetail = probe.detail ?? `exit=${probe.exitCode}`;
+            flush();
+            await new Promise((r) => setTimeout(r, 5_000));
+          }
+          flush();
+          if (!summary.ready) {
+            summary.gatewayLogTail = existsSync(gwLog)
+              ? readFileSync(gwLog, "utf8").split(/\r?\n/).slice(-80).join("\n")
+              : null;
+            flush();
+            writeFileSync(
+              contextOut,
+              `${JSON.stringify({ arm, gatewayPid: summary.gatewayPid, labels: {}, redact: [token, repoRoot] }, null, 2)}\n`,
+            );
+            try {
+              spawn("taskkill", ["/pid", String(summary.gatewayPid), "/T", "/F"]);
+            } catch {}
+            throw new Error("gateway never answered status");
+          }
+
+          for (let i = 1; i <= calls; i += 1) {
+            const result = await callStatus(`call-${i}`);
+            if (result.exitCode === 0 && result.childRuntime) {
+              summary.calls.ok += 1;
+              summary.childRuntime = result.childRuntime;
+            } else {
+              summary.calls.failed += 1;
+            }
+            if (i <= 3 || result.exitCode !== 0) {
+              summary.calls.samples.push({
+                label: result.label,
+                exitCode: result.exitCode,
+                ms: result.ms,
+                childRuntime: result.childRuntime
+                  ? {
+                      available: result.childRuntime.available,
+                      execPathBasename: path.basename(String(result.childRuntime.execPath ?? "")),
+                    }
+                  : null,
+                detail: result.detail,
+              });
+            }
+            flush();
+            await new Promise((r) => setTimeout(r, 2_000));
+          }
+
+          summary.finishedAt = new Date().toISOString();
+          flush();
+          try {
+            spawn("taskkill", ["/pid", String(summary.gatewayPid), "/T", "/F"]);
+          } catch {}
+          await new Promise((r) => setTimeout(r, 8_000));
+          flush();
+          writeFileSync(
+            contextOut,
+            `${JSON.stringify({ arm, gatewayPid: summary.gatewayPid, labels: {}, redact: [token, repoRoot] }, null, 2)}\n`,
+          );
+          '@
+
+          Set-Content -Path (Join-Path $h "revert-probe.mjs") -Encoding utf8 -Value @'
+          // Byte-precise revert of the single production line PR #222278 adds, so the
+          // "main" arm differs from the head arm by exactly that line.
+          import { readFileSync, writeFileSync } from "node:fs";
+
+          const file = process.argv[2];
+          const before = readFileSync(file, "utf8");
+          const after = before.replace(/\r?\n[ \t]*windowsHide: true,/, "");
+          if (before === after) throw new Error("windowsHide line not found; nothing reverted");
+          writeFileSync(file, after);
+          process.stdout.write(`reverted ${file}: ${before.length} -> ${after.length} bytes\n`);
+          '@
+
+          Set-Content -Path (Join-Path $h "run-arm.ps1") -Encoding utf8 -Value @'
+          param([Parameter(Mandatory = $true)][string]$arm)
+          $ErrorActionPreference = "Continue"
+          $h = Join-Path $env:RUNNER_TEMP "harness"
+          $repo = $env:GITHUB_WORKSPACE
+          $dir = Join-Path $env:RUNNER_TEMP "arm-$arm"
+          New-Item -ItemType Directory -Force -Path $dir | Out-Null
+          $env:ARM = $arm
+          $env:ARM_DIR = $dir
+          $env:REPO_ROOT = $repo
+          $env:GW_TOKEN = "evidence-" + [guid]::NewGuid().ToString("n").Substring(0, 16)
+          $env:GW_STATE_DIR = Join-Path $dir "state"
+          $probeFull = Join-Path $repo $env:PROBE_FILE
+          $env:PROBE_BLOB = (git -C $repo hash-object $probeFull).Substring(0, 12)
+          if (Select-String -Path $probeFull -Pattern 'windowsHide:\s*true' -Quiet) {
+            $env:PROBE_HAS_HIDE = "true"
+          } else {
+            $env:PROBE_HAS_HIDE = "false"
+          }
+          Write-Host "=== arm $arm blob=$($env:PROBE_BLOB) windowsHide=$($env:PROBE_HAS_HIDE) ==="
+          $stop = Join-Path $dir "STOP"
+          if (Test-Path $stop) { Remove-Item $stop -Force }
+          $watcher = Start-Process pwsh -NoNewWindow -PassThru -RedirectStandardOutput (Join-Path $dir "watcher.out") -RedirectStandardError (Join-Path $dir "watcher.err") -ArgumentList @('-NoProfile','-ExecutionPolicy','Bypass','-File',(Join-Path $h 'watcher.ps1'),'-DurationSec','1800','-PollMs','120','-OutDir',$dir,'-StopFile',$stop)
+          Start-Sleep -Seconds 6
+          node (Join-Path $h "gw-driver.mjs")
+          Write-Host "arm=$arm driver_exit=$LASTEXITCODE"
+          Start-Sleep -Seconds 8
+          Set-Content -Path $stop -Value "stop"
+          $deadline = (Get-Date).AddSeconds(150)
+          while (-not $watcher.HasExited -and (Get-Date) -lt $deadline) { Start-Sleep -Seconds 2 }
+          if (-not $watcher.HasExited) { $watcher.Kill() }
+          Write-Host "arm=$arm watcher_exit=$($watcher.ExitCode)"
+          Write-Host "--- arm $arm gateway.log tail ---"
+          Get-Content (Join-Path $dir "gateway.log") -Tail 25 -ErrorAction SilentlyContinue | Write-Host
+          Write-Host "--- arm $arm watcher.err (first 20) ---"
+          Get-Content (Join-Path $dir "watcher.err") -ErrorAction SilentlyContinue | Select-Object -First 20 | Write-Host
+          node (Join-Path $h "join.mjs") --windows (Join-Path $dir "windows.tsv") --procs (Join-Path $dir "procs.tsv") --context (Join-Path $dir "context.json") --arm (Join-Path $dir "arm.json") --out (Join-Path $dir "evidence.json") > (Join-Path $dir "join.log") 2>&1
+          Write-Host "arm=$arm join_exit=$LASTEXITCODE"
+          if (Test-Path (Join-Path $dir "evidence.json")) {
+            Get-Content (Join-Path $dir "evidence.json") -Raw | Write-Host
+          }
+          '@
+          Get-ChildItem $h | ForEach-Object { Write-Host "harness_file=$($_.Name) bytes=$($_.Length)" }
+
+      - name: Run arm head (windowsHide present)
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -ExecutionPolicy Bypass -File (Join-Path $env:RUNNER_TEMP "harness" "run-arm.ps1") -arm fix
+
+      - name: Revert the single production line and rebuild (main behavior)
+        shell: bash
+        run: |
+          set -e
+          node "$RUNNER_TEMP/harness/revert-probe.mjs" "$GITHUB_WORKSPACE/$PROBE_FILE"
+          blob="$(git hash-object "$GITHUB_WORKSPACE/$PROBE_FILE")"
+          echo "reverted_blob=${blob:0:12} expected_prefix=$MAIN_BLOB"
+          case "$blob" in
+            ${MAIN_BLOB}*) echo "blob matches merge-base main copy" ;;
+            *) echo "reverted file does not match merge-base main"; exit 1 ;;
+          esac
+          if grep -n "windowsHide" "$PROBE_FILE"; then echo "windowsHide still present"; exit 1; fi
+          if ! pnpm build qaRuntime; then echo "qaRuntime rebuild failed; trying runtime profile"; pnpm build runtime; fi
+          test -f dist/entry.js
+
+      - name: Run arm main (windowsHide absent)
+        shell: pwsh
+        run: |
+          pwsh -NoProfile -ExecutionPolicy Bypass -File (Join-Path $env:RUNNER_TEMP "harness" "run-arm.ps1") -arm main
+
+      - name: Restore the probe file
+        if: always()
+        shell: bash
+        run: |
+          git checkout -- "$PROBE_FILE"
+          echo "restored_blob=$(git hash-object "$PROBE_FILE")"
+          git status --porcelain
+
+      - name: Print evidence summary
+        if: always()
+        shell: pwsh
+        run: |
+          foreach ($arm in @('fix','main')) {
+            $dir = Join-Path $env:RUNNER_TEMP "arm-$arm"
+            Write-Host "===== arm $arm ====="
+            foreach ($f in @('arm.json','evidence.json','join.log','watcher.err')) {
+              $p = Join-Path $dir $f
+              if (Test-Path $p) {
+                Write-Host "--- $f ---"
+                Get-Content $p -Raw | Write-Host
+              } else { Write-Host "--- $f (missing) ---" }
+            }
+          }
+
+      - name: Upload gateway evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: win-proof-gateway
+          path: |
+            ${{ runner.temp }}/arm-fix/evidence.json
+            ${{ runner.temp }}/arm-fix/arm.json
+            ${{ runner.temp }}/arm-fix/context.json
+            ${{ runner.temp }}/arm-fix/windows.tsv
+            ${{ runner.temp }}/arm-fix/procs.tsv
+            ${{ runner.temp }}/arm-fix/gateway.log
+            ${{ runner.temp }}/arm-fix/watcher.err
+            ${{ runner.temp }}/arm-main/evidence.json
+            ${{ runner.temp }}/arm-main/arm.json
+            ${{ runner.temp }}/arm-main/context.json
+            ${{ runner.temp }}/arm-main/windows.tsv
+            ${{ runner.temp }}/arm-main/procs.tsv
+            ${{ runner.temp }}/arm-main/gateway.log
+            ${{ runner.temp }}/arm-main/watcher.err
+          if-no-files-found: warn
+          retention-days: 30
