@@ -494,6 +494,24 @@ it("serializes concurrent stale-lock reclamation", async () => {
   await nextLock.release();
 });
 
+it("reclaims a stale owner when start-time inspection needs more than the cmdline budget", async () => {
+  const env = await makeEnv();
+  await writeLockFile(env, {}, true);
+  const inspectionBudgets: number[] = [];
+
+  vi.spyOn(gatewayLockProcessModule, "readGatewayLockProcessStartTime").mockImplementation(
+    (_pid, _platform, timeoutMs) => {
+      inspectionBudgets.push(timeoutMs);
+      return timeoutMs > 1000 ? 222 : null;
+    },
+  );
+  vi.spyOn(gatewayLockProcessModule, "readGatewayLockProcessCmdline").mockReturnValue(null);
+  const lock = expectGatewayLock(await acquireForTest(env, { timeoutMs: 250 }));
+  await lock.release();
+
+  expect(inspectionBudgets.some((budget) => budget > 1000)).toBe(true);
+});
+
 it("preserves a fresh gateway lock that replaces the stale reclaim candidate", async () => {
   const env = await makeEnv();
   const { configPath, stateLockPath } = await writeLockFile(env, {}, true);

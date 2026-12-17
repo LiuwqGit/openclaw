@@ -63,6 +63,7 @@ import {
   tryBorrowGatewayStateOwner,
 } from "./gateway-state-owner.js";
 import { resolveIdentityPathViaExistingAncestorSync } from "./path-existence.js";
+import { WINDOWS_PROCESS_START_TIMEOUT_MS } from "./windows-process-start.js";
 
 export type GatewayLockHandle = {
   previousOwner?: GatewayOwnerLease["previousOwner"];
@@ -136,16 +137,16 @@ function resolveGatewayOwnerStatusSync(
     lockPath?: string;
   } = {},
 ): LockOwnerStatus {
-  const remainingTimeoutMs = () => {
+  const remainingTimeoutMs = (ceilingMs: number) => {
     opts.signal?.throwIfAborted();
     const remaining =
-      opts.deadlineMs === undefined ? CMDLINE_EXEC_TIMEOUT_MS : opts.deadlineMs - performance.now();
+      opts.deadlineMs === undefined ? ceilingMs : opts.deadlineMs - performance.now();
     if (remaining <= 0) {
       throw new GatewayLockError("Gateway lock inspection deadline expired");
     }
-    return Math.max(1, Math.min(CMDLINE_EXEC_TIMEOUT_MS, Math.ceil(remaining)));
+    return Math.max(1, Math.min(ceilingMs, Math.ceil(remaining)));
   };
-  remainingTimeoutMs();
+  remainingTimeoutMs(CMDLINE_EXEC_TIMEOUT_MS);
   const namespace = classifyGatewayLockProcessNamespace(payload, opts.lockPath);
   if (namespace !== "same") {
     return namespace;
@@ -157,8 +158,16 @@ function resolveGatewayOwnerStatusSync(
 
   const payloadStartTime = payload?.startTime;
   if (Number.isFinite(payloadStartTime)) {
-    const currentStartTime = readGatewayLockProcessStartTime(pid, platform, remainingTimeoutMs());
-    remainingTimeoutMs();
+    // The start-time identity inspection gets its own bounded budget (the Windows
+    // process-identity timeout): slow Windows probes (PowerShell failure + CIM
+    // fallback) cannot finish inside the cmdline-exec budget, which used to leave
+    // a provably reused PID as "unknown" and block startup (#225681).
+    const currentStartTime = readGatewayLockProcessStartTime(
+      pid,
+      platform,
+      remainingTimeoutMs(WINDOWS_PROCESS_START_TIMEOUT_MS),
+    );
+    remainingTimeoutMs(CMDLINE_EXEC_TIMEOUT_MS);
     if (currentStartTime != null) {
       return currentStartTime === payloadStartTime ? "alive" : "dead";
     }
@@ -166,8 +175,13 @@ function resolveGatewayOwnerStatusSync(
 
   const embedded =
     role === "agent-embedded" || role === "sqlite-maintenance" || role === "skill-workshop-apply";
-  const args = readGatewayLockProcessCmdline(pid, platform, remainingTimeoutMs(), opts.deadlineMs);
-  remainingTimeoutMs();
+  const args = readGatewayLockProcessCmdline(
+    pid,
+    platform,
+    remainingTimeoutMs(CMDLINE_EXEC_TIMEOUT_MS),
+    opts.deadlineMs,
+  );
+  remainingTimeoutMs(CMDLINE_EXEC_TIMEOUT_MS);
   if (!args) {
     return embedded || platform === "linux" || opts.trustUnknownCmdlineOwner === false
       ? "unknown"
@@ -180,7 +194,7 @@ function resolveGatewayOwnerStatusSync(
         ? "skills"
         : "gateway";
   const identity = classifyOpenClawArgv(args, command ? { command, pid } : { pid });
-  remainingTimeoutMs();
+  remainingTimeoutMs(CMDLINE_EXEC_TIMEOUT_MS);
   return identity.kind === "openclaw" ? "alive" : "unknown";
 }
 
