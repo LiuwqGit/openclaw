@@ -51,7 +51,8 @@ jobs:
           Write-Host "user_interactive=$([Environment]::UserInteractive)"
           Write-Host "node=$(node -v)"
           Write-Host "exec_path=$(node -p 'process.execPath')"
-          query user 2>&1 | Write-Host
+          try { query user 2>&1 | Out-String | Write-Host } catch { Write-Host "query user unavailable: $($_.Exception.Message)" }
+          exit 0
 
       - name: Materialize harness
         shell: pwsh
@@ -515,6 +516,7 @@ jobs:
           process.stdout.write(`${JSON.stringify(state, null, 2)}\n`);
           '@
           Get-ChildItem $h | ForEach-Object { Write-Host "harness_file=$($_.Name) bytes=$($_.Length)" }
+          exit 0
 
       - name: Run mechanism observation
         shell: pwsh
@@ -544,9 +546,13 @@ jobs:
           Get-Content (Join-Path $dir "watcher.err") -ErrorAction SilentlyContinue | Select-Object -First 30 | Write-Host
           Write-Host "--- window log lines: $((Get-Content (Join-Path $dir 'windows.tsv') -ErrorAction SilentlyContinue | Measure-Object -Line).Lines) ---"
           Write-Host "--- process log lines: $((Get-Content (Join-Path $dir 'procs.tsv') -ErrorAction SilentlyContinue | Measure-Object -Line).Lines) ---"
-          node (Join-Path $h "join.mjs") --windows (Join-Path $dir "windows.tsv") --procs (Join-Path $dir "procs.tsv") --context (Join-Path $dir "context.json") --arm (Join-Path $dir "mech.json") --out (Join-Path $dir "evidence.json")
-          Write-Host "join_exit=$LASTEXITCODE"
-          if ($LASTEXITCODE -ne 0) { exit 1 }
+          node (Join-Path $h "join.mjs") --windows (Join-Path $dir "windows.tsv") --procs (Join-Path $dir "procs.tsv") --context (Join-Path $dir "context.json") --arm (Join-Path $dir "mech.json") --out (Join-Path $dir "evidence.json") > (Join-Path $dir "join.log") 2>&1
+          $joinExit = $LASTEXITCODE
+          Write-Host "join_exit=$joinExit"
+          Get-Content (Join-Path $dir "join.log") -Raw -ErrorAction SilentlyContinue | Write-Host
+          if ($joinExit -ne 0) { exit 1 }
+          if (-not (Test-Path (Join-Path $dir "evidence.json"))) { exit 1 }
+          exit 0
 
       - name: Assert the positive control
         shell: pwsh
@@ -568,6 +574,7 @@ jobs:
             exit 1
           }
           Write-Host "positive control OK: no-hide control produced $control visible console window(s); windowsHide control produced 0."
+          exit 0
 
       - name: Upload mechanism evidence
         if: always()
@@ -1199,7 +1206,8 @@ jobs:
           $watcher = Start-Process pwsh -NoNewWindow -PassThru -RedirectStandardOutput (Join-Path $dir "watcher.out") -RedirectStandardError (Join-Path $dir "watcher.err") -ArgumentList @('-NoProfile','-ExecutionPolicy','Bypass','-File',(Join-Path $h 'watcher.ps1'),'-DurationSec','1800','-PollMs','120','-OutDir',$dir,'-StopFile',$stop)
           Start-Sleep -Seconds 6
           node (Join-Path $h "gw-driver.mjs")
-          Write-Host "arm=$arm driver_exit=$LASTEXITCODE"
+          $driverExit = $LASTEXITCODE
+          Write-Host "arm=$arm driver_exit=$driverExit"
           Start-Sleep -Seconds 8
           Set-Content -Path $stop -Value "stop"
           $deadline = (Get-Date).AddSeconds(150)
@@ -1215,8 +1223,10 @@ jobs:
           if (Test-Path (Join-Path $dir "evidence.json")) {
             Get-Content (Join-Path $dir "evidence.json") -Raw | Write-Host
           }
+          exit $driverExit
           '@
           Get-ChildItem $h | ForEach-Object { Write-Host "harness_file=$($_.Name) bytes=$($_.Length)" }
+          exit 0
 
       - name: Run arm head (windowsHide present)
         shell: pwsh
@@ -1266,6 +1276,7 @@ jobs:
               } else { Write-Host "--- $f (missing) ---" }
             }
           }
+          exit 0
 
       - name: Upload gateway evidence
         if: always()
