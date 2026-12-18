@@ -345,6 +345,9 @@ export function createExecApprovalHandlers(
           }
           throw error;
         }
+        if (p.suppressDelivery === true) {
+          record.deliverySuppressed = true;
+        }
         record.participation = await prepareExecApprovalParticipation(
           trustedAgentRuntime,
           runtimeConfig,

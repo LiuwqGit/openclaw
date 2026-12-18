@@ -145,6 +145,14 @@ export function createOperatorApprovalSessionEventRuntime(params: {
       );
   };
 
+  // Approvals registered with request delivery suppressed (Node auto-review `allow-once`, cron
+  // runs off the Gateway) are internal: the persisted record stays for audit and settlement, but
+  // the session approval queue must never present them as a pending human decision. Terminal
+  // transitions are deliberately not covered so any client that picked the approval up elsewhere
+  // still clears it.
+  const isDeliverySuppressed = (record: OperatorApprovalRecord): boolean =>
+    params.getLiveManager?.(record.kind)?.getLiveSnapshot(record.id)?.deliverySuppressed === true;
+
   const participantProjection = (record: OperatorApprovalRecord, sessionKey: string) => {
     const manager = isParticipationApprovalKind(record.kind)
       ? params.getLiveManager?.(record.kind)
@@ -157,6 +165,9 @@ export function createOperatorApprovalSessionEventRuntime(params: {
       !record.source.runId ||
       manager?.runtimeEpoch !== record.runtimeEpoch
     ) {
+      return undefined;
+    }
+    if (record.status === "pending" && live.deliverySuppressed === true) {
       return undefined;
     }
     const canReceive = (client: GatewayClient | null) =>
@@ -264,6 +275,9 @@ export function createOperatorApprovalSessionEventRuntime(params: {
     if (!approval || event.record.audienceSessionKeys.length === 0) {
       return;
     }
+    if (pending && isDeliverySuppressed(event.record)) {
+      return;
+    }
     const sourceStreamKey = resolveApprovalSourceStreamKeyForRecord(event.record);
     const canReceive = approvalRecipient(event.record);
     const participationApprovalRecipient = isParticipationApprovalKind(event.record.kind)
@@ -345,7 +359,7 @@ export function createOperatorApprovalSessionEventRuntime(params: {
         break;
       }
       const approval = projectOperatorApprovalSnapshot(record, controlUiBasePath);
-      if (approval?.status === "pending") {
+      if (approval?.status === "pending" && !isDeliverySuppressed(record)) {
         const sourceSessionKey = resolveApprovalSourceStreamKeyForRecord(record);
         approvals.push({
           ...approval,

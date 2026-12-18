@@ -72,6 +72,12 @@ export type ExecApprovalRecord<TPayload = ExecApprovalRequestPayload> = {
   mcpToolApprovalActive?: () => boolean;
   persistAllowAlways?: (guard: { assertCurrent(): void }) => Promise<void>;
   pluginReviewEvidence?: string;
+  /**
+   * Set when the approval was registered with request delivery suppressed (Node auto-review
+   * `allow-once`, cron runs off the Gateway). The record is still persisted, settled, and
+   * auditable, but session presentation must not queue it as a pending human decision.
+   */
+  deliverySuppressed?: boolean;
 };
 
 export type OperatorApprovalLifecycleEvent = {

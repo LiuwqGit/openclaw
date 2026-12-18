@@ -776,6 +776,93 @@ describe("operator approval session events", () => {
     expect(harness.broadcastToConnIds).toHaveBeenCalledOnce();
   });
 
+  it("keeps internally auto-reviewed approvals out of the session approval queue", async () => {
+    vi.useFakeTimers();
+    installTestApprovalClock();
+    vi.setSystemTime(1_000);
+    const databaseOptions = createDatabaseOptions();
+    const managerHolder: { current?: ExecApprovalManager } = {};
+    const reviewer = createReviewer("parent-reviewer", "parent-device");
+    const harness = createRuntime({
+      clients: [reviewer],
+      reconcileTerminal: (record) =>
+        managerHolder.current?.reconcileDurableTerminal(record) ?? false,
+      getLiveManager: () => managerHolder.current,
+    });
+    const runtime = harness.runtime;
+    const manager = new ExecApprovalManager({
+      scheduler: createTestGatewayScheduler("fake-timers"),
+      approvalKind: "exec",
+      persistence: { runtimeEpoch: "session-events", databaseOptions },
+      resolveAllowedDecisions: () => ["allow-once", "deny"],
+      resolveAudienceSessionKeys: () => [SOURCE_SESSION_KEY, PARENT_SESSION_KEY],
+      onLifecycle: (event) => runtime.publish(event),
+    });
+    managerHolder.current = manager;
+    harness.subscribers.subscribe("parent-reviewer", PARENT_SESSION_KEY, {
+      includeApprovals: true,
+    });
+    const register = async (id: string, command: string, deliverySuppressed: boolean) => {
+      const record = manager.create(
+        {
+          command,
+          sessionKey: SOURCE_SESSION_KEY,
+          sessionId: "auto-review-session",
+          runId: "auto-review-run",
+          agentId: "main",
+        },
+        60_000,
+        id,
+      );
+      if (deliverySuppressed) {
+        record.deliverySuppressed = true;
+      }
+      await manager.register(record, 60_000);
+      return record;
+    };
+
+    const autoReviewed = await register(
+      "auto-reviewed-allow-once",
+      "/usr/bin/head -180 notes.md",
+      true,
+    );
+    expect(harness.broadcastToConnIds).not.toHaveBeenCalled();
+    expect(
+      await operatorApprovalStore.getOperatorApprovalDetailed({
+        id: autoReviewed.id,
+        nowMs: 2_000,
+        databaseOptions,
+      }),
+    ).toMatchObject({ outcome: "found", record: { status: "pending" } });
+    expect((await runtime.replay(PARENT_SESSION_KEY, reviewer)).replay.approvals).toEqual([]);
+
+    const human = await register("human-review-required", "/usr/bin/rm -rf build", false);
+    expect(harness.broadcastToConnIds).toHaveBeenCalledOnce();
+    expect(harness.broadcastToConnIds).toHaveBeenCalledWith(
+      "session.approval",
+      expect.objectContaining({
+        sessionKey: PARENT_SESSION_KEY,
+        phase: "pending",
+        approval: expect.objectContaining({ id: human.id, status: "pending" }),
+      }),
+      new Set(["parent-reviewer"]),
+    );
+    expect(
+      (await runtime.replay(PARENT_SESSION_KEY, reviewer)).replay.approvals.map(({ id }) => id),
+    ).toEqual([human.id]);
+
+    harness.broadcastToConnIds.mockClear();
+    expect(await manager.resolve(autoReviewed.id, "allow-once")).toBe(true);
+    expect(harness.broadcastToConnIds).toHaveBeenCalledWith(
+      "session.approval",
+      expect.objectContaining({
+        phase: "terminal",
+        approval: expect.objectContaining({ id: autoReviewed.id, decision: "allow-once" }),
+      }),
+      new Set(["parent-reviewer"]),
+    );
+  });
+
   it("does not revive attention from stale, unmatched, unavailable, or retired approval observations", () => {
     const record = createPendingRecord({
       createdAtMs: Date.now(),

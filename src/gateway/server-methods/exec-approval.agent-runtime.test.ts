@@ -484,6 +484,58 @@ describe("exec approval signed agent runtime", () => {
     );
   });
 
+  it("records request delivery suppression on the live approval only", async (testContext) => {
+    let registered = createDeferredCore<OperatorApprovalRecord>();
+    const fixture = await createPreparedTestApprovalManager(testContext, {
+      validateAgentRuntimeDelegatedAuthority: () => true,
+      onLifecycle: (event) => {
+        if (event.phase === "pending") {
+          registered.resolve(event.record);
+        }
+      },
+    });
+    await fixture.run(async () => {
+      const handlers = createExecApprovalHandlers(fixture.manager);
+      const request = (id: string, extra: Record<string, unknown>) => {
+        const opts = requestOptions(identity(false));
+        Object.assign(opts.params, {
+          id,
+          timeoutMs: 60_000,
+          requireDeliveryRoute: false,
+          ...extra,
+        });
+        const handler = expectDefined(
+          handlers["exec.approval.request"],
+          "exec approval request handler",
+        );
+        const wait = registered.promise;
+        return { pending: fixture.track(Promise.resolve(handler(opts))), wait };
+      };
+
+      const autoReviewed = request("auto-reviewed-allow-once", { suppressDelivery: true });
+      const suppressed = await autoReviewed.wait;
+      try {
+        expect(suppressed.status).toBe("pending");
+        expect(fixture.manager.getLiveSnapshot(suppressed.id)).toMatchObject({
+          deliverySuppressed: true,
+        });
+      } finally {
+        await fixture.manager.resolve(suppressed.id, "allow-once");
+        await autoReviewed.pending;
+      }
+
+      registered = createDeferredCore<OperatorApprovalRecord>();
+      const human = request("human-review-required", {});
+      const ordinary = await human.wait;
+      try {
+        expect(fixture.manager.getLiveSnapshot(ordinary.id)?.deliverySuppressed).toBeUndefined();
+      } finally {
+        await fixture.manager.resolve(ordinary.id, "deny");
+        await human.pending;
+      }
+    });
+  });
+
   it.for(["approval.resolve", "exec.approval.resolve"] as const)(
     "records only the winning reviewer and verified sessionId via %s",
     async (method, testContext) => {
