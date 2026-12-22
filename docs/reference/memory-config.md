@@ -422,6 +422,8 @@ The warning "Memory file watching is tracking ..." gives the number of watched p
 
 `query.maxResults` applies to `memory_search` with `corpus=memory` or `corpus=sessions`. `corpus=wiki` and `corpus=all` default to 10. A `maxResults` in the tool call overrides either.
 
+Ranking weights are fixed, with no configuration keys: `0.7` semantic, `0.3` keyword, and MMR diversity at lambda `0.7`. The older `query.hybrid.*` keys are retired.
+
 Dated daily notes lose rank as they age, by half every 30 days. `MEMORY.md`, `USER.md`, and other evergreen files do not.
 
 OpenClaw can add up to three short memories to an interactive turn when they match strongly. They come only from root `MEMORY.md` and `USER.md`.
